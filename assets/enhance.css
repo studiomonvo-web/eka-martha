@@ -1,6 +1,7 @@
 /* Eka Martha — site enhancement layer
-   Adds: profile photo styling, "Preferred markets" (niche switch), LinkedIn card, and Resume (Full-Time / Freelance).
-   Scoped under #em-extra so it never touches the existing React layout. Theme-aware (light/dark). */
+   Adds: profile photo styling, LinkedIn embed in the hero (after the name), "Preferred markets"
+   (niche switch), and Resume (Full-Time / Freelance).
+   The #em-extra blocks are scoped so they never touch the existing React layout. Theme-aware (light/dark). */
 
 .em-extra { width: 100%; padding: 64px 10% 48px; }
 .em-extra * { box-sizing: border-box; }
@@ -79,6 +80,28 @@
 
 .em-downloads { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
 .em-downloads .em-btn { margin-left: 0; }
+
+/* LinkedIn embed in the hero (right after the name) */
+.em-hero-linkedin {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 18px 22px;
+  max-width: 560px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  background: rgba(255, 255, 255, .06);
+  border-radius: 10px;
+  backdrop-filter: blur(4px);
+}
+.em-hero-linkedin .em-kicker { color: #a78bfa; }
+.em-hero-linkedin .em-headline { margin-top: .45rem; font-weight: 600; }
+.em-hero-linkedin .em-btn { margin: 12px 0 0; }
+.main-container.light-mode .em-hero-linkedin {
+  background: #fff;
+  border-color: rgba(0, 0, 0, .12);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .08);
+}
+.main-container.light-mode .em-hero-linkedin .em-kicker { color: #5000ca; }
+.main-container.light-mode .em-hero-linkedin .em-btn { color: #fff; }
 
 /* LinkedIn button in the top navigation bar */
 .navigation-bar .em-nav-linkedin {

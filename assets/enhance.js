@@ -1,7 +1,8 @@
 /* Eka Martha — site enhancement layer
-   Adds "Preferred markets" (region/niche switch), a LinkedIn card, and the Resume (Full-Time / Freelance)
+   Adds "Preferred markets" (region/niche switch) and the Resume (Full-Time / Freelance)
    straight from the CV content, plus the real LinkedIn link. Injected before the site footer so it sits
-   inside the existing layout without touching the React tree. */
+   inside the existing layout without touching the React tree.
+   The LinkedIn profile embed sits in the hero, right after the "Eka Martha Ayu Vitalocha" name. */
 
 (function () {
   'use strict';
@@ -146,19 +147,6 @@
         '</div>' +
 
         '<div class="em-block">' +
-          '<div class="em-linkedin-card">' +
-            '<img class="em-avatar" src="assets/profile.jpg" alt="Eka Martha Ayu Vitalocha">' +
-            '<div>' +
-              '<p class="em-kicker">LinkedIn</p>' +
-              '<h2 class="em-name">Eka Martha Ayu Vitalocha</h2>' +
-              '<p class="em-headline">Banking Operations · Data &amp; Administrative Support · Open to remote work</p>' +
-              '<p class="em-stat">PT Bank Mandiri (Persero) Tbk · Sidoarjo, Indonesia</p>' +
-            '</div>' +
-            '<a class="em-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View LinkedIn profile →</a>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="em-block">' +
           '<p class="em-kicker">Resume</p>' +
           '<h2 class="em-title">Two versions, same experience</h2>' +
           '<p class="em-lede">Full-Time for permanent remote roles, Freelance for contract work. Read it below or download the PDF.</p>' +
@@ -239,9 +227,27 @@
     return sec;
   }
 
+  /* LinkedIn embed in the hero, right after the "Eka Martha Ayu Vitalocha" name */
+  function mountHeroLinkedIn() {
+    if (document.getElementById('em-hero-linkedin')) return;
+    var content = document.querySelector('.about-section .content');
+    var h1 = content && content.querySelector('h1');
+    if (!h1 || !/Eka Martha/i.test(h1.textContent || '')) return;
+    var div = document.createElement('div');
+    div.id = 'em-hero-linkedin';
+    div.className = 'em-hero-linkedin';
+    div.innerHTML =
+      '<p class="em-kicker">LinkedIn</p>' +
+      '<p class="em-headline">Banking Operations · Data &amp; Administrative Support · Open to remote work</p>' +
+      '<p class="em-stat">PT Bank Mandiri (Persero) Tbk · Sidoarjo, Indonesia</p>' +
+      '<a class="em-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View LinkedIn profile →</a>';
+    h1.parentNode.insertBefore(div, h1.nextSibling);
+  }
+
   function mount() {
     fixLinkedIn();
     fixNavbar();
+    mountHeroLinkedIn();
     if (document.getElementById('em-extra')) return true;
     var footer = ROOT.querySelector('footer');
     if (!footer || !footer.parentNode) return false;
