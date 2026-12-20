@@ -109,3 +109,18 @@ img.monogram.profile-photo { object-fit: cover; object-position: 50% 22%; width:
 @media (prefers-reduced-motion: reduce) {
   .em-region, .em-tab, .em-btn { transition: none; }
 }
+
+/* card action row (LinkedIn + Resume) */
+.em-card-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+.em-card-actions .em-btn { margin-left: 0; }
+
+/* lottie strip (SPA version) */
+.lottie-strip { display: flex; align-items: center; gap: 16px; margin: 0 0 26px; }
+.lottie-box { width: 68px; height: 68px; flex: 0 0 68px; border: 1px solid rgba(255,255,255,.14); border-radius: 50%; background: rgba(255,255,255,.03); overflow: hidden; }
+.lottie-box svg { display: block; }
+.lottie-note { margin: 4px 0 0; font-size: .9rem; color: rgba(255,255,255,.65); }
+.main-container.light-mode .lottie-box { border-color: rgba(0,0,0,.15); background: rgba(0,0,0,.03); }
+.main-container.light-mode .lottie-note { color: #495057; }
+@media (prefers-reduced-motion: reduce) {
+  .lottie-box { display: none; }
+}

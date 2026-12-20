@@ -1,0 +1,14 @@
+{
+  "funds": [
+    "Education Fund",
+    "Community Fund",
+    "Facilities Fund",
+    "General Fund"
+  ],
+  "pledge_status": [
+    "Fulfilled",
+    "In Progress",
+    "Not Started"
+  ],
+  "year": 2026
+}

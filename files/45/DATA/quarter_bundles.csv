@@ -1,0 +1,65 @@
+bundle_id,document_type,document_ref,period_month,filed_date,owner,approval_status,bundle_status
+BND-Q3-5000,Purchase Order,DOC-202608-183,2026-08,2026-08-14,Bimo Aji,Pending,Filed
+BND-Q3-5001,Invoice,DOC-202607-217,2026-07,2026-07-14,Raka Firmansyah,Approved,Filed
+BND-Q3-5002,Invoice,DOC-202608-739,2026-08,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5003,Bank Statement,DOC-202607-316,2026-07,2026-07-16,Raka Firmansyah,Approved,Filed
+BND-Q3-5004,Invoice,DOC-202609-132,2026-09,2026-09-12,Bimo Aji,Approved,Filed
+BND-Q3-5005,Delivery Note,DOC-202608-196,2026-08,2026-08-16,Raka Firmansyah,Approved,Filed
+BND-Q3-5006,Delivery Note,DOC-202607-902,2026-07,2026-07-16,Bimo Aji,Approved,Filed
+BND-Q3-5007,Tax Slip,DOC-202609-482,2026-09,2026-09-13,Bimo Aji,Pending,Filed
+BND-Q3-5008,Invoice,DOC-202607-355,2026-07,2026-07-17,Nadia Prameswari,Approved,Filed
+BND-Q3-5009,Contract,DOC-202608-955,2026-08,2026-08-16,Sari Wulandari,Approved,Filed
+BND-Q3-5010,Receipt,DOC-202609-673,2026-09,2026-09-16,Raka Firmansyah,Approved,Pending
+BND-Q3-5011,Invoice,DOC-202609-739,2026-09,2026-09-18,Bimo Aji,Approved,Filed
+BND-Q3-5012,Bank Statement,DOC-202608-110,2026-08,2026-08-14,Raka Firmansyah,Approved,Filed
+BND-Q3-5013,Receipt,DOC-202608-103,2026-08,,Bimo Aji,Approved,Unfiled
+BND-Q3-5014,Tax Slip,DOC-202609-305,2026-09,2026-09-15,Bimo Aji,Pending,Filed
+BND-Q3-5015,Approval Sheet,DOC-202607-605,2026-07,2026-07-10,Sari Wulandari,Approved,Filed
+BND-Q3-5016,Purchase Order,DOC-202607-964,2026-07,2026-07-17,Raka Firmansyah,Approved,Filed
+BND-Q3-5017,Receipt,DOC-202607-193,2026-07,2026-07-11,Sari Wulandari,Approved,Filed
+BND-Q3-5018,Bank Statement,DOC-202608-184,2026-08,,Nadia Prameswari,Approved,Unfiled
+BND-Q3-5019,Purchase Order,DOC-202608-491,2026-08,2026-08-16,Nadia Prameswari,Approved,Filed
+BND-Q3-5020,Invoice,DOC-202607-173,2026-07,2026-07-15,Nadia Prameswari,Approved,Filed
+BND-Q3-5021,Tax Slip,DOC-202607-688,2026-07,2026-07-13,Nadia Prameswari,Pending,Filed
+BND-Q3-5022,Invoice,DOC-202609-797,2026-09,2026-09-16,Raka Firmansyah,Approved,Filed
+BND-Q3-5023,Tax Slip,DOC-202609-767,2026-09,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5024,Approval Sheet,DOC-202607-330,2026-07,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5025,Delivery Note,DOC-202607-683,2026-07,2026-07-14,Bimo Aji,Approved,Filed
+BND-Q3-5026,Contract,DOC-202608-707,2026-08,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5027,Tax Slip,DOC-202609-861,2026-09,2026-09-16,Raka Firmansyah,Approved,Filed
+BND-Q3-5028,Contract,DOC-202608-163,2026-06,2026-08-11,Bimo Aji,Pending,Filed
+BND-Q3-5029,Bank Statement,DOC-202609-498,2026-09,2026-09-15,Sari Wulandari,Approved,Filed
+BND-Q3-5030,Bank Statement,DOC-202607-786,2026-07,2026-07-11,Nadia Prameswari,Approved,Filed
+BND-Q3-5031,Receipt,DOC-202609-965,2026-09,2026-09-18,Sari Wulandari,Approved,Filed
+BND-Q3-5032,Approval Sheet,DOC-202609-184,2026-09,2026-09-10,Sari Wulandari,Approved,Filed
+BND-Q3-5033,Bank Statement,DOC-202609-738,2026-09,2026-09-15,Nadia Prameswari,Approved,Filed
+BND-Q3-5034,Purchase Order,DOC-202609-490,2026-09,2026-09-13,Raka Firmansyah,Approved,Filed
+BND-Q3-5035,Invoice,DOC-202607-963,2026-07,2026-07-17,Raka Firmansyah,Pending,Filed
+BND-Q3-5036,Delivery Note,DOC-202609-438,2026-09,2026-09-17,Bimo Aji,Approved,Filed
+BND-Q3-5037,Invoice,DOC-202608-929,2026-08,2026-08-16,Bimo Aji,Approved,Filed
+BND-Q3-5038,Purchase Order,DOC-202607-341,2026-07,2026-07-11,Sari Wulandari,Approved,Filed
+BND-Q3-5039,Tax Slip,DOC-202609-210,2026-09,2026-09-11,Nadia Prameswari,Approved,Filed
+BND-Q3-5040,Delivery Note,DOC-202608-988,2026-08,2026-08-12,Nadia Prameswari,Approved,Filed
+BND-Q3-5041,Tax Slip,DOC-202607-749,2026-07,2026-07-12,Nadia Prameswari,Approved,Filed
+BND-Q3-5042,Purchase Order,DOC-202607-738,2026-07,2026-07-10,Bimo Aji,Pending,Filed
+BND-Q3-5043,Approval Sheet,DOC-202607-707,2026-07,2026-07-17,Nadia Prameswari,Approved,Filed
+BND-Q3-5044,Invoice,DOC-202608-450,2026-08,2026-08-14,Sari Wulandari,Approved,Filed
+BND-Q3-5045,Invoice,DOC-202607-392,2026-07,2026-07-17,Sari Wulandari,Approved,Filed
+BND-Q3-5046,Purchase Order,DOC-202608-532,2026-08,2026-08-11,Sari Wulandari,Approved,Filed
+BND-Q3-5047,Contract,DOC-202607-484,2026-07,,Toni Ardiansyah,Approved,Unfiled
+BND-Q3-5048,Bank Statement,DOC-202608-952,2026-08,,Nadia Prameswari,Approved,Unfiled
+BND-Q3-5049,Bank Statement,DOC-202608-739,2026-08,2026-08-17,Nadia Prameswari,Pending,Filed
+BND-Q3-5050,Contract,DOC-202608-247,2026-08,2026-08-17,Raka Firmansyah,Approved,Filed
+BND-Q3-5051,Receipt,DOC-202608-404,2026-08,2026-08-14,Raka Firmansyah,Approved,Filed
+BND-Q3-5052,Bank Statement,DOC-202607-750,2026-07,,Bimo Aji,Approved,Unfiled
+BND-Q3-5053,Receipt,DOC-202607-804,2026-07,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5054,Tax Slip,DOC-202608-710,2026-08,2026-08-16,Sari Wulandari,Approved,Filed
+BND-Q3-5055,Purchase Order,DOC-202609-465,2026-09,2026-09-17,Raka Firmansyah,Approved,Filed
+BND-Q3-5056,Contract,DOC-202608-569,2026-08,2026-08-17,Raka Firmansyah,Pending,Filed
+BND-Q3-5057,Tax Slip,DOC-202609-907,2026-09,2026-09-15,Bimo Aji,Approved,Filed
+BND-Q3-5058,Approval Sheet,DOC-202609-450,2026-09,,Nadia Prameswari,Approved,Unfiled
+BND-Q3-5059,Purchase Order,DOC-202609-933,2026-09,2026-09-13,Sari Wulandari,Approved,Filed
+BND-Q3-5060,Bank Statement,DOC-202609-997,2026-09,,Raka Firmansyah,Approved,Unfiled
+BND-Q3-5061,Purchase Order,DOC-202607-584,2026-07,2026-07-18,Bimo Aji,Approved,Filed
+BND-Q3-5062,Approval Sheet,DOC-202608-901,2026-08,2026-08-15,Bimo Aji,Approved,Filed
+BND-Q3-5063,Purchase Order,DOC-202609-340,2026-09,,Sari Wulandari,Pending,Unfiled

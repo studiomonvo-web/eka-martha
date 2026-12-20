@@ -1,0 +1,16 @@
+{
+  "advance_window_start": "2026-10-01",
+  "advance_window_end": "2026-10-20",
+  "settlement_deadline": "2026-10-31",
+  "settlement_status": [
+    "Settled",
+    "Partly Settled",
+    "Open"
+  ],
+  "departments": [
+    "Education",
+    "Secretariat",
+    "Facilities",
+    "Community Programme"
+  ]
+}
