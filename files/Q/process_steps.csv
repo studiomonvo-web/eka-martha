@@ -1,0 +1,11 @@
+step_number,role,action,input,output,approval,common_issue,control_point
+1,Department staff,Prepare the expense claim and attach the receipt.,Claim form and receipt,Submitted claim,,Receipt not attached,Do not accept a claim with no receipt reference
+2,Finance administrator,Log the claim on the claim sheet.,Submitted claim,Claim row with an id,,Duplicate claim entered twice,"Check employee, date, amount, and receipt before saving"
+3,Finance administrator,"Check the date, category, and amount against the rules for the month.",Claim row,Claim marked ready or held,,"Category not on the list, or date outside the month",Hold the row. Do not change the amount.
+4,Finance administrator,"Where the description states a noted total, compare it with the amount.",Claim row,"Difference noted, or no note",,Noted total does not match the amount,The claim stays in review
+5,Department head,Approve or return the claim.,Claim held for approval,"Approved, or returned with a reason",Department approval,Approval left blank,No payment request without Approved
+6,Finance administrator,"Prepare the payment list from approved, ready claims only.",Approved claims,Payment list,,A pending claim included on the list,Pending claims stay off the list
+7,Finance manager,Release the payment list.,Payment list,Released list,Finance manager release,List released with an open question,Release only rows with no open question
+8,Finance administrator,Record the payment reference on each paid row.,Released list and bank reference,Claim updated with the reference,,Paid row with no reference,The reference is written the same day
+9,Finance administrator,File the receipt with the claim id in the file name.,Receipt and claim id,Filed receipt,,Receipt filed under the wrong id,File name includes the claim id
+10,Finance administrator,Send the department a short note of what was paid and what is still held.,Paid rows and held rows,Note to the department,,Note lists a claim that was not reviewed,The note names only rows from this run

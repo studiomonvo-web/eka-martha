@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>R — Finance handover — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case R</span></nav>
+<p class="kicker">Case R · Later · Heavier</p>
+<h1 class="display">Finance handover</h1>
+<p class="byline">Handover on 6 October 2026</p>
+<figure class="case-cover"><img src="assets/cases/c18.jpg" loading="lazy" alt="Case R — Finance handover"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>The finance administrator is handing the desk to a colleague for three weeks. The handover should not depend on a conversation.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>&quot;Please prepare the handover from these three lists. The next person should know what repeats, what is still open, where the files are, and what to do next on each open item. Do not add tasks that are not listed.&quot;</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>recurring_tasks.csv</strong><span class="cols">task_id, task_name, frequency, owner, due_rule, source_file, next_due, notes</span></span><span class="rows">10 rows</span></li>
+<li><span><strong>open_items.csv</strong><span class="cols">item_id, item, owner, status, deadline, blocker, next_action</span></span><span class="rows">8 rows</span></li>
+<li><span><strong>document_locations.csv</strong><span class="cols">location_id, document_name, location, format, update_frequency, notes</span></span><span class="rows">10 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Build a tracker that includes every recurring task and every open item.</li>
+<li>Keep the open items as their own list, with owner, deadline, blocker, and next action.</li>
+<li>Build a schedule of the recurring work from the frequency and the next due date.</li>
+<li>Write a handover note that says where to start on 6 October and where each file is.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>Every task_id, item_id, and location_id appears in the handover.</li>
+<li>An open item keeps the next action that is already written. Do not replace it with a better idea.</li>
+<li>OP-03 is not posted. The note already says to wait.</li>
+<li>OP-07 does not block the September close. Do not describe it as if it does.</li>
+<li>Locations are labels. Do not invent a server, a password, or a folder that is not in the file.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>handover_tracker.xlsx</li>
+<li>open_items.csv</li>
+<li>recurring_work_schedule.xlsx</li>
+<li>handover_document.pdf</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>Totals foot and cross-add.</li>
+<li>Every exception points at a field in the file. Nothing is flagged from memory.</li>
+<li>Blank cells stay blank. Do not invent a reference, a name, or an amount.</li>
+<li>Dates and ids are copied exactly.</li>
+<li>The note answers the request that was sent, and a colleague can see the next action.</li>
+<li>A person who has not done the work can find the next action and the file without asking.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Handover</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>recurring_tasks.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>task_id</th><th>task_name</th><th>frequency</th><th>owner</th><th>due_rule</th><th>source_file</th><th>next_due</th><th>notes</th></tr></thead>
+    <tbody><tr><td>RC-01</td><td>Transaction register review</td><td>Monthly</td><td>Finance administrator</td><td>By the third working day</td><td>transactions.csv</td><td>2026-10-06</td><td>September file is the model.</td></tr><tr><td>RC-02</td><td>Document match</td><td>Monthly</td><td>Finance administrator</td><td>With the register review</td><td>supporting_documents.csv</td><td>2026-10-06</td><td>Match id and reference together.</td></tr><tr><td>RC-03</td><td>Expense claim check</td><td>Weekly</td><td>Finance administrator</td><td>Each Monday</td><td>expense_claims.csv</td><td>2026-10-06</td><td>Do not reject a claim for a missing receipt. Ask.</td></tr><tr><td>RC-04</td><td>Bank reconciliation</td><td>Monthly</td><td>Finance administrator</td><td>When the statement arrives</td><td>cash_book.csv and bank_statement.csv</td><td>2026-10-08</td><td>Openings are stated in the request. Adjusted totals must agree.</td></tr><tr><td>RC-05</td><td>Budget check</td><td>Monthly</td><td>Finance administrator</td><td>With the management note</td><td>budget.csv</td><td>2026-10-09</td><td>If the description does not explain a large variance, say so.</td></tr></tbody>
+  </table></div>
+</figure>
+<figure>
+  <figcaption>open_items.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>item_id</th><th>item</th><th>owner</th><th>status</th><th>deadline</th><th>blocker</th><th>next_action</th></tr></thead>
+    <tbody><tr><td>OP-01</td><td>September bank reconciliation still unbalanced on the draft</td><td>Finance administrator</td><td>Open</td><td>2026-10-08</td><td>Adjusted totals not written</td><td>Finish the match and send the statement</td></tr><tr><td>OP-02</td><td>Facilities invoices waiting on approval</td><td>Hendra Saputra</td><td>Blocked</td><td>2026-10-06</td><td>No approval on file</td><td>Ask for the approvals</td></tr><tr><td>OP-03</td><td>Community grant credit not in the cash book</td><td>Finance Officer</td><td>Open</td><td>2026-10-08</td><td>Needs finance confirmation</td><td>Do not post it before confirmation</td></tr><tr><td>OP-04</td><td>Education category names do not match the list</td><td>Nina Oktavia</td><td>Open</td><td>2026-10-09</td><td>Names differ</td><td>Send the names for confirmation</td></tr><tr><td>OP-05</td><td>Two expense claims have no receipt</td><td>Department staff</td><td>Open</td><td>2026-10-07</td><td>Receipt missing</td><td>Ask for the receipt. Do not refuse the claim</td></tr></tbody>
+  </table></div>
+</figure>
+<figure>
+  <figcaption>document_locations.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>location_id</th><th>document_name</th><th>location</th><th>format</th><th>update_frequency</th><th>notes</th></tr></thead>
+    <tbody><tr><td>LOC-01</td><td>Monthly transaction register</td><td>Finance/2026/09/Register</td><td>Excel</td><td>Monthly</td><td>Working file. Not the signed report.</td></tr><tr><td>LOC-02</td><td>Supporting documents</td><td>Finance/2026/09/Documents</td><td>PDF</td><td>As received</td><td>File name should carry the document reference.</td></tr><tr><td>LOC-03</td><td>Bank statement</td><td>Finance/2026/09/Bank</td><td>PDF</td><td>Monthly</td><td>Statement arrives by email from the bank desk.</td></tr><tr><td>LOC-04</td><td>Cash book</td><td>Finance/2026/09/Bank</td><td>Excel</td><td>Monthly</td><td>Same folder as the statement.</td></tr><tr><td>LOC-05</td><td>Expense claims</td><td>Finance/2026/09/Claims</td><td>Excel</td><td>Weekly</td><td>Receipts sit beside the sheet.</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/R/R.zip">Download case R</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+<nav class="neighbours">
+  <a class="prev" href="q.html"><span class="kicker">Previous</span><span class="title">Q · Procedure from the work as it is done</span></a>
+  <a class="next" href="s.html"><span class="kicker">Next</span><span class="title">S · Internal finance control review</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

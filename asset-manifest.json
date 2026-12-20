@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "./static/css/main.1c52d46f.css",
+    "main.js": "./static/js/main.7587927e.js",
+    "static/js/453.b05d8aa5.chunk.js": "./static/js/453.b05d8aa5.chunk.js",
+    "static/media/bg-light.png": "./static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/fin-cash.jpg": "./static/media/fin-cash.f93b2784fab0ea11c8ca.jpg",
+    "static/media/bg-finance.jpg": "./static/media/bg-finance.0db7fd6f3f264806c1d3.jpg",
+    "static/media/fin-review.jpg": "./static/media/fin-review.f6a44bcecc06c8af09bb.jpg",
+    "static/media/fin-laptop.jpg": "./static/media/fin-laptop.992573272b446811b93b.jpg",
+    "static/media/fin-dash.jpg": "./static/media/fin-dash.78ad97de2e4dbf124845.jpg",
+    "static/media/fin-tax.jpg": "./static/media/fin-tax.c54d3b65a0ef4e238a6d.jpg",
+    "static/media/fin-check.jpg": "./static/media/fin-check.410f65e55caa915f0226.jpg",
+    "static/media/fin-sign.jpg": "./static/media/fin-sign.ddc0ad8b3fdb68c1a3dc.jpg",
+    "index.html": "./index.html",
+    "main.1c52d46f.css.map": "./static/css/main.1c52d46f.css.map",
+    "main.7587927e.js.map": "./static/js/main.7587927e.js.map",
+    "453.b05d8aa5.chunk.js.map": "./static/js/453.b05d8aa5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c52d46f.css",
+    "static/js/main.7587927e.js"
+  ]
+}

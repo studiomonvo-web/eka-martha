@@ -1,0 +1,201 @@
+claim_id,employee_id,employee_name,department,expense_date,category,description,amount,receipt_reference,approval_status,payment_status
+CLM-2609-0001,EMP-002,Budi Hartono,Education,2026-09-24,Meals,Meals for education work,848000,RCT-2609-0001,Approved,Paid
+CLM-2609-0002,EMP-003,Maya Kusuma,Finance,2026-09-01,Meals,Meals for finance work,274000,RCT-2609-0002,Approved,Paid
+CLM-2609-0003,EMP-004,Andi Pratama,Facilities,2026-09-02,Meals,Meals for facilities work,798000,RCT-2609-0003,Approved,Paid
+CLM-2609-0004,EMP-005,Lestari Dewi,Community Programme,2026-09-17,Meals,Meals for community programme work,583000,RCT-2609-0004,Approved,Pending
+CLM-2609-0005,EMP-006,Raka Firmansyah,Finance,2026-09-07,Supplies,Supplies for finance work,388000,RCT-2609-0005,Approved,Pending
+CLM-2609-0006,EMP-007,Nina Oktavia,Education,2026-09-20,Supplies,Supplies for education work,492000,RCT-2609-0006,Approved,Paid
+CLM-2609-0007,EMP-008,Hendra Saputra,Facilities,2026-09-12,Programme Support,Programme Support for facilities work,796000,RCT-2609-0007,Approved,Paid
+CLM-2609-0008,EMP-009,Putri Anggraini,Secretariat,2026-09-13,Communication,Communication for secretariat work,198000,RCT-2609-0008,Approved,Pending
+CLM-2609-0009,EMP-010,Yoga Mahendra,Community Programme,2026-09-13,Transport,Transport for community programme work,216000,RCT-2609-0009,Approved,Pending
+CLM-2609-0010,EMP-011,Dian Puspita,Education,2026-09-08,Communication,Communication for education work,736000,RCT-2609-0010,Approved,Paid
+CLM-2609-0011,EMP-012,Fajar Nugroho,Finance,2026-09-27,Supplies,Supplies for finance work,593000,,Approved,Pending
+CLM-2609-0012,EMP-013,Intan Permata,Secretariat,2026-09-29,Programme Support,Programme Support for secretariat work,478000,,Approved,Pending
+CLM-2609-0013,EMP-014,Rizky Ramadhan,Community Programme,2026-09-30,Supplies,Supplies for community programme work,234000,,Approved,Paid
+CLM-2609-0014,EMP-015,Wulan Sari,Education,2026-09-12,Supplies,Supplies for education work,734000,,Approved,Paid
+CLM-2609-0015,EMP-016,Agus Setiawan,Facilities,2026-09-26,Transport,Transport for facilities work,301000,,Approved,Paid
+CLM-2609-0016,EMP-017,Citra Melati,Secretariat,2026-09-30,Supplies,Supplies for secretariat work,74000,,Approved,Pending
+CLM-2609-0017,EMP-018,Dimas Pratama,Education,2026-09-28,Transport,Transport for education work,125000,,Approved,Pending
+CLM-2609-0018,EMP-019,Eka Susanti,Finance,2026-09-26,Communication,Communication for finance work,577000,,Approved,Pending
+CLM-2609-0019,EMP-020,Farhan Yusuf,Community Programme,2026-09-21,Communication,Communication for community programme work,735000,RCT-2609-0019,Approved,Pending
+CLM-2609-0020,EMP-021,Gita Maharani,Education,2026-09-04,Programme Support,Programme Support for education work,603000,RCT-2609-0020,Approved,Pending
+CLM-2609-0021,EMP-022,Hasan Basri,Facilities,2026-09-28,Transport,Transport for facilities work,695000,RCT-2609-0021,Pending,Paid
+CLM-2609-0022,EMP-023,Indah Lestari,Secretariat,2026-09-23,Communication,Communication for secretariat work,858000,RCT-2609-0022,Pending,Paid
+CLM-2609-0023,EMP-024,Joko Santoso,Community Programme,2026-09-03,Meals,Meals for community programme work,436000,RCT-2609-0023,Pending,Pending
+CLM-2609-0024,EMP-025,Kartika Ayu,Education,2026-09-24,Communication,Communication for education work,441000,RCT-2609-0024,Pending,Paid
+CLM-2609-0025,EMP-026,Luki Hermawan,Finance,2026-09-10,Transport,Transport for finance work,320000,RCT-2609-0025,Pending,Pending
+CLM-2609-0026,EMP-027,Mira Handayani,Secretariat,2026-09-08,Meals,Meals for secretariat work,658000,RCT-2609-0026,Pending,Paid
+CLM-2609-0027,EMP-028,Nanda Wijaya,Education,2026-09-28,Programme Support,Programme Support for education work,845000,RCT-2609-0027,Approved,Paid
+CLM-2609-0028,EMP-029,Oki Prasetyo,Facilities,2026-09-02,Supplies,Supplies for facilities work,381000,RCT-2609-0028,Approved,Paid
+CLM-2609-0029,EMP-030,Putu Artha,Community Programme,2026-09-26,Transport,Transport for community programme work,359000,RCT-2609-0029,Approved,Pending
+CLM-2609-0030,EMP-031,Qonita Zahra,Education,2026-09-27,Communication,Communication for education work,112000,RCT-2609-0030,Approved,Paid
+CLM-2609-0031,EMP-032,Rian Saputra,Secretariat,2026-09-25,Programme Support,Programme Support for secretariat work,580000,RCT-2609-0031,Approved,Paid
+CLM-2609-0032,EMP-032,Rian Saputra,Secretariat,2026-09-25,Programme Support,Programme Support for secretariat work,580000,RCT-2609-DUP-31,Approved,Paid
+CLM-2609-0033,EMP-034,Taufik Hidayat,Facilities,2026-09-29,Transport,Transport for facilities work,275000,RCT-2609-0033,Approved,Paid
+CLM-2609-0034,EMP-034,Taufik Hidayat,Facilities,2026-09-29,Transport,Transport for facilities work,275000,RCT-2609-DUP-33,Approved,Pending
+CLM-2609-0035,EMP-036,Vina Amelia,Community Programme,2026-09-20,Transport,Transport for community programme work,652000,RCT-2609-0035,Approved,Paid
+CLM-2609-0036,EMP-036,Vina Amelia,Community Programme,2026-09-20,Transport,Transport for community programme work,652000,RCT-2609-DUP-35,Approved,Pending
+CLM-2609-0037,EMP-002,Budi Hartono,Education,2026-09-09,Programme Support,Programme Support for education work,897000,RCT-2609-0037,Approved,Paid
+CLM-2609-0038,EMP-003,Maya Kusuma,Finance,2026-09-16,Meals,Meals for finance work,152000,RCT-2609-0038,Approved,Pending
+CLM-2609-0039,EMP-004,Andi Pratama,Facilities,2026-09-24,Communication,Communication for facilities work,864000,RCT-2609-0039,Approved,Paid
+CLM-2609-0040,EMP-005,Lestari Dewi,Community Programme,2026-09-08,Meals,Meals for community programme work,311000,RCT-2609-0040,Approved,Paid
+CLM-2609-0041,EMP-006,Raka Firmansyah,Finance,2026-09-17,Meals,Meals for finance work,355000,RCT-2609-SHARED-1,Approved,Pending
+CLM-2609-0042,EMP-007,Nina Oktavia,Education,2026-09-01,Programme Support,Programme Support for education work,505000,RCT-2609-SHARED-1,Approved,Pending
+CLM-2609-0043,EMP-008,Hendra Saputra,Facilities,2026-09-07,Communication,Communication for facilities work,703000,RCT-2609-SHARED-2,Approved,Paid
+CLM-2609-0044,EMP-009,Putri Anggraini,Secretariat,2026-09-09,Programme Support,Programme Support for secretariat work,860000,RCT-2609-SHARED-2,Approved,Pending
+CLM-2609-0045,EMP-010,Yoga Mahendra,Community Programme,2026-09-09,Programme Support,Programme Support for community programme work,504000,RCT-2609-0045,Approved,Paid
+CLM-2609-0046,EMP-011,Dian Puspita,Education,2026-09-12,Transport,Transport for education work,397000,RCT-2609-0046,Approved,Pending
+CLM-2609-0047,EMP-012,Fajar Nugroho,Finance,2026-09-18,Supplies,Supplies for finance work,677000,RCT-2609-0047,Approved,Paid
+CLM-2609-0048,EMP-013,Intan Permata,Secretariat,2026-09-12,Meals,Meals for secretariat work,821000,RCT-2609-0048,Approved,Paid
+CLM-2609-0049,EMP-014,Rizky Ramadhan,Community Programme,2026-09-17,Communication,Communication for community programme work,461000,RCT-2609-0049,Approved,Paid
+CLM-2609-0050,EMP-015,Wulan Sari,Education,2026-09-30,Transport,Transport for education work,867000,RCT-2609-0050,Approved,Paid
+CLM-2609-0051,EMP-016,Agus Setiawan,Facilities,2026-09-20,Personal,Transport for facilities work,464000,RCT-2609-0051,Approved,Paid
+CLM-2609-0052,EMP-017,Citra Melati,Secretariat,2026-09-28,Entertainmnt,Supplies for secretariat work,525000,RCT-2609-0052,Approved,Paid
+CLM-2609-0053,EMP-018,Dimas Pratama,Education,2026-09-12,Fuel-private,Transport for education work,566000,RCT-2609-0053,Approved,Pending
+CLM-2609-0054,EMP-019,Eka Susanti,Finance,2026-09-25,Misc.,Meals for finance work,69000,RCT-2609-0054,Approved,Pending
+CLM-2609-0055,EMP-020,Farhan Yusuf,Community Programme,2026-09-05,Meals,Meals for community programme work,554000,RCT-2609-0055,Approved,Paid
+CLM-2609-0056,EMP-021,Gita Maharani,Education,2026-09-28,Supplies,Supplies for education work,341000,RCT-2609-0056,Approved,Paid
+CLM-2609-0057,EMP-022,Hasan Basri,Facilities,2026-09-20,Meals,Meals for facilities work,858000,RCT-2609-0057,Approved,Paid
+CLM-2609-0058,EMP-023,Indah Lestari,Secretariat,2026-09-12,Transport,Transport for secretariat work,568000,RCT-2609-0058,Approved,Paid
+CLM-2609-0059,EMP-024,Joko Santoso,Community Programme,2026-09-21,Communication,Communication for community programme work,162000,RCT-2609-0059,Approved,Pending
+CLM-2609-0060,EMP-025,Kartika Ayu,Education,2026-09-02,Programme Support,Programme Support for education work,275000,RCT-2609-0060,Approved,Pending
+CLM-2609-0061,EMP-026,Luki Hermawan,Finance,2026-08-12,Communication,Communication for finance work,414000,RCT-2609-0061,Approved,Paid
+CLM-2609-0062,EMP-027,Mira Handayani,Secretariat,2026-08-27,Programme Support,Programme Support for secretariat work,660000,RCT-2609-0062,Approved,Paid
+CLM-2609-0063,EMP-028,Nanda Wijaya,Education,2026-10-02,Meals,Meals for education work,715000,RCT-2609-0063,Approved,Paid
+CLM-2609-0064,EMP-029,Oki Prasetyo,Facilities,2026-10-05,Supplies,Supplies for facilities work,440000,RCT-2609-0064,Approved,Paid
+CLM-2609-0065,EMP-030,Putu Artha,Community Programme,2026-09-28,Meals,Meals for community programme work,672000,RCT-2609-0065,Approved,Paid
+CLM-2609-0066,EMP-031,Qonita Zahra,Education,2026-09-06,Programme Support,Programme Support for education work,265000,RCT-2609-0066,Approved,Paid
+CLM-2609-0067,EMP-032,Rian Saputra,Secretariat,2026-09-04,Transport,Transport for secretariat work,260000,RCT-2609-0067,Approved,Paid
+CLM-2609-0068,EMP-033,Sinta Dewi,Finance,2026-09-08,Transport,Transport for finance work,534000,RCT-2609-0068,Approved,Paid
+CLM-2609-0069,EMP-034,Taufik Hidayat,Facilities,2026-09-19,Communication,Communication for facilities work,179000,RCT-2609-0069,Approved,Pending
+CLM-2609-0070,EMP-035,Umi Kalsum,Education,2026-09-30,Supplies,Supplies for education work,662000,RCT-2609-0070,Approved,Pending
+CLM-2609-0071,EMP-036,Vina Amelia,Community Programme,2026-09-03,Transport,Travel claim. Noted total IDR 85000,185000,RCT-2609-0071,Approved,Pending
+CLM-2609-0072,EMP-001,Sari Wulandari,Secretariat,2026-09-18,Transport,Travel claim. Noted total IDR 240000,190000,RCT-2609-0072,Approved,Pending
+CLM-2609-0073,EMP-002,Budi Hartono,Education,2026-09-03,Transport,Travel claim. Noted total IDR 450000,45000,RCT-2609-0073,Approved,Paid
+CLM-2609-0074,EMP-003,Maya Kusuma,Finance,2026-09-09,Transport,Travel claim. Noted total IDR 120000,210000,RCT-2609-0074,Approved,Pending
+CLM-2609-0075,EMP-004,Andi Pratama,Facilities,2026-09-15,Supplies,Supplies for facilities work,381000,RCT-2609-0075,Approved,Paid
+CLM-2609-0076,EMP-005,Lestari Dewi,Community Programme,2026-09-15,Supplies,Supplies for community programme work,267000,RCT-2609-0076,Approved,Paid
+CLM-2609-0077,EMP-006,Raka Firmansyah,Finance,2026-09-09,Supplies,Supplies for finance work,399000,RCT-2609-0077,Approved,Paid
+CLM-2609-0078,EMP-007,Nina Oktavia,Education,2026-09-09,Programme Support,Programme Support for education work,390000,RCT-2609-0078,Approved,Pending
+CLM-2609-0079,EMP-008,Hendra Saputra,Facilities,2026-09-24,Supplies,Supplies for facilities work,784000,RCT-2609-0079,Approved,Paid
+CLM-2609-0080,EMP-009,Putri Anggraini,Secretariat,2026-09-02,Transport,Transport for secretariat work,184000,RCT-2609-0080,Approved,Pending
+CLM-2609-0081,EMP-010,Yoga Mahendra,Community Programme,2026-09-07,Programme Support,Programme Support for community programme work,632000,RCT-2609-0081,Approved,Paid
+CLM-2609-0082,EMP-011,Dian Puspita,Education,2026-09-25,Programme Support,Programme Support for education work,883000,RCT-2609-0082,Approved,Paid
+CLM-2609-0083,EMP-012,Fajar Nugroho,Finance,2026-09-28,Transport,Transport for finance work,74000,RCT-2609-0083,Approved,Pending
+CLM-2609-0084,EMP-013,Intan Permata,Secretariat,2026-09-08,Transport,Transport for secretariat work,660000,RCT-2609-0084,Approved,Paid
+CLM-2609-0085,EMP-014,Rizky Ramadhan,Community Programme,2026-09-01,Supplies,Supplies for community programme work,167000,RCT-2609-0085,Approved,Paid
+CLM-2609-0086,EMP-015,Wulan Sari,Education,2026-09-29,Meals,Meals for education work,631000,RCT-2609-0086,Approved,Paid
+CLM-2609-0087,EMP-016,Agus Setiawan,Facilities,2026-09-06,Communication,Communication for facilities work,416000,RCT-2609-0087,Approved,Paid
+CLM-2609-0088,EMP-017,Citra Melati,Secretariat,2026-09-29,Transport,Transport for secretariat work,775000,RCT-2609-0088,Approved,Paid
+CLM-2609-0089,EMP-018,Dimas Pratama,Education,2026-09-03,Transport,Transport for education work,886000,RCT-2609-0089,Approved,Pending
+CLM-2609-0090,EMP-019,Eka Susanti,Finance,2026-09-23,Transport,Transport for finance work,572000,RCT-2609-0090,Approved,Pending
+CLM-2609-0091,EMP-020,Farhan Yusuf,Community Programme,2026-09-28,Communication,Communication for community programme work,183000,RCT-2609-0091,Approved,Pending
+CLM-2609-0092,EMP-021,Gita Maharani,Education,2026-09-08,Programme Support,Programme Support for education work,461000,RCT-2609-0092,Approved,Paid
+CLM-2609-0093,EMP-022,Hasan Basri,Facilities,2026-09-27,Supplies,Supplies for facilities work,404000,RCT-2609-0093,Approved,Paid
+CLM-2609-0094,EMP-023,Indah Lestari,Secretariat,2026-09-28,Programme Support,Programme Support for secretariat work,636000,RCT-2609-0094,Approved,Paid
+CLM-2609-0095,EMP-024,Joko Santoso,Community Programme,2026-09-02,Supplies,Supplies for community programme work,74000,RCT-2609-0095,Approved,Paid
+CLM-2609-0096,EMP-025,Kartika Ayu,Education,2026-09-15,Communication,Communication for education work,691000,RCT-2609-0096,Approved,Paid
+CLM-2609-0097,EMP-026,Luki Hermawan,Finance,2026-09-14,Programme Support,Programme Support for finance work,594000,RCT-2609-0097,Approved,Paid
+CLM-2609-0098,EMP-027,Mira Handayani,Secretariat,2026-09-11,Supplies,Supplies for secretariat work,537000,RCT-2609-0098,Approved,Pending
+CLM-2609-0099,EMP-028,Nanda Wijaya,Education,2026-09-22,Programme Support,Programme Support for education work,478000,RCT-2609-0099,Approved,Paid
+CLM-2609-0100,EMP-029,Oki Prasetyo,Facilities,2026-09-08,Transport,Transport for facilities work,519000,RCT-2609-0100,Approved,Paid
+CLM-2609-0101,EMP-030,Putu Artha,Community Programme,2026-09-02,Transport,Transport for community programme work,720000,RCT-2609-0101,Approved,Pending
+CLM-2609-0102,EMP-031,Qonita Zahra,Education,2026-09-05,Transport,Transport for education work,256000,RCT-2609-0102,Approved,Pending
+CLM-2609-0103,EMP-032,Rian Saputra,Secretariat,2026-09-26,Programme Support,Programme Support for secretariat work,817000,RCT-2609-0103,Approved,Pending
+CLM-2609-0104,EMP-033,Sinta Dewi,Finance,2026-09-23,Meals,Meals for finance work,284000,RCT-2609-0104,Approved,Pending
+CLM-2609-0105,EMP-034,Taufik Hidayat,Facilities,2026-09-30,Communication,Communication for facilities work,413000,RCT-2609-0105,Approved,Paid
+CLM-2609-0106,EMP-035,Umi Kalsum,Education,2026-09-18,Communication,Communication for education work,366000,RCT-2609-0106,Approved,Pending
+CLM-2609-0107,EMP-036,Vina Amelia,Community Programme,2026-09-19,Communication,Communication for community programme work,397000,RCT-2609-0107,Approved,Paid
+CLM-2609-0108,EMP-001,Sari Wulandari,Secretariat,2026-09-23,Programme Support,Programme Support for secretariat work,784000,RCT-2609-0108,Approved,Pending
+CLM-2609-0109,EMP-002,Budi Hartono,Education,2026-09-20,Supplies,Supplies for education work,874000,RCT-2609-0109,Approved,Pending
+CLM-2609-0110,EMP-003,Maya Kusuma,Finance,2026-09-18,Transport,Transport for finance work,157000,RCT-2609-0110,Approved,Paid
+CLM-2609-0111,EMP-004,Andi Pratama,Facilities,2026-09-26,Meals,Meals for facilities work,564000,RCT-2609-0111,Approved,Paid
+CLM-2609-0112,EMP-005,Lestari Dewi,Community Programme,2026-09-05,Meals,Meals for community programme work,811000,RCT-2609-0112,Approved,Paid
+CLM-2609-0113,EMP-006,Raka Firmansyah,Finance,2026-09-17,Transport,Transport for finance work,494000,RCT-2609-0113,Approved,Paid
+CLM-2609-0114,EMP-007,Nina Oktavia,Education,2026-09-12,Transport,Transport for education work,791000,RCT-2609-0114,Approved,Paid
+CLM-2609-0115,EMP-008,Hendra Saputra,Facilities,2026-09-16,Programme Support,Programme Support for facilities work,124000,RCT-2609-0115,Approved,Pending
+CLM-2609-0116,EMP-009,Putri Anggraini,Secretariat,2026-09-03,Communication,Communication for secretariat work,105000,RCT-2609-0116,Approved,Paid
+CLM-2609-0117,EMP-010,Yoga Mahendra,Community Programme,2026-09-20,Supplies,Supplies for community programme work,413000,RCT-2609-0117,Approved,Paid
+CLM-2609-0118,EMP-011,Dian Puspita,Education,2026-09-09,Transport,Transport for education work,241000,RCT-2609-0118,Approved,Paid
+CLM-2609-0119,EMP-012,Fajar Nugroho,Finance,2026-09-03,Supplies,Supplies for finance work,884000,RCT-2609-0119,Approved,Paid
+CLM-2609-0120,EMP-013,Intan Permata,Secretariat,2026-09-30,Transport,Transport for secretariat work,843000,RCT-2609-0120,Approved,Paid
+CLM-2609-0121,EMP-014,Rizky Ramadhan,Community Programme,2026-09-21,Communication,Communication for community programme work,345000,RCT-2609-0121,Approved,Paid
+CLM-2609-0122,EMP-015,Wulan Sari,Education,2026-09-02,Transport,Transport for education work,798000,RCT-2609-0122,Approved,Paid
+CLM-2609-0123,EMP-016,Agus Setiawan,Facilities,2026-09-27,Supplies,Supplies for facilities work,831000,RCT-2609-0123,Approved,Paid
+CLM-2609-0124,EMP-017,Citra Melati,Secretariat,2026-09-09,Communication,Communication for secretariat work,812000,RCT-2609-0124,Approved,Pending
+CLM-2609-0125,EMP-018,Dimas Pratama,Education,2026-09-11,Programme Support,Programme Support for education work,543000,RCT-2609-0125,Approved,Paid
+CLM-2609-0126,EMP-019,Eka Susanti,Finance,2026-09-15,Programme Support,Programme Support for finance work,58000,RCT-2609-0126,Approved,Pending
+CLM-2609-0127,EMP-020,Farhan Yusuf,Community Programme,2026-09-16,Supplies,Supplies for community programme work,108000,RCT-2609-0127,Approved,Paid
+CLM-2609-0128,EMP-021,Gita Maharani,Education,2026-09-01,Transport,Transport for education work,147000,RCT-2609-0128,Approved,Paid
+CLM-2609-0129,EMP-022,Hasan Basri,Facilities,2026-09-08,Supplies,Supplies for facilities work,786000,RCT-2609-0129,Approved,Pending
+CLM-2609-0130,EMP-023,Indah Lestari,Secretariat,2026-09-02,Supplies,Supplies for secretariat work,363000,RCT-2609-0130,Approved,Paid
+CLM-2609-0131,EMP-024,Joko Santoso,Community Programme,2026-09-27,Supplies,Supplies for community programme work,821000,RCT-2609-0131,Approved,Paid
+CLM-2609-0132,EMP-025,Kartika Ayu,Education,2026-09-03,Supplies,Supplies for education work,455000,RCT-2609-0132,Approved,Pending
+CLM-2609-0133,EMP-026,Luki Hermawan,Finance,2026-09-12,Supplies,Supplies for finance work,50000,RCT-2609-0133,Approved,Paid
+CLM-2609-0134,EMP-027,Mira Handayani,Secretariat,2026-09-28,Transport,Transport for secretariat work,144000,RCT-2609-0134,Approved,Paid
+CLM-2609-0135,EMP-028,Nanda Wijaya,Education,2026-09-15,Transport,Transport for education work,612000,RCT-2609-0135,Approved,Paid
+CLM-2609-0136,EMP-029,Oki Prasetyo,Facilities,2026-09-12,Transport,Transport for facilities work,399000,RCT-2609-0136,Approved,Paid
+CLM-2609-0137,EMP-030,Putu Artha,Community Programme,2026-09-29,Meals,Meals for community programme work,739000,RCT-2609-0137,Approved,Paid
+CLM-2609-0138,EMP-031,Qonita Zahra,Education,2026-09-13,Meals,Meals for education work,177000,RCT-2609-0138,Approved,Paid
+CLM-2609-0139,EMP-032,Rian Saputra,Secretariat,2026-09-15,Meals,Meals for secretariat work,803000,RCT-2609-0139,Approved,Paid
+CLM-2609-0140,EMP-033,Sinta Dewi,Finance,2026-09-15,Programme Support,Programme Support for finance work,435000,RCT-2609-0140,Approved,Paid
+CLM-2609-0141,EMP-034,Taufik Hidayat,Facilities,2026-09-28,Communication,Communication for facilities work,256000,RCT-2609-0141,Approved,Paid
+CLM-2609-0142,EMP-035,Umi Kalsum,Education,2026-09-27,Transport,Transport for education work,527000,RCT-2609-0142,Approved,Paid
+CLM-2609-0143,EMP-036,Vina Amelia,Community Programme,2026-09-19,Communication,Communication for community programme work,701000,RCT-2609-0143,Approved,Pending
+CLM-2609-0144,EMP-001,Sari Wulandari,Secretariat,2026-09-17,Transport,Transport for secretariat work,397000,RCT-2609-0144,Approved,Paid
+CLM-2609-0145,EMP-002,Budi Hartono,Education,2026-09-12,Programme Support,Programme Support for education work,256000,RCT-2609-0145,Approved,Pending
+CLM-2609-0146,EMP-003,Maya Kusuma,Finance,2026-09-27,Transport,Transport for finance work,595000,RCT-2609-0146,Approved,Paid
+CLM-2609-0147,EMP-004,Andi Pratama,Facilities,2026-09-07,Transport,Transport for facilities work,491000,RCT-2609-0147,Approved,Pending
+CLM-2609-0148,EMP-005,Lestari Dewi,Community Programme,2026-09-10,Programme Support,Programme Support for community programme work,196000,RCT-2609-0148,Approved,Pending
+CLM-2609-0149,EMP-006,Raka Firmansyah,Finance,2026-09-11,Meals,Meals for finance work,506000,RCT-2609-0149,Approved,Pending
+CLM-2609-0150,EMP-007,Nina Oktavia,Education,2026-09-15,Supplies,Supplies for education work,200000,RCT-2609-0150,Approved,Paid
+CLM-2609-0151,EMP-008,Hendra Saputra,Facilities,2026-09-14,Supplies,Supplies for facilities work,573000,RCT-2609-0151,Approved,Paid
+CLM-2609-0152,EMP-009,Putri Anggraini,Secretariat,2026-09-14,Meals,Meals for secretariat work,557000,RCT-2609-0152,Approved,Pending
+CLM-2609-0153,EMP-010,Yoga Mahendra,Community Programme,2026-09-30,Supplies,Supplies for community programme work,83000,RCT-2609-0153,Approved,Paid
+CLM-2609-0154,EMP-011,Dian Puspita,Education,2026-09-03,Transport,Transport for education work,325000,RCT-2609-0154,Approved,Pending
+CLM-2609-0155,EMP-012,Fajar Nugroho,Finance,2026-09-05,Transport,Transport for finance work,327000,RCT-2609-0155,Approved,Paid
+CLM-2609-0156,EMP-013,Intan Permata,Secretariat,2026-09-04,Meals,Meals for secretariat work,519000,RCT-2609-0156,Approved,Pending
+CLM-2609-0157,EMP-014,Rizky Ramadhan,Community Programme,2026-09-15,Communication,Communication for community programme work,591000,RCT-2609-0157,Approved,Paid
+CLM-2609-0158,EMP-015,Wulan Sari,Education,2026-09-21,Transport,Transport for education work,470000,RCT-2609-0158,Approved,Pending
+CLM-2609-0159,EMP-016,Agus Setiawan,Facilities,2026-09-02,Communication,Communication for facilities work,653000,RCT-2609-0159,Approved,Paid
+CLM-2609-0160,EMP-017,Citra Melati,Secretariat,2026-09-28,Meals,Meals for secretariat work,690000,RCT-2609-0160,Approved,Paid
+CLM-2609-0161,EMP-018,Dimas Pratama,Education,2026-09-22,Supplies,Supplies for education work,550000,RCT-2609-0161,Approved,Pending
+CLM-2609-0162,EMP-019,Eka Susanti,Finance,2026-09-17,Transport,Transport for finance work,621000,RCT-2609-0162,Approved,Paid
+CLM-2609-0163,EMP-020,Farhan Yusuf,Community Programme,2026-09-10,Meals,Meals for community programme work,166000,RCT-2609-0163,Approved,Paid
+CLM-2609-0164,EMP-021,Gita Maharani,Education,2026-09-26,Supplies,Supplies for education work,598000,RCT-2609-0164,Approved,Paid
+CLM-2609-0165,EMP-022,Hasan Basri,Facilities,2026-09-16,Communication,Communication for facilities work,790000,RCT-2609-0165,Approved,Pending
+CLM-2609-0166,EMP-023,Indah Lestari,Secretariat,2026-09-13,Communication,Communication for secretariat work,192000,RCT-2609-0166,Approved,Paid
+CLM-2609-0167,EMP-024,Joko Santoso,Community Programme,2026-09-21,Transport,Transport for community programme work,100000,RCT-2609-0167,Approved,Paid
+CLM-2609-0168,EMP-025,Kartika Ayu,Education,2026-09-21,Meals,Meals for education work,758000,RCT-2609-0168,Approved,Paid
+CLM-2609-0169,EMP-026,Luki Hermawan,Finance,2026-09-10,Programme Support,Programme Support for finance work,232000,RCT-2609-0169,Approved,Paid
+CLM-2609-0170,EMP-027,Mira Handayani,Secretariat,2026-09-10,Transport,Transport for secretariat work,697000,RCT-2609-0170,Approved,Pending
+CLM-2609-0171,EMP-028,Nanda Wijaya,Education,2026-09-04,Transport,Transport for education work,607000,RCT-2609-0171,Approved,Pending
+CLM-2609-0172,EMP-029,Oki Prasetyo,Facilities,2026-09-26,Supplies,Supplies for facilities work,230000,RCT-2609-0172,Approved,Paid
+CLM-2609-0173,EMP-030,Putu Artha,Community Programme,2026-09-23,Programme Support,Programme Support for community programme work,263000,RCT-2609-0173,Approved,Paid
+CLM-2609-0174,EMP-031,Qonita Zahra,Education,2026-09-09,Meals,Meals for education work,565000,RCT-2609-0174,Approved,Pending
+CLM-2609-0175,EMP-032,Rian Saputra,Secretariat,2026-09-19,Communication,Communication for secretariat work,244000,RCT-2609-0175,Approved,Pending
+CLM-2609-0176,EMP-033,Sinta Dewi,Finance,2026-09-29,Supplies,Supplies for finance work,887000,RCT-2609-0176,Approved,Paid
+CLM-2609-0177,EMP-034,Taufik Hidayat,Facilities,2026-09-26,Transport,Transport for facilities work,891000,RCT-2609-0177,Approved,Paid
+CLM-2609-0178,EMP-035,Umi Kalsum,Education,2026-09-05,Meals,Meals for education work,843000,RCT-2609-0178,Approved,Paid
+CLM-2609-0179,EMP-036,Vina Amelia,Community Programme,2026-09-09,Communication,Communication for community programme work,342000,RCT-2609-0179,Approved,Paid
+CLM-2609-0180,EMP-001,Sari Wulandari,Secretariat,2026-09-03,Meals,Meals for secretariat work,684000,RCT-2609-0180,Approved,Pending
+CLM-2609-0181,EMP-002,Budi Hartono,Education,2026-09-21,Meals,Meals for education work,256000,RCT-2609-0181,Approved,Paid
+CLM-2609-0182,EMP-003,Maya Kusuma,Finance,2026-09-10,Programme Support,Programme Support for finance work,243000,RCT-2609-0182,Approved,Pending
+CLM-2609-0183,EMP-004,Andi Pratama,Facilities,2026-09-04,Communication,Communication for facilities work,743000,RCT-2609-0183,Approved,Paid
+CLM-2609-0184,EMP-005,Lestari Dewi,Community Programme,2026-09-12,Programme Support,Programme Support for community programme work,170000,RCT-2609-0184,Approved,Paid
+CLM-2609-0185,EMP-006,Raka Firmansyah,Finance,2026-09-07,Meals,Meals for finance work,592000,RCT-2609-0185,Approved,Paid
+CLM-2609-0186,EMP-007,Nina Oktavia,Education,2026-09-15,Transport,Transport for education work,724000,RCT-2609-0186,Approved,Paid
+CLM-2609-0187,EMP-008,Hendra Saputra,Facilities,2026-09-06,Supplies,Supplies for facilities work,358000,RCT-2609-0187,Approved,Pending
+CLM-2609-0188,EMP-009,Putri Anggraini,Secretariat,2026-09-02,Programme Support,Programme Support for secretariat work,527000,RCT-2609-0188,Approved,Paid
+CLM-2609-0189,EMP-010,Yoga Mahendra,Community Programme,2026-09-22,Meals,Meals for community programme work,62000,RCT-2609-0189,Approved,Paid
+CLM-2609-0190,EMP-011,Dian Puspita,Education,2026-09-30,Supplies,Supplies for education work,81000,RCT-2609-0190,Approved,Pending
+CLM-2609-0191,EMP-012,Fajar Nugroho,Finance,2026-09-03,Meals,Meals for finance work,165000,RCT-2609-0191,Approved,Pending
+CLM-2609-0192,EMP-013,Intan Permata,Secretariat,2026-09-30,Transport,Transport for secretariat work,141000,RCT-2609-0192,Approved,Paid
+CLM-2609-0193,EMP-014,Rizky Ramadhan,Community Programme,2026-09-16,Supplies,Supplies for community programme work,472000,RCT-2609-0193,Approved,Paid
+CLM-2609-0194,EMP-015,Wulan Sari,Education,2026-09-07,Communication,Communication for education work,411000,RCT-2609-0194,Approved,Paid
+CLM-2609-0195,EMP-016,Agus Setiawan,Facilities,2026-09-09,Supplies,Supplies for facilities work,283000,RCT-2609-0195,Approved,Paid
+CLM-2609-0196,EMP-017,Citra Melati,Secretariat,2026-09-06,Programme Support,Programme Support for secretariat work,185000,RCT-2609-0196,Approved,Paid
+CLM-2609-0197,EMP-018,Dimas Pratama,Education,2026-09-07,Transport,Transport for education work,56000,RCT-2609-0197,Approved,Paid
+CLM-2609-0198,EMP-019,Eka Susanti,Finance,2026-09-12,Meals,Meals for finance work,132000,RCT-2609-0198,Approved,Pending
+CLM-2609-0199,EMP-020,Farhan Yusuf,Community Programme,2026-09-21,Programme Support,Programme Support for community programme work,363000,RCT-2609-0199,Approved,Paid
+CLM-2609-0200,EMP-021,Gita Maharani,Education,2026-09-01,Meals,Meals for education work,555000,RCT-2609-0200,Approved,Paid

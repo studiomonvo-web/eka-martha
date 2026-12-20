@@ -1,0 +1,11 @@
+location_id,document_name,location,format,update_frequency,notes
+LOC-01,Monthly transaction register,Finance/2026/09/Register,Excel,Monthly,Working file. Not the signed report.
+LOC-02,Supporting documents,Finance/2026/09/Documents,PDF,As received,File name should carry the document reference.
+LOC-03,Bank statement,Finance/2026/09/Bank,PDF,Monthly,Statement arrives by email from the bank desk.
+LOC-04,Cash book,Finance/2026/09/Bank,Excel,Monthly,Same folder as the statement.
+LOC-05,Expense claims,Finance/2026/09/Claims,Excel,Weekly,Receipts sit beside the sheet.
+LOC-06,Payroll files,Finance/2026/09/Payroll,Excel,Monthly,"Master, register, and payment sheet."
+LOC-07,Budget workbook,Finance/2026/Budget,Excel,Monthly,Twelve-month file.
+LOC-08,Close checklist,Finance/2026/09/Close,Excel,Monthly,Status note is a PDF in the same folder.
+LOC-09,Request queue,Finance/Queue,Excel,Weekly,One running file.
+LOC-10,Procedures,Finance/Procedures,Word,When the step changes,The expense procedure lives here.

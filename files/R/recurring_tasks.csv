@@ -1,0 +1,11 @@
+task_id,task_name,frequency,owner,due_rule,source_file,next_due,notes
+RC-01,Transaction register review,Monthly,Finance administrator,By the third working day,transactions.csv,2026-10-06,September file is the model.
+RC-02,Document match,Monthly,Finance administrator,With the register review,supporting_documents.csv,2026-10-06,Match id and reference together.
+RC-03,Expense claim check,Weekly,Finance administrator,Each Monday,expense_claims.csv,2026-10-06,Do not reject a claim for a missing receipt. Ask.
+RC-04,Bank reconciliation,Monthly,Finance administrator,When the statement arrives,cash_book.csv and bank_statement.csv,2026-10-08,Openings are stated in the request. Adjusted totals must agree.
+RC-05,Budget check,Monthly,Finance administrator,With the management note,budget.csv,2026-10-09,"If the description does not explain a large variance, say so."
+RC-06,Payroll match,Monthly,Finance administrator,Two days before transfer,payroll files,2026-10-07,Flat cooperative deduction only. No tax computation.
+RC-07,Invoice chase,Weekly,Finance administrator,Each Tuesday,invoices.csv,2026-10-07,Overdue first.
+RC-08,Request queue,Weekly,Finance administrator,Each Monday,finance_requests.csv,2026-10-06,Blocked and overdue before new requests.
+RC-09,Month-end checklist,Monthly,Finance administrator,First week of the next month,month_end_items.csv,2026-10-06,Do not close with a blocker open.
+RC-10,Weekly note to the finance manager,Weekly,Finance administrator,Friday,weekly_activity.csv,2026-10-10,Only what is in the log.

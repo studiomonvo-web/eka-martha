@@ -1,0 +1,13 @@
+activity_id,date,task,category,status,issue,follow_up,deadline,owner
+WK-01,2026-09-29,Reviewed the September transaction register,Transactions,Completed,,,2026-09-30,Maya Kusuma
+WK-02,2026-09-29,Matched the document list to the register,Documents,Completed,,,2026-09-30,Fajar Nugroho
+WK-03,2026-09-30,Classified September expense claims,Expenses,Completed,,,2026-09-30,Sinta Dewi
+WK-04,2026-09-30,Drafted the cash movement totals,Cash,Completed,,,2026-09-30,Maya Kusuma
+WK-05,2026-10-01,Checked the payroll register against the master,Payroll,Completed,,,2026-10-01,Fajar Nugroho
+WK-06,2026-10-01,Filed verified September documents,Documents,Completed,,,2026-10-02,Sinta Dewi
+WK-07,2026-10-02,Reconciled the cash book to the statement,Bank,Pending,Two cheques and one receipt still open. Adjusted totals not yet written up.,Finish the reconciliation statement,2026-10-03,Maya Kusuma
+WK-08,2026-10-02,Chased the facilities invoice approvals,Invoices,Blocked,Approvals are not on the file.,Ask facilities for the two approvals,2026-10-02,Fajar Nugroho
+WK-09,2026-10-02,Posted the community grant receipt,Bank,Pending,The credit is on the statement and not in the cash book.,Post it only after Raka confirms the grant,2026-10-03,Sinta Dewi
+WK-010,2026-10-01,Cleared the request queue,Requests,Pending,Nine requests are past their deadline.,Send Monday's chase list,2026-10-06,Maya Kusuma
+WK-011,2026-10-03,Started the September close checklist,Close,Pending,,Finish the overdue items before calling the month closed,2026-10-03,Fajar Nugroho
+WK-012,2026-10-03,Asked education for the category names that do not match,Reporting,Pending,Education used category names that are not on the list.,Send the names back for confirmation,2026-10-08,Sinta Dewi

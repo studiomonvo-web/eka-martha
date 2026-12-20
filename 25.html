@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>25 — Aged receivables follow-up — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case 25</span></nav>
+<p class="kicker">Case 25 · Later · Careful</p>
+<h1 class="display">Aged receivables follow-up</h1>
+<p class="byline">Read on 3 October 2026</p>
+<figure class="case-cover"><img src="assets/cases/c25.jpg" loading="lazy" alt="Case 25 — Aged receivables follow-up"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>The foundation invoices partners and schools for training and programme fees. Some money is late. The manager wants the overdue list aged and ranked so the follow-ups go out in the right order.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>Raka wrote: "Read the receivables as at 3 October. Age every open invoice, rank the follow-ups, and give me the list with who to contact. Do not write off anything."</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>receivables.csv</strong><span class="cols">invoice_no, customer, invoice_date, due_date, amount, amount_received, contact, status</span></span><span class="rows">96 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Compute outstanding for each open invoice.</li>
+<li>Age it from the due date to 3 October.</li>
+<li>Rank the follow-ups.</li>
+<li>Put it in receivables_ageing.xlsx.</li>
+<li>Write a short note: total outstanding and the top follow-ups.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>As at 3 October 2026, age each invoice from its due_date: Current, 1-30, 31-60, or 61+ days.</li>
+<li>status may be Open, Partly paid, or Paid. A Paid invoice is not aged.</li>
+<li>Outstanding = amount minus amount_received. A negative outstanding is an exception.</li>
+<li>An invoice with no contact is still listed, with the contact left blank.</li>
+<li>Rank follow-ups: 61+ first, then 31-60, then 1-30.</li>
+<li>Do not write off any invoice.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>ageing schedule</li>
+<li>ranked follow-up list</li>
+<li>receivables_ageing.xlsx</li>
+<li>a short note</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>Aging buckets foot to the total outstanding.</li>
+<li>Part payments are shown, not hidden.</li>
+<li>Contacts are copied as written.</li>
+<li>No invoice is written off.</li>
+<li>The note names the top follow-ups and the next action.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Aging what customers still owe and deciding, from the row itself, who gets chased first.</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>receivables.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>invoice_no</th><th>customer</th><th>invoice_date</th><th>due_date</th><th>amount</th><th>amount_received</th><th>contact</th><th>status</th></tr></thead>
+    <tbody><tr><td>INV-2609-228</td><td>SMK Karya</td><td>2026-06-05</td><td>2026-07-07</td><td>22229000</td><td>1500000</td><td>bendahara@yayasan.id</td><td>Partly paid</td></tr><tr><td>INV-2606-100</td><td>SDN 1 Malang</td><td>2026-06-25</td><td>2026-08-21</td><td>38466000</td><td>0</td><td>admin@sekolah.id</td><td>Open</td></tr><tr><td>INV-2607-794</td><td>SMP Negeri 3</td><td>2026-06-19</td><td>2026-07-02</td><td>9566000</td><td>0</td><td>raka@partner.id</td><td>Open</td></tr><tr><td>INV-2607-565</td><td>PT Bina Siswa</td><td>2026-06-19</td><td>2026-09-08</td><td>3322000</td><td>0</td><td></td><td>Open</td></tr><tr><td>INV-2608-840</td><td>SMP Negeri 3</td><td>2026-06-23</td><td>2026-07-22</td><td>32049000</td><td>0</td><td>raka@partner.id</td><td>Open</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/25/25.zip">Download case 25</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+
+<nav class="neighbours">
+  <a class="prev" href="24.html"><span class="kicker">Previous</span><span class="title">24 · Two-bank reconciliation</span></a>
+  <a class="next" href="26.html"><span class="kicker">Next</span><span class="title">26 · Restricted fund tracking</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready','yes','closed','received','filed','in use'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information','no','open','expected'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

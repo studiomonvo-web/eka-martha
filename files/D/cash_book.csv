@@ -1,0 +1,159 @@
+entry_id,entry_date,description,reference,movement,payment_method,amount
+CB-2609-0001,2026-09-10,Service of the water pump,MV-2609-0001,Receipt,Cash,426000
+CB-2609-0002,2026-09-03,Tea and water for the parents' meeting,MV-2609-0002,Payment,Cheque,122000
+CB-2609-0003,2026-09-01,Simple lunch for the working group,MV-2609-0003,Payment,Transfer,675000
+CB-2609-0004,2026-09-01,Water charges for the month,MV-2609-0004,Payment,Cash,5471000
+CB-2609-0005,2026-09-02,Repair of classroom chairs,MV-2609-0005,Receipt,Transfer,851000
+CB-2609-0006,2026-09-02,Translation of a short notice,MV-2609-0006,Receipt,Transfer,1692000
+CB-2609-0007,2026-09-20,Whiteboard markers for classrooms,MV-2609-0007,Payment,Cash,558000
+CB-2609-0008,2026-09-01,Translation of a short notice,MV-2609-0008,Payment,Cash,513000
+CB-2609-0009,2026-09-08,Postage for official letters,MV-2609-0009,Receipt,Transfer,827000
+CB-2609-0010,2026-09-05,Phone credit for programme staff,MV-2609-0010,Payment,Debit Card,805000
+CB-2609-0011,2026-09-04,Mobile data for field staff,MV-2609-0011,Payment,Debit Card,1285000
+CB-2609-0012,2026-09-16,Local transport for facilitators,MV-2609-0012,Payment,Transfer,997000
+CB-2609-0013,2026-09-24,Materials for the community class,MV-2609-0013,Receipt,Transfer,1591000
+CB-2609-0014,2026-09-15,Exercise books for the store,MV-2609-0014,Receipt,Cash,1268000
+CB-2609-0015,2026-09-11,Workbooks for the afternoon programme,MV-2609-0015,Payment,Debit Card,7130000
+CB-2609-0016,2026-09-13,Repair of classroom chairs,MV-2609-0016,Payment,Transfer,667000
+CB-2609-0017,2026-09-10,Art supplies for the Saturday group,MV-2609-0017,Payment,Transfer,6091000
+CB-2609-0018,2026-09-21,Repair of classroom chairs,MV-2609-0018,Payment,Cash,3090000
+CB-2609-0019,2026-09-01,Postage for official letters,MV-2609-0019,Payment,Cheque,1318000
+CB-2609-0020,2026-09-10,Refreshments for the monthly briefing,MV-2609-0020,Payment,Transfer,88000
+CB-2609-0021,2026-09-04,Tea and water for the parents' meeting,MV-2609-0021,Payment,Transfer,248000
+CB-2609-0022,2026-09-18,Whiteboard markers for classrooms,MV-2609-0022,Receipt,Transfer,1116000
+CB-2609-0023,2026-09-12,Art supplies for the Saturday group,MV-2609-0023,Payment,Cash,7254000
+CB-2609-0024,2026-09-01,Internet service for the office,MV-2609-0024,Receipt,Cash,1394000
+CB-2609-0025,2026-09-18,Motorcycle fuel for outreach,MV-2609-0025,Payment,Cash,272000
+CB-2609-0026,2026-09-19,Local transport for facilitators,MV-2609-0026,Receipt,Transfer,275000
+CB-2609-0027,2026-09-19,Whiteboard markers for classrooms,MV-2609-0027,Payment,Cash,1521000
+CB-2609-0028,2026-09-06,Replacement of door locks,MV-2609-0028,Payment,Transfer,8476000
+CB-2609-0029,2026-09-11,Postage for official letters,MV-2609-0029,Payment,Cheque,1090000
+CB-2609-0030,2026-09-06,Simple lunch for the working group,MV-2609-0030,Payment,Cash,888000
+CB-2609-0031,2026-09-07,Mobile data for field staff,MV-2609-0031,Receipt,Cash,853000
+CB-2609-0032,2026-09-13,Local transport for facilitators,MV-2609-0032,Payment,Cash,492000
+CB-2609-0033,2026-09-17,Whiteboard markers for classrooms,MV-2609-0033,Payment,Cash,1347000
+CB-2609-0034,2026-09-14,Compound lighting charge,MV-2609-0034,Receipt,Transfer,5151000
+CB-2609-0035,2026-09-02,Materials for the community class,MV-2609-0035,Payment,Debit Card,6981000
+CB-2609-0036,2026-09-01,Phone credit for programme staff,MV-2609-0036,Payment,Debit Card,1345000
+CB-2609-0037,2026-09-18,Toner for the office printer,MV-2609-0037,Receipt,Transfer,806000
+CB-2609-0038,2026-09-03,Internet service for the office,MV-2609-0038,Payment,Transfer,657000
+CB-2609-0039,2026-09-07,Courier of signed documents,MV-2609-0039,Receipt,Cash,374000
+CB-2609-0040,2026-09-03,Art supplies for the Saturday group,MV-2609-0040,Payment,Cheque,7430000
+CB-2609-0041,2026-09-18,Fuel for the field visit,MV-2609-0041,Receipt,Cash,722000
+CB-2609-0042,2026-09-04,Service of the water pump,MV-2609-0042,Receipt,Transfer,5836000
+CB-2609-0043,2026-09-09,Whiteboard markers for classrooms,MV-2609-0043,Payment,Transfer,1410000
+CB-2609-0044,2026-09-06,Tea and water for the parents' meeting,MV-2609-0044,Payment,Debit Card,81000
+CB-2609-0045,2026-09-18,Water charges for the month,MV-2609-0045,Receipt,Cash,5888000
+CB-2609-0046,2026-09-12,Mobile data for field staff,MV-2609-0046,Payment,Cash,854000
+CB-2609-0047,2026-09-22,Refreshments for the monthly briefing,MV-2609-0047,Receipt,Cash,742000
+CB-2609-0048,2026-09-18,Workbooks for the afternoon programme,MV-2609-0048,Payment,Debit Card,3975000
+CB-2609-0049,2026-09-19,Motorcycle fuel for outreach,MV-2609-0049,Receipt,Cash,879000
+CB-2609-0050,2026-09-05,Motorcycle fuel for outreach,MV-2609-0050,Payment,Debit Card,874000
+CB-2609-0051,2026-09-23,Printed handouts for facilitators,MV-2609-0051,Payment,Cheque,6306000
+CB-2609-0052,2026-09-07,Electricity for the main block,MV-2609-0052,Payment,Cheque,2531000
+CB-2609-0053,2026-09-20,Exercise books for the store,MV-2609-0053,Receipt,Transfer,1157000
+CB-2609-0054,2026-09-07,Toner for the office printer,MV-2609-0054,Payment,Cash,1002000
+CB-2609-0055,2026-09-17,Local transport for facilitators,MV-2609-0055,Payment,Cheque,647000
+CB-2609-0056,2026-09-10,Whiteboard markers for classrooms,MV-2609-0056,Payment,Cash,675000
+CB-2609-0057,2026-09-11,Fuel for the field visit,MV-2609-0057,Payment,Transfer,877000
+CB-2609-0058,2026-09-23,Art supplies for the Saturday group,MV-2609-0058,Receipt,Cash,7373000
+CB-2609-0059,2026-09-13,Postage for official letters,MV-2609-0059,Payment,Transfer,812000
+CB-2609-0060,2026-09-08,Postage for official letters,MV-2609-0060,Payment,Transfer,1227000
+CB-2609-0061,2026-09-18,Repair of classroom chairs,MV-2609-0061,Payment,Cheque,7778000
+CB-2609-0062,2026-09-01,Workbooks for the afternoon programme,MV-2609-0062,Payment,Cheque,5206000
+CB-2609-0063,2026-09-01,Phone credit for programme staff,MV-2609-0063,Payment,Cash,463000
+CB-2609-0064,2026-09-23,Service of the water pump,MV-2609-0064,Payment,Cash,860000
+CB-2609-0065,2026-09-10,Refreshments for the monthly briefing,MV-2609-0065,Payment,Transfer,863000
+CB-2609-0066,2026-09-02,Compound lighting charge,MV-2609-0066,Payment,Transfer,3760000
+CB-2609-0067,2026-09-21,Printed handouts for facilitators,MV-2609-0067,Payment,Debit Card,1921000
+CB-2609-0068,2026-09-21,Refreshments for the monthly briefing,MV-2609-0068,Payment,Transfer,185000
+CB-2609-0069,2026-09-19,External bookkeeping support for the week,MV-2609-0069,Payment,Cheque,1664000
+CB-2609-0070,2026-09-06,Tea and water for the parents' meeting,MV-2609-0070,Payment,Debit Card,776000
+CB-2609-0071,2026-09-16,Water charges for the month,MV-2609-0071,Payment,Debit Card,755000
+CB-2609-0072,2026-09-15,Honorarium for a guest facilitator,MV-2609-0072,Payment,Debit Card,1269000
+CB-2609-0073,2026-09-12,Motorcycle fuel for outreach,MV-2609-0073,Receipt,Cash,1340000
+CB-2609-0074,2026-09-01,Water charges for the month,MV-2609-0074,Receipt,Transfer,1476000
+CB-2609-0075,2026-09-04,Postage for official letters,MV-2609-0075,Payment,Debit Card,200000
+CB-2609-0076,2026-09-07,Refreshments for the monthly briefing,MV-2609-0076,Payment,Debit Card,864000
+CB-2609-0077,2026-09-15,Refreshments for the monthly briefing,MV-2609-0077,Receipt,Transfer,244000
+CB-2609-0078,2026-09-01,Repair of classroom chairs,MV-2609-0078,Receipt,Transfer,4276000
+CB-2609-0079,2026-09-01,External bookkeeping support for the week,MV-2609-0079,Payment,Transfer,2868000
+CB-2609-0080,2026-09-06,Fuel for the field visit,MV-2609-0080,Receipt,Cash,338000
+CB-2609-0081,2026-09-20,Simple lunch for the working group,MV-2609-0081,Payment,Cash,639000
+CB-2609-0082,2026-09-07,Repair of classroom chairs,MV-2609-0082,Payment,Transfer,655000
+CB-2609-0083,2026-09-23,Tea and water for the parents' meeting,MV-2609-0083,Payment,Cash,563000
+CB-2609-0084,2026-09-09,Courier of signed documents,MV-2609-0084,Receipt,Cash,982000
+CB-2609-0085,2026-09-02,Materials for the community class,MV-2609-0085,Payment,Transfer,6745000
+CB-2609-0086,2026-09-12,Materials for the community class,MV-2609-0086,Payment,Cash,6933000
+CB-2609-0087,2026-09-01,Materials for the community class,MV-2609-0087,Receipt,Cash,4442000
+CB-2609-0088,2026-09-15,Compound lighting charge,MV-2609-0088,Payment,Transfer,4218000
+CB-2609-0089,2026-09-10,Folders and binding covers,MV-2609-0089,Payment,Cash,1549000
+CB-2609-0090,2026-09-09,Local transport for facilitators,MV-2609-0090,Payment,Cheque,238000
+CB-2609-0091,2026-09-10,Mobile data for field staff,MV-2609-0091,Payment,Cheque,1278000
+CB-2609-0092,2026-09-20,Repair of classroom chairs,MV-2609-0092,Payment,Cheque,4997000
+CB-2609-0093,2026-09-23,Materials for the community class,MV-2609-0093,Receipt,Cash,1388000
+CB-2609-0094,2026-09-18,Drinking water delivery,MV-2609-0094,Receipt,Transfer,2754000
+CB-2609-0095,2026-09-09,Materials for the community class,MV-2609-0095,Payment,Transfer,806000
+CB-2609-0096,2026-09-04,Motorcycle fuel for outreach,MV-2609-0096,Receipt,Transfer,1159000
+CB-2609-0097,2026-09-06,Compound lighting charge,MV-2609-0097,Payment,Transfer,1128000
+CB-2609-0098,2026-09-01,Whiteboard markers for classrooms,MV-2609-0098,Payment,Transfer,861000
+CB-2609-0099,2026-09-14,Internet service for the office,MV-2609-0099,Payment,Cheque,466000
+CB-2609-0100,2026-09-01,Fuel for the field visit,MV-2609-0100,Receipt,Cash,989000
+CB-2609-0101,2026-09-15,Whiteboard markers for classrooms,MV-2609-0101,Receipt,Cash,555000
+CB-2609-0102,2026-09-01,Tea and water for the parents' meeting,MV-2609-0102,Payment,Cheque,805000
+CB-2609-0103,2026-09-23,Motorcycle fuel for outreach,MV-2609-0103,Payment,Transfer,630000
+CB-2609-0104,2026-09-24,Printed handouts for facilitators,MV-2609-0104,Receipt,Transfer,6253000
+CB-2609-0105,2026-09-10,Phone credit for programme staff,MV-2609-0105,Payment,Transfer,1177000
+CB-2609-0106,2026-09-16,Mobile data for field staff,MV-2609-0106,Receipt,Transfer,1037000
+CB-2609-0107,2026-09-04,Service of the water pump,MV-2609-0107,Receipt,Transfer,7610000
+CB-2609-0108,2026-09-03,Postage for official letters,MV-2609-0108,Payment,Transfer,212000
+CB-2609-0109,2026-09-14,Refreshments for the monthly briefing,MV-2609-0109,Payment,Debit Card,366000
+CB-2609-0110,2026-09-24,Service of the water pump,MV-2609-0110,Receipt,Cash,3947000
+CB-2609-0111,2026-09-06,Folders and binding covers,MV-2609-0111,Payment,Cheque,1106000
+CB-2609-0112,2026-09-18,Motorcycle fuel for outreach,MV-2609-0112,Payment,Cheque,1190000
+CB-2609-0113,2026-09-17,Local transport for facilitators,MV-2609-0113,Payment,Transfer,1355000
+CB-2609-0114,2026-09-14,Drinking water delivery,MV-2609-0114,Payment,Transfer,4930000
+CB-2609-0115,2026-09-22,Electricity for the main block,MV-2609-0115,Receipt,Transfer,5422000
+CB-2609-0116,2026-09-19,Plumbing repair in the wash block,MV-2609-0116,Payment,Cheque,6116000
+CB-2609-0117,2026-09-11,Courier of signed documents,MV-2609-0117,Payment,Debit Card,777000
+CB-2609-0118,2026-09-07,Water charges for the month,MV-2609-0118,Payment,Debit Card,4225000
+CB-2609-0119,2026-09-01,Toner for the office printer,MV-2609-0119,Payment,Transfer,1205000
+CB-2609-0120,2026-09-17,External bookkeeping support for the week,MV-2609-0120,Payment,Debit Card,951000
+CB-2609-0121,2026-09-22,Translation of a short notice,MV-2609-0121,Payment,Cheque,1418000
+CB-2609-0122,2026-09-06,Compound lighting charge,MV-2609-0122,Receipt,Transfer,6165000
+CB-2609-0123,2026-09-24,Postage for official letters,MV-2609-0123,Receipt,Cash,1026000
+CB-2609-0124,2026-09-20,Whiteboard markers for classrooms,MV-2609-0124,Receipt,Transfer,1492000
+CB-2609-0125,2026-09-14,Drinking water delivery,MV-2609-0125,Receipt,Cash,2606000
+CB-2609-0126,2026-09-24,Tea and water for the parents' meeting,MV-2609-0126,Payment,Cheque,361000
+CB-2609-0127,2026-09-08,Tea and water for the parents' meeting,MV-2609-0127,Payment,Transfer,512000
+CB-2609-0128,2026-09-01,Drinking water delivery,MV-2609-0128,Receipt,Transfer,5132000
+CB-2609-0129,2026-09-01,Tea and water for the parents' meeting,MV-2609-0129,Payment,Transfer,753000
+CB-2609-0130,2026-09-23,Workbooks for the afternoon programme,MV-2609-0130,Receipt,Transfer,1748000
+CB-2609-0131,2026-09-07,Printed handouts for facilitators,MV-2609-0131,Receipt,Cash,3748000
+CB-2609-0132,2026-09-21,Internet service for the office,MV-2609-0132,Receipt,Cash,609000
+CB-2609-0133,2026-09-23,External bookkeeping support for the week,MV-2609-0133,Payment,Cheque,1708000
+CB-2609-0134,2026-09-22,Translation of a short notice,MV-2609-0134,Receipt,Cash,2761000
+CB-2609-0135,2026-09-22,Toner for the office printer,MV-2609-0135,Payment,Cheque,1354000
+CB-2609-0136,2026-09-12,Fuel for the field visit,MV-2609-0136,Payment,Transfer,169000
+CB-2609-0137,2026-09-08,Repair of classroom chairs,MV-2609-0137,Payment,Transfer,4423000
+CB-2609-0138,2026-09-10,Fuel for the field visit,MV-2609-0138,Payment,Cheque,980000
+CB-2609-0139,2026-09-01,Art supplies for the Saturday group,MV-2609-0139,Payment,Transfer,2070000
+CB-2609-0140,2026-09-15,Water charges for the month,MV-2609-0140,Receipt,Cash,2374000
+CB-2609-0141,2026-09-22,Postage for official letters,MV-2609-0141,Payment,Cheque,619000
+CB-2609-0142,2026-09-17,Drinking water delivery,MV-2609-0142,Payment,Debit Card,4764000
+CB-2609-0143,2026-09-02,Whiteboard markers for classrooms,MV-2609-0143,Receipt,Cash,226000
+CB-2609-0144,2026-09-17,Service of the water pump,MV-2609-0144,Receipt,Cash,2760000
+CB-2609-0145,2026-09-20,Repair of classroom chairs,MV-2609-0145,Payment,Cash,4198000
+CB-2609-0146,2026-09-10,Replacement of door locks,MV-2609-0146,Receipt,Transfer,6421000
+CB-2609-0147,2026-09-14,Repair of classroom chairs,MV-2609-0147,Payment,Cheque,1941000
+CB-2609-0148,2026-09-04,Internet service for the office,MV-2609-0148,Receipt,Transfer,696000
+CB-2609-0149,2026-09-09,Workbooks for the afternoon programme,MV-2609-0149,Payment,Cash,4004000
+CB-2609-0150,2026-09-17,Honorarium for a guest facilitator,MV-2609-0150,Receipt,Cash,2743000
+CB-2609-0151,2026-09-30,Cheque to CV Mitra Cetak,CHQ-2609-0151,Payment,Cheque,2167000
+CB-2609-0152,2026-09-29,Cheque to Bengkel Karya Teknik,CHQ-2609-0152,Payment,Cheque,3052000
+CB-2609-0153,2026-09-28,Cheque to PT Angkutan Aman,CHQ-2609-0153,Payment,Cheque,1634000
+CB-2609-0154,2026-09-30,Cheque to CV Sinar Kertas,CHQ-2609-0154,Payment,Cheque,2353000
+CB-2609-0155,2026-09-29,Cheque to Toko Alat Tulis Pelangi,CHQ-2609-0155,Payment,Cheque,3138000
+CB-2609-0156,2026-09-30,Saturday programme collection,DPT-2609-0156,Receipt,Transfer,2141000
+CB-2609-0157,2026-09-29,"Parent contribution, afternoon class",DPT-2609-0157,Receipt,Transfer,1462000
+CB-2609-0158,2026-09-30,Community stall proceeds,DPT-2609-0158,Receipt,Transfer,1839000

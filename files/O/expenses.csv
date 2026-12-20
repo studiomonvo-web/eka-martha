@@ -1,0 +1,71 @@
+expense_id,employee_id,employee_name,department,expense_date,category,description,amount,receipt_reference,approval_status,payment_status,payment_reference
+EXP-2609-0001,EMP-002,Budi Hartono,Education,2026-09-16,Meals,Meals for the month,596000,RCT-O-0001,Approved,Paid,PAY-O-0001
+EXP-2609-0002,EMP-003,Maya Kusuma,Facilities,2026-09-18,Supplies,Supplies for the month,186000,RCT-O-0002,Approved,Paid,PAY-O-0002
+EXP-2609-0003,EMP-004,Andi Pratama,Community Programme,2026-09-07,Communication,Communication for the month,443000,RCT-O-0003,Approved,Paid,PAY-O-0003
+EXP-2609-0004,EMP-005,Lestari Dewi,Secretariat,2026-09-16,Programme Support,Programme Support for the month,570000,RCT-O-0004,Approved,Paid,PAY-O-0004
+EXP-2609-0005,EMP-006,Raka Firmansyah,Education,2026-09-26,Transport,Transport for the month,350000,,Approved,Paid,PAY-O-0005
+EXP-2609-0006,EMP-007,Nina Oktavia,Facilities,2026-09-24,Meals,Meals for the month,654000,,Approved,Paid,PAY-O-0006
+EXP-2609-0007,EMP-008,Hendra Saputra,Community Programme,2026-09-19,Supplies,Supplies for the month,616000,,Approved,Paid,PAY-O-0007
+EXP-2609-0008,EMP-009,Putri Anggraini,Secretariat,2026-09-30,Communication,Communication for the month,491000,,Approved,Paid,PAY-O-0008
+EXP-2609-0009,EMP-010,Yoga Mahendra,Education,2026-09-24,Programme Support,Programme materials purchased,4000000,RCT-O-0009,Pending,Paid,PAY-O-0009
+EXP-2609-0010,EMP-011,Dian Puspita,Facilities,2026-09-03,Transport,One-off approved repair travel after the hall repair,2500000,RCT-O-0010,Pending,Paid,PAY-O-0010
+EXP-2609-0011,EMP-012,Fajar Nugroho,Community Programme,2026-09-08,Meals,Meals for the month,174000,RCT-O-0011,Pending,Paid,PAY-O-0011
+EXP-2609-0012,EMP-013,Intan Permata,Secretariat,2026-09-28,Supplies,Supplies for the month,515000,RCT-O-0012,Approved,Paid,PAY-O-0012
+EXP-2609-0013,EMP-014,Rizky Ramadhan,Education,2026-09-20,Personal,Communication for the month,615000,RCT-O-0013,Approved,Paid,PAY-O-0013
+EXP-2609-0014,EMP-015,Wulan Sari,Facilities,2026-08-04,Programme Support,Programme Support for the month,614000,RCT-O-0014,Approved,Paid,PAY-O-0014
+EXP-2609-0015,EMP-016,Agus Setiawan,Community Programme,2026-09-09,Transport,Transport for the month,539000,RCT-O-0015,Approved,Pending,
+EXP-2609-0016,EMP-017,Citra Melati,Secretariat,2026-09-02,Meals,Meals for the month,755000,RCT-O-0016,Approved,Pending,
+EXP-2609-0017,EMP-018,Dimas Pratama,Education,2026-09-07,Supplies,Supplies for the month,448000,RCT-O-0017,Approved,Pending,
+EXP-2609-0018,EMP-019,Eka Susanti,Facilities,2026-09-21,Communication,Communication for the month,896000,RCT-O-0018,Approved,Pending,
+EXP-2609-0019,EMP-020,Farhan Yusuf,Community Programme,2026-09-16,Programme Support,Programme Support for the month,221000,RCT-O-0019,Approved,Paid,
+EXP-2609-0020,EMP-021,Gita Maharani,Secretariat,2026-09-10,Transport,Transport for the month,166000,RCT-O-0020,Approved,Paid,PAY-O-0020
+EXP-2609-0021,EMP-022,Hasan Basri,Education,2026-09-07,Meals,Meals for the month,256000,RCT-O-0021,Approved,Paid,PAY-O-0021
+EXP-2609-0022,EMP-023,Indah Lestari,Facilities,2026-09-01,Supplies,Supplies for the month,599000,RCT-O-0022,Approved,Paid,PAY-O-0022
+EXP-2609-0023,EMP-024,Joko Santoso,Community Programme,2026-09-11,Communication,Communication for the month,340000,RCT-O-0023,Approved,Paid,PAY-O-0023
+EXP-2609-0024,EMP-025,Kartika Ayu,Secretariat,2026-09-23,Programme Support,Programme Support for the month,477000,RCT-O-0024,Approved,Paid,PAY-O-0024
+EXP-2609-0025,EMP-026,Luki Hermawan,Education,2026-09-05,Transport,Transport for the month,872000,RCT-O-0025,Approved,Paid,PAY-O-0025
+EXP-2609-0026,EMP-027,Mira Handayani,Facilities,2026-09-19,Meals,Meals for the month,809000,RCT-O-0026,Approved,Paid,PAY-O-0026
+EXP-2609-0027,EMP-028,Nanda Wijaya,Community Programme,2026-09-26,Supplies,Supplies for the month,730000,RCT-O-0027,Approved,Paid,PAY-O-0027
+EXP-2609-0028,EMP-029,Oki Prasetyo,Secretariat,2026-09-20,Communication,Communication for the month,825000,RCT-O-0028,Approved,Paid,PAY-O-0028
+EXP-2609-0029,EMP-030,Putu Artha,Education,2026-09-20,Programme Support,Programme materials purchased,4000000,RCT-O-0029,Approved,Paid,PAY-O-0029
+EXP-2609-0030,EMP-001,Sari Wulandari,Facilities,2026-09-13,Transport,One-off approved repair travel after the hall repair,2500000,RCT-O-0030,Approved,Paid,PAY-O-0030
+EXP-2609-0031,EMP-002,Budi Hartono,Community Programme,2026-09-24,Meals,Meals for the month,646000,RCT-O-0031,Approved,Paid,PAY-O-0031
+EXP-2609-0032,EMP-003,Maya Kusuma,Secretariat,2026-09-17,Supplies,Supplies for the month,176000,RCT-O-0032,Approved,Paid,PAY-O-0032
+EXP-2609-0033,EMP-004,Andi Pratama,Education,2026-09-24,Communication,Communication for the month,372000,RCT-O-0033,Approved,Paid,PAY-O-0033
+EXP-2609-0034,EMP-005,Lestari Dewi,Facilities,2026-09-11,Programme Support,Programme Support for the month,546000,RCT-O-0034,Approved,Paid,PAY-O-0034
+EXP-2609-0035,EMP-006,Raka Firmansyah,Community Programme,2026-09-06,Transport,Transport for the month,551000,RCT-O-0035,Approved,Paid,PAY-O-0035
+EXP-2609-0036,EMP-007,Nina Oktavia,Secretariat,2026-09-23,Meals,Meals for the month,770000,RCT-O-0036,Approved,Paid,PAY-O-0036
+EXP-2609-0037,EMP-008,Hendra Saputra,Education,2026-09-11,Supplies,Supplies for the month,660000,RCT-O-0037,Approved,Paid,PAY-O-0037
+EXP-2609-0038,EMP-009,Putri Anggraini,Facilities,2026-09-30,Communication,Communication for the month,301000,RCT-O-0038,Approved,Paid,PAY-O-0038
+EXP-2609-0039,EMP-010,Yoga Mahendra,Community Programme,2026-09-08,Programme Support,Programme Support for the month,777000,RCT-O-0039,Approved,Paid,PAY-O-0039
+EXP-2609-0040,EMP-011,Dian Puspita,Secretariat,2026-09-11,Transport,Transport for the month,677000,RCT-O-0040,Approved,Paid,PAY-O-0040
+EXP-2609-0041,EMP-012,Fajar Nugroho,Education,2026-09-01,Meals,Meals for the month,198000,RCT-O-0041,Approved,Paid,PAY-O-0041
+EXP-2609-0042,EMP-013,Intan Permata,Facilities,2026-09-25,Supplies,Supplies for the month,820000,RCT-O-0042,Approved,Paid,PAY-O-0042
+EXP-2609-0043,EMP-014,Rizky Ramadhan,Community Programme,2026-09-16,Communication,Communication for the month,250000,RCT-O-0043,Approved,Paid,PAY-O-0043
+EXP-2609-0044,EMP-015,Wulan Sari,Secretariat,2026-09-02,Programme Support,Programme Support for the month,467000,RCT-O-0044,Approved,Paid,PAY-O-0044
+EXP-2609-0045,EMP-016,Agus Setiawan,Education,2026-09-26,Transport,Transport for the month,156000,RCT-O-0045,Approved,Paid,PAY-O-0045
+EXP-2609-0046,EMP-017,Citra Melati,Facilities,2026-09-01,Meals,Meals for the month,492000,RCT-O-0046,Approved,Paid,PAY-O-0046
+EXP-2609-0047,EMP-018,Dimas Pratama,Community Programme,2026-09-21,Supplies,Supplies for the month,576000,RCT-O-0047,Approved,Paid,PAY-O-0047
+EXP-2609-0048,EMP-019,Eka Susanti,Secretariat,2026-09-20,Communication,Communication for the month,575000,RCT-O-0048,Approved,Paid,PAY-O-0048
+EXP-2609-0049,EMP-020,Farhan Yusuf,Education,2026-09-24,Programme Support,Programme materials purchased,4000000,RCT-O-0049,Approved,Paid,PAY-O-0049
+EXP-2609-0050,EMP-021,Gita Maharani,Facilities,2026-09-07,Transport,One-off approved repair travel after the hall repair,2500000,RCT-O-0050,Approved,Paid,PAY-O-0050
+EXP-2609-0051,EMP-022,Hasan Basri,Community Programme,2026-09-16,Meals,Meals for the month,610000,RCT-O-0051,Approved,Paid,PAY-O-0051
+EXP-2609-0052,EMP-023,Indah Lestari,Secretariat,2026-09-03,Supplies,Supplies for the month,356000,RCT-O-0052,Approved,Paid,PAY-O-0052
+EXP-2609-0053,EMP-024,Joko Santoso,Education,2026-09-02,Communication,Communication for the month,258000,RCT-O-0053,Approved,Paid,PAY-O-0053
+EXP-2609-0054,EMP-025,Kartika Ayu,Facilities,2026-09-09,Programme Support,Programme Support for the month,523000,RCT-O-0054,Approved,Paid,PAY-O-0054
+EXP-2609-0055,EMP-026,Luki Hermawan,Community Programme,2026-09-08,Transport,Transport for the month,239000,RCT-O-0055,Approved,Paid,PAY-O-0055
+EXP-2609-0056,EMP-027,Mira Handayani,Secretariat,2026-09-11,Meals,Meals for the month,171000,RCT-O-0056,Approved,Paid,PAY-O-0056
+EXP-2609-0057,EMP-028,Nanda Wijaya,Education,2026-09-07,Supplies,Supplies for the month,200000,RCT-O-0057,Approved,Paid,PAY-O-0057
+EXP-2609-0058,EMP-029,Oki Prasetyo,Facilities,2026-09-18,Communication,Communication for the month,704000,RCT-O-0058,Approved,Paid,PAY-O-0058
+EXP-2609-0059,EMP-030,Putu Artha,Community Programme,2026-09-12,Programme Support,Programme Support for the month,403000,RCT-O-0059,Approved,Paid,PAY-O-0059
+EXP-2609-0060,EMP-001,Sari Wulandari,Secretariat,2026-09-13,Transport,Transport for the month,659000,RCT-O-0060,Approved,Paid,PAY-O-0060
+EXP-2609-0061,EMP-002,Budi Hartono,Education,2026-09-22,Meals,Meals for the month,566000,RCT-O-0061,Approved,Paid,PAY-O-0061
+EXP-2609-0062,EMP-003,Maya Kusuma,Facilities,2026-09-12,Supplies,Supplies for the month,565000,RCT-O-0062,Approved,Paid,PAY-O-0062
+EXP-2609-0063,EMP-004,Andi Pratama,Community Programme,2026-09-10,Communication,Communication for the month,507000,RCT-O-0063,Approved,Paid,PAY-O-0063
+EXP-2609-0064,EMP-005,Lestari Dewi,Secretariat,2026-09-10,Programme Support,Programme Support for the month,386000,RCT-O-0064,Approved,Paid,PAY-O-0064
+EXP-2609-0065,EMP-006,Raka Firmansyah,Education,2026-09-25,Transport,Transport for the month,860000,RCT-O-0065,Approved,Paid,PAY-O-0065
+EXP-2609-0066,EMP-007,Nina Oktavia,Facilities,2026-09-29,Meals,Meals for the month,295000,RCT-O-0066,Approved,Paid,PAY-O-0066
+EXP-2609-0067,EMP-008,Hendra Saputra,Community Programme,2026-09-19,Supplies,Supplies for the month,257000,RCT-O-0067,Approved,Paid,PAY-O-0067
+EXP-2609-0068,EMP-009,Putri Anggraini,Secretariat,2026-09-11,Communication,Communication for the month,587000,RCT-O-0068,Approved,Paid,PAY-O-0068
+EXP-2609-0069,EMP-010,Yoga Mahendra,Education,2026-09-30,Programme Support,Programme materials purchased,4000000,RCT-O-0069,Approved,Paid,PAY-O-0069
+EXP-2609-0070,EMP-011,Dian Puspita,Facilities,2026-09-21,Transport,One-off approved repair travel after the hall repair,2500000,RCT-O-0070,Approved,Paid,PAY-O-0070

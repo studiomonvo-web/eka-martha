@@ -1,0 +1,16 @@
+{
+  "allowed": {
+    "Grant A": [
+      "Programme Materials",
+      "Education"
+    ],
+    "Grant B": [
+      "Facilities",
+      "Maintenance"
+    ]
+  },
+  "caps": {
+    "Grant A": 250000000,
+    "Grant B": 180000000
+  }
+}

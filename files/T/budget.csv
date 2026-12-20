@@ -1,0 +1,28 @@
+department,category,month,budget_amount
+Community Programme,Communication,2026-08,123000
+Community Programme,Maintenance,2026-08,1766000
+Community Programme,Professional Services,2026-08,7949000
+Community Programme,Programme Materials,2026-08,1008000
+Community Programme,Transport,2026-08,4679000
+Community Programme,Utilities,2026-08,301000
+Education,Maintenance,2026-08,176000
+Education,Professional Services,2026-08,300000
+Education,Programme Materials,2026-08,3500000
+Education,Transport,2026-08,3877000
+Education,Utilities,2026-08,6172000
+Facilities,Communication,2026-08,7991000
+Facilities,Hospitality,2026-08,896000
+Facilities,Maintenance,2026-08,2500000
+Facilities,Office Supplies,2026-08,1674000
+Facilities,Professional Services,2026-08,5662000
+Facilities,Transport,2026-08,1710000
+Facilities,Utilities,2026-08,1296000
+Finance,Professional Services,2026-08,8059000
+Finance,Programme Materials,2026-08,498000
+Secretariat,Communication,2026-08,773000
+Secretariat,Hospitality,2026-08,3131000
+Secretariat,Maintenance,2026-08,5106000
+Secretariat,Office Supplies,2026-08,3875000
+Secretariat,Professional Services,2026-08,489000
+Secretariat,Transport,2026-08,2677000
+Secretariat,Utilities,2026-08,5876000

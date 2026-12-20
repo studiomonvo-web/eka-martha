@@ -1,0 +1,241 @@
+budget_id,department,category,month,budget_amount
+BDG-0001,Secretariat,Programme Staff Support,2025-10,18000000
+BDG-0002,Secretariat,Programme Materials,2025-10,11900000
+BDG-0003,Secretariat,Utilities,2025-10,4900000
+BDG-0004,Secretariat,Transport,2025-10,3800000
+BDG-0005,Secretariat,Maintenance,2025-10,6500000
+BDG-0006,Education,Programme Staff Support,2025-10,18000000
+BDG-0007,Education,Programme Materials,2025-10,12200000
+BDG-0008,Education,Utilities,2025-10,4800000
+BDG-0009,Education,Transport,2025-10,3900000
+BDG-0010,Education,Maintenance,2025-10,6500000
+BDG-0011,Facilities,Programme Staff Support,2025-10,18200000
+BDG-0012,Facilities,Programme Materials,2025-10,11900000
+BDG-0013,Facilities,Utilities,2025-10,4800000
+BDG-0014,Facilities,Transport,2025-10,3800000
+BDG-0015,Facilities,Maintenance,2025-10,6700000
+BDG-0016,Community Programme,Programme Staff Support,2025-10,17800000
+BDG-0017,Community Programme,Programme Materials,2025-10,12100000
+BDG-0018,Community Programme,Utilities,2025-10,5100000
+BDG-0019,Community Programme,Transport,2025-10,4000000
+BDG-0020,Community Programme,Maintenance,2025-10,6300000
+BDG-0021,Secretariat,Programme Staff Support,2025-11,17800000
+BDG-0022,Secretariat,Programme Materials,2025-11,12100000
+BDG-0023,Secretariat,Utilities,2025-11,5100000
+BDG-0024,Secretariat,Transport,2025-11,4000000
+BDG-0025,Secretariat,Maintenance,2025-11,6600000
+BDG-0026,Education,Programme Staff Support,2025-11,18200000
+BDG-0027,Education,Programme Materials,2025-11,12000000
+BDG-0028,Education,Utilities,2025-11,5200000
+BDG-0029,Education,Transport,2025-11,3800000
+BDG-0030,Education,Maintenance,2025-11,6400000
+BDG-0031,Facilities,Programme Staff Support,2025-11,17800000
+BDG-0032,Facilities,Programme Materials,2025-11,11900000
+BDG-0033,Facilities,Utilities,2025-11,4900000
+BDG-0034,Facilities,Transport,2025-11,4000000
+BDG-0035,Facilities,Maintenance,2025-11,6700000
+BDG-0036,Community Programme,Programme Staff Support,2025-11,18100000
+BDG-0037,Community Programme,Programme Materials,2025-11,12000000
+BDG-0038,Community Programme,Utilities,2025-11,4900000
+BDG-0039,Community Programme,Transport,2025-11,4000000
+BDG-0040,Community Programme,Maintenance,2025-11,6700000
+BDG-0041,Secretariat,Programme Staff Support,2025-12,18000000
+BDG-0042,Secretariat,Programme Materials,2025-12,12100000
+BDG-0043,Secretariat,Utilities,2025-12,4800000
+BDG-0044,Secretariat,Transport,2025-12,4000000
+BDG-0045,Secretariat,Maintenance,2025-12,6400000
+BDG-0046,Education,Programme Staff Support,2025-12,17900000
+BDG-0047,Education,Programme Materials,2025-12,12100000
+BDG-0048,Education,Utilities,2025-12,4800000
+BDG-0049,Education,Transport,2025-12,4000000
+BDG-0050,Education,Maintenance,2025-12,6600000
+BDG-0051,Facilities,Programme Staff Support,2025-12,17900000
+BDG-0052,Facilities,Programme Materials,2025-12,12000000
+BDG-0053,Facilities,Utilities,2025-12,5000000
+BDG-0054,Facilities,Transport,2025-12,4100000
+BDG-0055,Facilities,Maintenance,2025-12,6400000
+BDG-0056,Community Programme,Programme Staff Support,2025-12,18000000
+BDG-0057,Community Programme,Programme Materials,2025-12,11900000
+BDG-0058,Community Programme,Utilities,2025-12,5200000
+BDG-0059,Community Programme,Transport,2025-12,3900000
+BDG-0060,Community Programme,Maintenance,2025-12,6600000
+BDG-0061,Secretariat,Programme Staff Support,2026-01,18100000
+BDG-0062,Secretariat,Programme Materials,2026-01,12000000
+BDG-0063,Secretariat,Utilities,2026-01,5000000
+BDG-0064,Secretariat,Transport,2026-01,4000000
+BDG-0065,Secretariat,Maintenance,2026-01,6500000
+BDG-0066,Education,Programme Staff Support,2026-01,17900000
+BDG-0067,Education,Programme Materials,2026-01,12200000
+BDG-0068,Education,Utilities,2026-01,4900000
+BDG-0069,Education,Transport,2026-01,3800000
+BDG-0070,Education,Maintenance,2026-01,6400000
+BDG-0071,Facilities,Programme Staff Support,2026-01,18000000
+BDG-0072,Facilities,Programme Materials,2026-01,12000000
+BDG-0073,Facilities,Utilities,2026-01,5200000
+BDG-0074,Facilities,Transport,2026-01,4100000
+BDG-0075,Facilities,Maintenance,2026-01,6400000
+BDG-0076,Community Programme,Programme Staff Support,2026-01,17900000
+BDG-0077,Community Programme,Programme Materials,2026-01,12200000
+BDG-0078,Community Programme,Utilities,2026-01,4800000
+BDG-0079,Community Programme,Transport,2026-01,3800000
+BDG-0080,Community Programme,Maintenance,2026-01,6400000
+BDG-0081,Secretariat,Programme Staff Support,2026-02,18000000
+BDG-0082,Secretariat,Programme Materials,2026-02,12200000
+BDG-0083,Secretariat,Utilities,2026-02,4800000
+BDG-0084,Secretariat,Transport,2026-02,4000000
+BDG-0085,Secretariat,Maintenance,2026-02,6300000
+BDG-0086,Education,Programme Staff Support,2026-02,18100000
+BDG-0087,Education,Programme Materials,2026-02,12000000
+BDG-0088,Education,Utilities,2026-02,5000000
+BDG-0089,Education,Transport,2026-02,3800000
+BDG-0090,Education,Maintenance,2026-02,6700000
+BDG-0091,Facilities,Programme Staff Support,2026-02,17800000
+BDG-0092,Facilities,Programme Materials,2026-02,12000000
+BDG-0093,Facilities,Utilities,2026-02,5000000
+BDG-0094,Facilities,Transport,2026-02,4200000
+BDG-0095,Facilities,Maintenance,2026-02,6400000
+BDG-0096,Community Programme,Programme Staff Support,2026-02,18100000
+BDG-0097,Community Programme,Programme Materials,2026-02,11800000
+BDG-0098,Community Programme,Utilities,2026-02,5000000
+BDG-0099,Community Programme,Transport,2026-02,4000000
+BDG-0100,Community Programme,Maintenance,2026-02,6500000
+BDG-0101,Secretariat,Programme Staff Support,2026-03,17900000
+BDG-0102,Secretariat,Programme Materials,2026-03,12100000
+BDG-0103,Secretariat,Utilities,2026-03,5000000
+BDG-0104,Secretariat,Transport,2026-03,3800000
+BDG-0105,Secretariat,Maintenance,2026-03,6300000
+BDG-0106,Education,Programme Staff Support,2026-03,17900000
+BDG-0107,Education,Programme Materials,2026-03,12000000
+BDG-0108,Education,Utilities,2026-03,4900000
+BDG-0109,Education,Transport,2026-03,3900000
+BDG-0110,Education,Maintenance,2026-03,6400000
+BDG-0111,Facilities,Programme Staff Support,2026-03,18200000
+BDG-0112,Facilities,Programme Materials,2026-03,12200000
+BDG-0113,Facilities,Utilities,2026-03,4800000
+BDG-0114,Facilities,Transport,2026-03,3800000
+BDG-0115,Facilities,Maintenance,2026-03,6400000
+BDG-0116,Community Programme,Programme Staff Support,2026-03,17900000
+BDG-0117,Community Programme,Programme Materials,2026-03,11900000
+BDG-0118,Community Programme,Utilities,2026-03,4900000
+BDG-0119,Community Programme,Transport,2026-03,3900000
+BDG-0120,Community Programme,Maintenance,2026-03,6400000
+BDG-0121,Secretariat,Programme Staff Support,2026-04,18200000
+BDG-0122,Secretariat,Programme Materials,2026-04,11900000
+BDG-0123,Secretariat,Utilities,2026-04,5100000
+BDG-0124,Secretariat,Transport,2026-04,4000000
+BDG-0125,Secretariat,Maintenance,2026-04,6300000
+BDG-0126,Education,Programme Staff Support,2026-04,18100000
+BDG-0127,Education,Programme Materials,2026-04,11900000
+BDG-0128,Education,Utilities,2026-04,5100000
+BDG-0129,Education,Transport,2026-04,4000000
+BDG-0130,Education,Maintenance,2026-04,6300000
+BDG-0131,Facilities,Programme Staff Support,2026-04,18200000
+BDG-0132,Facilities,Programme Materials,2026-04,12200000
+BDG-0133,Facilities,Utilities,2026-04,5000000
+BDG-0134,Facilities,Transport,2026-04,3800000
+BDG-0135,Facilities,Maintenance,2026-04,6400000
+BDG-0136,Community Programme,Programme Staff Support,2026-04,18100000
+BDG-0137,Community Programme,Programme Materials,2026-04,11900000
+BDG-0138,Community Programme,Utilities,2026-04,5100000
+BDG-0139,Community Programme,Transport,2026-04,4200000
+BDG-0140,Community Programme,Maintenance,2026-04,6600000
+BDG-0141,Secretariat,Programme Staff Support,2026-05,17900000
+BDG-0142,Secretariat,Programme Materials,2026-05,12200000
+BDG-0143,Secretariat,Utilities,2026-05,5200000
+BDG-0144,Secretariat,Transport,2026-05,4000000
+BDG-0145,Secretariat,Maintenance,2026-05,6300000
+BDG-0146,Education,Programme Staff Support,2026-05,18000000
+BDG-0147,Education,Programme Materials,2026-05,11800000
+BDG-0148,Education,Utilities,2026-05,5000000
+BDG-0149,Education,Transport,2026-05,3800000
+BDG-0150,Education,Maintenance,2026-05,6600000
+BDG-0151,Facilities,Programme Staff Support,2026-05,17900000
+BDG-0152,Facilities,Programme Materials,2026-05,11800000
+BDG-0153,Facilities,Utilities,2026-05,4800000
+BDG-0154,Facilities,Transport,2026-05,4000000
+BDG-0155,Facilities,Maintenance,2026-05,6700000
+BDG-0156,Community Programme,Programme Staff Support,2026-05,17800000
+BDG-0157,Community Programme,Programme Materials,2026-05,12200000
+BDG-0158,Community Programme,Utilities,2026-05,5000000
+BDG-0159,Community Programme,Transport,2026-05,3900000
+BDG-0160,Community Programme,Maintenance,2026-05,6500000
+BDG-0161,Secretariat,Programme Staff Support,2026-06,18000000
+BDG-0162,Secretariat,Programme Materials,2026-06,12200000
+BDG-0163,Secretariat,Utilities,2026-06,5100000
+BDG-0164,Secretariat,Transport,2026-06,3800000
+BDG-0165,Secretariat,Maintenance,2026-06,6600000
+BDG-0166,Education,Programme Staff Support,2026-06,18100000
+BDG-0167,Education,Programme Materials,2026-06,12200000
+BDG-0168,Education,Utilities,2026-06,5100000
+BDG-0169,Education,Transport,2026-06,3800000
+BDG-0170,Education,Maintenance,2026-06,6500000
+BDG-0171,Facilities,Programme Staff Support,2026-06,18100000
+BDG-0172,Facilities,Programme Materials,2026-06,12100000
+BDG-0173,Facilities,Utilities,2026-06,5100000
+BDG-0174,Facilities,Transport,2026-06,4100000
+BDG-0175,Facilities,Maintenance,2026-06,6700000
+BDG-0176,Community Programme,Programme Staff Support,2026-06,18000000
+BDG-0177,Community Programme,Programme Materials,2026-06,12000000
+BDG-0178,Community Programme,Utilities,2026-06,5000000
+BDG-0179,Community Programme,Transport,2026-06,4000000
+BDG-0180,Community Programme,Maintenance,2026-06,6300000
+BDG-0181,Secretariat,Programme Staff Support,2026-07,18000000
+BDG-0182,Secretariat,Programme Materials,2026-07,11800000
+BDG-0183,Secretariat,Utilities,2026-07,5200000
+BDG-0184,Secretariat,Transport,2026-07,4200000
+BDG-0185,Secretariat,Maintenance,2026-07,6300000
+BDG-0186,Education,Programme Staff Support,2026-07,17800000
+BDG-0187,Education,Programme Materials,2026-07,12000000
+BDG-0188,Education,Utilities,2026-07,4900000
+BDG-0189,Education,Transport,2026-07,3900000
+BDG-0190,Education,Maintenance,2026-07,6400000
+BDG-0191,Facilities,Programme Staff Support,2026-07,18200000
+BDG-0192,Facilities,Programme Materials,2026-07,12200000
+BDG-0193,Facilities,Utilities,2026-07,4900000
+BDG-0194,Facilities,Transport,2026-07,3800000
+BDG-0195,Facilities,Maintenance,2026-07,6400000
+BDG-0196,Community Programme,Programme Staff Support,2026-07,18100000
+BDG-0197,Community Programme,Programme Materials,2026-07,12200000
+BDG-0198,Community Programme,Utilities,2026-07,5000000
+BDG-0199,Community Programme,Transport,2026-07,3900000
+BDG-0200,Community Programme,Maintenance,2026-07,6700000
+BDG-0201,Secretariat,Programme Staff Support,2026-08,17900000
+BDG-0202,Secretariat,Programme Materials,2026-08,12200000
+BDG-0203,Secretariat,Utilities,2026-08,5100000
+BDG-0204,Secretariat,Transport,2026-08,3900000
+BDG-0205,Secretariat,Maintenance,2026-08,6700000
+BDG-0206,Education,Programme Staff Support,2026-08,18100000
+BDG-0207,Education,Programme Materials,2026-08,12000000
+BDG-0208,Education,Utilities,2026-08,5000000
+BDG-0209,Education,Transport,2026-08,4000000
+BDG-0210,Education,Maintenance,2026-08,6600000
+BDG-0211,Facilities,Programme Staff Support,2026-08,17900000
+BDG-0212,Facilities,Programme Materials,2026-08,12100000
+BDG-0213,Facilities,Utilities,2026-08,5000000
+BDG-0214,Facilities,Transport,2026-08,4200000
+BDG-0215,Facilities,Maintenance,2026-08,6300000
+BDG-0216,Community Programme,Programme Staff Support,2026-08,17800000
+BDG-0217,Community Programme,Programme Materials,2026-08,11900000
+BDG-0218,Community Programme,Utilities,2026-08,4800000
+BDG-0219,Community Programme,Transport,2026-08,3900000
+BDG-0220,Community Programme,Maintenance,2026-08,6700000
+BDG-0221,Secretariat,Programme Staff Support,2026-09,18200000
+BDG-0222,Secretariat,Programme Materials,2026-09,11800000
+BDG-0223,Secretariat,Utilities,2026-09,5100000
+BDG-0224,Secretariat,Transport,2026-09,4100000
+BDG-0225,Secretariat,Maintenance,2026-09,6500000
+BDG-0226,Education,Programme Staff Support,2026-09,18000000
+BDG-0227,Education,Programme Materials,2026-09,11900000
+BDG-0228,Education,Utilities,2026-09,4900000
+BDG-0229,Education,Transport,2026-09,3800000
+BDG-0230,Education,Maintenance,2026-09,6400000
+BDG-0231,Facilities,Programme Staff Support,2026-09,18000000
+BDG-0232,Facilities,Programme Materials,2026-09,11900000
+BDG-0233,Facilities,Utilities,2026-09,5000000
+BDG-0234,Facilities,Transport,2026-09,4200000
+BDG-0235,Facilities,Maintenance,2026-09,6500000
+BDG-0236,Community Programme,Programme Staff Support,2026-09,17800000
+BDG-0237,Community Programme,Programme Materials,2026-09,11800000
+BDG-0238,Community Programme,Utilities,2026-09,5100000
+BDG-0239,Community Programme,Transport,2026-09,3900000
+BDG-0240,Community Programme,Maintenance,2026-09,6700000

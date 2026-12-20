@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C — Expense claim verification — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case C</span></nav>
+<p class="kicker">Case C · Early · Working</p>
+<h1 class="display">Expense claim verification</h1>
+<p class="byline">September 2026 claims</p>
+<figure class="case-cover"><img src="assets/cases/c03.jpg" loading="lazy" alt="Case C — Expense claim verification"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>Staff send expense claims to the finance desk. They should not be paid from an unread list.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>&quot;Please classify every September claim as READY, REVIEW, or MISSING INFORMATION. I do not want a rejection unless the row itself shows the spend should not be paid. Send the exceptions and a follow-up list for approvals.&quot;</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>expense_claims.csv</strong><span class="cols">claim_id, employee_id, employee_name, department, expense_date, category, description, amount, receipt_reference, approval_status, payment_status</span></span><span class="rows">200 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Classify every claim using the rules. One class per claim.</li>
+<li>READY can be paid from the information on the row.</li>
+<li>REVIEW has a conflict or a duplicate. Ask before paying.</li>
+<li>MISSING INFORMATION is missing a receipt or an approval. Ask for the missing piece. Do not call it rejected.</li>
+<li>approval_followup.csv is only the claims whose approval is not Approved.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>Allowed categories: Transport, Meals, Supplies, Communication, Programme Support.</li>
+<li>Allowed dates: 1 to 30 September 2026.</li>
+<li>If the receipt is blank or approval_status is not Approved, the class is MISSING INFORMATION, even if something else is also wrong.</li>
+<li>Otherwise, if the claim is duplicated (same employee, date, amount, category, and description), the receipt reference is reused, the category is not allowed, the date is outside September, or the description says Noted total IDR x and x is not the amount, the class is REVIEW.</li>
+<li>Everything else is READY.</li>
+<li>There is no REJECT class in this review.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>verified_expenses.xlsx</li>
+<li>expense_exceptions.csv</li>
+<li>approval_followup.csv</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>Totals foot and cross-add.</li>
+<li>Every exception points at a field in the file. Nothing is flagged from memory.</li>
+<li>Blank cells stay blank. Do not invent a reference, a name, or an amount.</li>
+<li>Dates and ids are copied exactly.</li>
+<li>The note answers the request that was sent, and a colleague can see the next action.</li>
+<li>Every claim appears once in the classified file.</li>
+<li>READY plus REVIEW plus MISSING INFORMATION equals the number of claims.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Expense verification</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>expense_claims.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>claim_id</th><th>employee_id</th><th>employee_name</th><th>department</th><th>expense_date</th><th>category</th><th>description</th><th>amount</th><th>receipt_reference</th><th>approval_status</th><th>payment_status</th></tr></thead>
+    <tbody><tr><td>CLM-2609-0001</td><td>EMP-002</td><td>Budi Hartono</td><td>Education</td><td>2026-09-24</td><td>Meals</td><td>Meals for education work</td><td>848000</td><td>RCT-2609-0001</td><td>Approved</td><td>Paid</td></tr><tr><td>CLM-2609-0002</td><td>EMP-003</td><td>Maya Kusuma</td><td>Finance</td><td>2026-09-01</td><td>Meals</td><td>Meals for finance work</td><td>274000</td><td>RCT-2609-0002</td><td>Approved</td><td>Paid</td></tr><tr><td>CLM-2609-0003</td><td>EMP-004</td><td>Andi Pratama</td><td>Facilities</td><td>2026-09-02</td><td>Meals</td><td>Meals for facilities work</td><td>798000</td><td>RCT-2609-0003</td><td>Approved</td><td>Paid</td></tr><tr><td>CLM-2609-0004</td><td>EMP-005</td><td>Lestari Dewi</td><td>Community Programme</td><td>2026-09-17</td><td>Meals</td><td>Meals for community programme work</td><td>583000</td><td>RCT-2609-0004</td><td>Approved</td><td>Pending</td></tr><tr><td>CLM-2609-0005</td><td>EMP-006</td><td>Finance Officer</td><td>Finance</td><td>2026-09-07</td><td>Supplies</td><td>Supplies for finance work</td><td>388000</td><td>RCT-2609-0005</td><td>Approved</td><td>Pending</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/C/C.zip">Download case C</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+<nav class="neighbours">
+  <a class="prev" href="b.html"><span class="kicker">Previous</span><span class="title">B · Transaction document check</span></a>
+  <a class="next" href="d.html"><span class="kicker">Next</span><span class="title">D · Bank and cash book reconciliation</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

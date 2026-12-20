@@ -1,0 +1,11 @@
+{
+  "period": "2026-09",
+  "rates": [
+    2,
+    2.5
+  ],
+  "status": [
+    "Draft",
+    "Final"
+  ]
+}

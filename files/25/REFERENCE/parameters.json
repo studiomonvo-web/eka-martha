@@ -1,0 +1,14 @@
+{
+  "as_at": "2026-10-03",
+  "buckets": [
+    "Current",
+    "1-30",
+    "31-60",
+    "61+"
+  ],
+  "status": [
+    "Open",
+    "Partly paid",
+    "Paid"
+  ]
+}

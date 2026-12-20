@@ -1,0 +1,87 @@
+asset_id,description,category,purchase_date,cost,location,condition,status
+AST-1000,Laptop,Furniture,2021-06-03,44280000,Room 1,New,Stored
+AST-1001,Office desk,Building,2018-11-01,22879000,Warehouse,New,In use
+AST-1002,Laptop,IT Equipment,2024-07-03,33662000,Room 2,Poor,In use
+AST-1003,Laptop,Furniture,2021-12-24,22837000,Programme room,Rusak,In use
+AST-1004,Printer,Small Tools,2021-09-24,22957000,Programme room,Disposed,Disposed
+AST-1005,Office desk,Small Tools,2018-08-15,23460000,,Fair,Stored
+AST-1005,Air conditioner,Building,2020-11-15,24531000,Office,Disposed,Disposed
+AST-1007,Water pump,Furniture,2023-04-14,10432000,Programme room,Rusak,Stored
+AST-1008,Laptop,IT Equipment,2023-03-08,17252000,Warehouse,Rusak,In use
+AST-1009,Meeting table,IT Equipment,2021-03-01,10906000,Room 1,New,In use
+AST-1010,Meeting table,Building,2021-09-12,31895000,Office,New,Stored
+AST-1011,Office desk,Furniture,2020-10-22,14267000,Programme room,Poor,Stored
+AST-1012,Office desk,Vehicle,2020-04-21,45204000,Programme room,Fair,Stored
+AST-1013,Water pump,Building,2020-01-11,2399000,Office,Rusak,In use
+AST-1014,Air conditioner,IT Equipment,2022-08-08,36715000,Office,BAIK,Stored
+AST-1015,Office desk,Vehicle,2024-03-07,9890000,Office,Fair,In use
+AST-1016,Meeting table,IT Equipment,2025-11-04,38012000,Programme room,Ok,Stored
+AST-1017,Meeting table,Building,2021-02-10,16073000,,Ok,Stored
+AST-1018,Printer,IT Equipment,2018-08-22,51986000,Room 1,Ok,Stored
+AST-1019,Office desk,Small Tools,2020-06-26,2844000,Programme room,Ok,In use
+AST-1020,Printer,Vehicle,2022-03-08,3185000,Programme room,BAIK,In use
+AST-1020,Water pump,IT Equipment,2022-12-02,40860000,Warehouse,Poor,Stored
+AST-1022,Office desk,Small Tools,2024-02-06,54411000,Warehouse,Ok,Stored
+AST-1023,Office desk,Furniture,2021-02-21,24177000,Warehouse,New,In use
+AST-1024,Laptop,IT Equipment,2018-09-24,39411000,Office,Good,In use
+AST-1025,Water pump,Furniture,2022-06-28,15214000,Office,Ok,In use
+AST-1026,Laptop,Building,2022-12-01,10631000,Room 1,Ok,In use
+AST-1027,Office desk,Building,2025-08-10,1371000,Room 1,Fair,Stored
+AST-1028,Meeting table,Furniture,2025-08-15,2292000,Programme room,BAIK,In use
+AST-1029,Laptop,Vehicle,2019-12-04,41931000,,Ok,Stored
+AST-1030,Office desk,Furniture,2022-01-11,23603000,Room 1,Poor,Stored
+AST-1031,Meeting table,Small Tools,2019-02-26,36290000,Office,BAIK,In use
+AST-1032,Motorbike,Building,2022-11-07,47859000,Office,New,Stored
+AST-1033,Water pump,Small Tools,2023-03-04,48399000,Warehouse,Good,Stored
+AST-1034,Air conditioner,Building,2020-10-28,52865000,Office,Good,Stored
+AST-1035,Water pump,Vehicle,2019-03-21,40294000,Programme room,Ok,In use
+AST-1035,Air conditioner,Building,2018-10-15,36694000,Room 2,BAIK,Stored
+AST-1037,Motorbike,Small Tools,2021-06-02,15254000,Programme room,Rusak,Stored
+AST-1038,Motorbike,IT Equipment,2022-01-20,14472000,Office,Disposed,Disposed
+AST-1039,Office desk,Vehicle,2020-05-13,13257000,Room 2,Ok,Stored
+AST-1040,Meeting table,Vehicle,2023-10-15,4560000,Warehouse,New,Stored
+AST-1041,Laptop,Building,2018-02-14,961000,,Disposed,Disposed
+AST-1042,Water pump,Building,2023-05-06,53767000,Office,Good,Stored
+AST-1043,Printer,Small Tools,2024-03-23,46853000,Warehouse,New,In use
+AST-1044,Meeting table,IT Equipment,2024-08-10,40189000,Office,Ok,Stored
+AST-1045,Air conditioner,Vehicle,2021-05-06,45575000,Programme room,Rusak,Stored
+AST-1046,Motorbike,IT Equipment,2021-11-03,4221000,Room 2,Ok,Stored
+AST-1047,Motorbike,Building,2025-01-08,25705000,Room 1,Fair,Stored
+AST-1048,Laptop,Vehicle,2018-03-06,55795000,Programme room,Rusak,In use
+AST-1049,Printer,Furniture,2018-08-06,9621000,Room 1,New,In use
+AST-1050,Laptop,Building,2019-12-23,21635000,Office,BAIK,Stored
+AST-1050,Office desk,Small Tools,2022-06-01,58041000,Room 1,Ok,Stored
+AST-1052,Water pump,IT Equipment,2020-11-02,57283000,Room 1,Rusak,In use
+AST-1053,Office desk,Furniture,2024-03-07,1650000,,Ok,Stored
+AST-1054,Motorbike,Furniture,2025-06-28,11151000,Office,Fair,In use
+AST-1055,Printer,Furniture,2021-05-01,50040000,Office,Fair,In use
+AST-1056,Water pump,IT Equipment,2025-11-02,7937000,Room 2,Good,Stored
+AST-1057,Office desk,Small Tools,2024-07-18,40340000,Room 1,New,Stored
+AST-1058,Water pump,IT Equipment,2022-05-21,14519000,Warehouse,BAIK,Stored
+AST-1059,Laptop,Building,2024-02-19,29172000,Programme room,Good,In use
+AST-1060,Air conditioner,Small Tools,2024-05-10,32958000,Programme room,Ok,In use
+AST-1061,Air conditioner,Furniture,2023-12-02,28061000,Room 1,Poor,Stored
+AST-1062,Laptop,Vehicle,2018-05-05,55153000,Office,Fair,Stored
+AST-1063,Water pump,IT Equipment,2020-04-08,16659000,Warehouse,Ok,Stored
+AST-1064,Meeting table,Building,2020-06-15,1730000,Room 1,Fair,In use
+AST-1065,Air conditioner,Small Tools,2023-10-14,41086000,,BAIK,In use
+AST-1065,Printer,IT Equipment,2018-11-19,20673000,Programme room,Rusak,In use
+AST-1067,Air conditioner,Furniture,2024-05-22,8926000,Programme room,Fair,In use
+AST-1068,Office desk,IT Equipment,2019-08-28,3092000,Room 2,Poor,Stored
+AST-1069,Water pump,Vehicle,2019-06-17,47815000,Room 2,New,In use
+AST-1070,Office desk,Building,2023-08-09,17272000,Office,Fair,Stored
+AST-1071,Printer,Building,2020-09-02,41658000,Room 1,New,Stored
+AST-1072,Projector,IT Equipment,2025-01-03,16604000,Programme room,Rusak,In use
+AST-1073,Printer,Vehicle,2021-06-13,37154000,Warehouse,BAIK,In use
+AST-1074,Office desk,IT Equipment,2022-06-28,1514000,Programme room,BAIK,In use
+AST-1075,Air conditioner,Small Tools,2021-02-16,32902000,Room 2,Disposed,Disposed
+AST-1076,Air conditioner,Building,2018-07-14,7377000,Room 2,BAIK,Stored
+AST-1077,Motorbike,Small Tools,2023-05-22,44154000,,New,In use
+AST-1078,Motorbike,Furniture,2023-12-25,46498000,Warehouse,Poor,Stored
+AST-1079,Printer,Small Tools,2018-09-22,2605000,Room 2,New,Stored
+AST-1080,Projector,Building,2019-03-28,10050000,Office,BAIK,Stored
+AST-1080,Office desk,Small Tools,2021-04-01,28240000,Programme room,Fair,Stored
+AST-1082,Motorbike,Building,2018-02-23,46126000,Office,Rusak,Stored
+AST-1083,Water pump,Furniture,2020-01-07,31513000,Room 1,New,In use
+AST-1084,Meeting table,Building,2022-09-15,26963000,Office,Disposed,Disposed
+AST-1085,Meeting table,Vehicle,2023-08-15,7292000,Office,BAIK,In use

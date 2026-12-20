@@ -1,0 +1,81 @@
+transaction_id,transaction_date,description,department,category,payment_method,amount,reference_number,document_reference,approval_status,record_status
+TXN-2609-0001,2026-09-06,Phone credit for programme staff,Finance,Communication,Transfer,188000,REF-2609-0001,DOC-2609-0001,Approved,Active
+TXN-2609-0002,2026-09-20,Fuel for the field visit,Facilities,Transport,Debit Card,903000,REF-2609-0002,DOC-2609-0002,Approved,Active
+TXN-2609-0003,2026-09-01,Fuel for the field visit,Education,Transport,Cheque,377000,REF-2609-0003,DOC-2609-0003,Approved,Active
+TXN-2609-0004,2026-09-27,Printed handouts for facilitators,Education,Programme Materials,Transfer,1697000,REF-2609-0004,DOC-2609-0004,Approved,Active
+TXN-2609-0005,2026-09-18,Water charges for the month,Secretariat,Utilities,Debit Card,5814000,REF-2609-0005,DOC-2609-0005,Approved,Active
+TXN-2609-0006,2026-09-18,Translation of a short notice,Finance,Professional Services,Debit Card,2650000,REF-2609-0006,DOC-2609-0006,Approved,Active
+TXN-2609-0007,2026-09-05,Mobile data for field staff,Education,Communication,Cheque,393000,REF-2609-0007,DOC-2609-0007,Approved,Active
+TXN-2609-0008,2026-09-17,Whiteboard markers for classrooms,Community Programme,Office Supplies,Transfer,692000,REF-2609-0008,DOC-2609-0008,Approved,Active
+TXN-2609-0009,2026-09-06,Courier of signed documents,Finance,Transport,Cash,477000,REF-2609-0009,,Approved,Active
+TXN-2609-0010,2026-09-05,Simple lunch for the working group,Education,Hospitality,Cash,138000,REF-2609-0010,,Approved,Active
+TXN-2609-0011,2026-09-22,Phone credit for programme staff,Facilities,Communication,Transfer,1142000,REF-2609-0011,,Approved,Active
+TXN-2609-0012,2026-09-03,Water charges for the month,Facilities,Utilities,Cheque,3600000,REF-2609-0012,,Approved,Active
+TXN-2609-0013,2026-09-30,Whiteboard markers for classrooms,Facilities,Office Supplies,Debit Card,1100000,REF-2609-0013,,Approved,Active
+TXN-2609-0014,2026-09-24,Electricity for the main block,Education,Utilities,Cash,1870000,REF-2609-0014,,Approved,Active
+TXN-2609-0015,2026-09-15,Translation of a short notice,Education,Professional Services,Transfer,1564000,REF-2609-0015,DOC-2609-0015,Approved,Active
+TXN-2609-0016,2026-09-08,Refreshments for the monthly briefing,Secretariat,Hospitality,Transfer,82000,REF-2609-0016,DOC-2609-0016,Approved,Active
+TXN-2609-0017,2026-09-03,Plumbing repair in the wash block,Facilities,Maintenance,Cash,4712000,REF-2609-0017,DOC-2609-0017,Approved,Active
+TXN-2609-0018,2026-09-13,Translation of a short notice,Community Programme,Professional Services,Transfer,1797000,REF-2609-0018,DOC-2609-0018,Approved,Active
+TXN-2609-0019,2026-09-23,Drinking water delivery,Education,Utilities,Cash,5866000,REF-2609-0019,DOC-2609-0019,Approved,Active
+TXN-2609-0020,2026-09-13,Service of the water pump,Secretariat,Maintenance,Transfer,5978000,REF-2609-0020,DOC-2609-0020,Approved,Active
+TXN-2609-0021,2026-09-01,Compound lighting charge,Secretariat,Utilities,Debit Card,5662000,REF-2609-0021,DOC-2609-0021,Approved,Active
+TXN-2609-0022,2026-09-10,External bookkeeping support for the week,Community Programme,Professional Services,Debit Card,904000,REF-2609-0022,DOC-2609-0022,Approved,Active
+TXN-2609-0023,2026-09-29,External bookkeeping support for the week,Education,Professional Services,Transfer,857000,REF-2609-0023,DOC-2609-0023,Approved,Active
+TXN-2609-0024,2026-09-07,Tea and water for the parents' meeting,Finance,Hospitality,Cash,247000,REF-2609-0024,DOC-2609-0024,Approved,Active
+TXN-2609-0025,2026-09-19,Electricity for the main block,Secretariat,Utilities,Cash,3563000,REF-2609-0025,DOC-2609-0025,Approved,Active
+TXN-2609-0026,2026-09-01,Motorcycle fuel for outreach,Secretariat,Transport,Cash,346000,REF-2609-0026,DOC-2609-0026,Approved,Active
+TXN-2609-0027,2026-09-27,Tea and water for the parents' meeting,Community Programme,Hospitality,Transfer,414000,REF-2609-0027,DOC-2609-0027,Approved,Active
+TXN-2609-0028,2026-09-22,Art supplies for the Saturday group,Finance,Programme Materials,Transfer,6098000,REF-2609-0028,DOC-2609-0028,Approved,Active
+TXN-2609-0029,2026-09-05,Compound lighting charge,Community Programme,Utilities,Transfer,4969000,REF-2609-0029,DOC-2609-0029,Approved,Active
+TXN-2609-0030,2026-09-09,Simple lunch for the working group,Secretariat,Hospitality,Debit Card,655000,REF-2609-0030,DOC-2609-0030,Approved,Active
+TXN-2609-0031,2026-09-08,Translation of a short notice,Facilities,Professional Services,Debit Card,1815000,REF-2609-0031,DOC-2609-0031,Approved,Active
+TXN-2609-0032,2026-09-21,Fuel for the field visit,Secretariat,Transport,Transfer,50000,REF-2609-0032,DOC-2609-0032,Approved,Active
+TXN-2609-0033,2026-09-12,Internet service for the office,Facilities,Communication,Transfer,508000,REF-2609-0033,DOC-2609-0033,Approved,Active
+TXN-2609-0034,2026-09-13,Translation of a short notice,Secretariat,Professional Services,Cheque,654000,REF-2609-0034,DOC-2609-0034,Approved,Active
+TXN-2609-0035,2026-09-21,Tea and water for the parents' meeting,Secretariat,Hospitality,Cash,661000,REF-2609-0035,DOC-2609-0035,Approved,Active
+TXN-2609-0036,2026-09-29,Compound lighting charge,Education,Utilities,Cash,2447000,REF-2609-0036,DOC-2609-0036,Approved,Active
+TXN-2609-0037,2026-09-27,Honorarium for a guest facilitator,Finance,Professional Services,Cash,656000,REF-2609-0037,DOC-2609-0037,Approved,Active
+TXN-2609-0038,2026-09-23,Internet service for the office,Finance,Communication,Transfer,785000,REF-2609-0038,DOC-2609-0038,Approved,Active
+TXN-2609-0039,2026-09-24,Honorarium for a guest facilitator,Secretariat,Professional Services,Debit Card,2662000,REF-2609-0039,DOC-2609-0039,Approved,Active
+TXN-2609-0040,2026-09-07,Drinking water delivery,Secretariat,Utilities,Cash,5145000,REF-2609-0040,DOC-2609-0040,Approved,Active
+TXN-2609-0041,2026-09-13,Exercise books for the store,Education,Office Supplies,Transfer,465000,REF-2609-0041,DOC-2609-0041,Approved,Active
+TXN-2609-0042,2026-09-05,Mobile data for field staff,Secretariat,Communication,Transfer,763000,REF-2609-0042,DOC-2609-0042,Approved,Active
+TXN-2609-0043,2026-09-25,Postage for official letters,Community Programme,Communication,Debit Card,942000,REF-2609-0043,DOC-2609-0043,Approved,Active
+TXN-2609-0044,2026-09-03,Local transport for facilitators,Facilities,Transport,Transfer,1119000,REF-2609-0044,DOC-2609-0044,Approved,Active
+TXN-2609-0045,2026-09-20,Plumbing repair in the wash block,Secretariat,Maintenance,Transfer,2660000,REF-2609-0045,DOC-2609-0045,Approved,Active
+TXN-2609-0046,2026-09-04,Courier of signed documents,Secretariat,Transport,Debit Card,1185000,REF-2609-0046,DOC-2609-0046,Approved,Active
+TXN-2609-0047,2026-09-03,Internet service for the office,Finance,Communication,Transfer,185000,REF-2609-0047,DOC-2609-0047,Approved,Active
+TXN-2609-0048,2026-09-03,Printed handouts for facilitators,Secretariat,Programme Materials,Debit Card,704000,REF-2609-0048,DOC-2609-0048,Approved,Active
+TXN-2609-0049,2026-09-15,Art supplies for the Saturday group,Facilities,Programme Materials,Cheque,1035000,REF-2609-0049,DOC-2609-0049,Approved,Active
+TXN-2609-0050,2026-09-29,Postage for official letters,Community Programme,Communication,Cheque,293000,REF-2609-0050,DOC-2609-0050,Approved,Active
+TXN-2609-0051,2026-09-29,Water charges for the month,Facilities,Utilities,Cash,3964000,REF-2609-0051,DOC-2609-0051,Approved,Active
+TXN-2609-0052,2026-09-01,Translation of a short notice,Education,Professional Services,Cheque,834000,REF-2609-0052,DOC-2609-0052,Approved,Active
+TXN-2609-0053,2026-09-25,Folders and binding covers,Facilities,Office Supplies,Debit Card,252000,REF-2609-0053,DOC-2609-0053,Approved,Active
+TXN-2609-0054,2026-09-16,Motorcycle fuel for outreach,Facilities,Transport,Transfer,1304000,REF-2609-0054,DOC-2609-0054,Approved,Active
+TXN-2609-0055,2026-09-24,Phone credit for programme staff,Community Programme,Communication,Transfer,970000,REF-2609-0055,DOC-2609-0055,Approved,Active
+TXN-2609-0056,2026-09-04,Honorarium for a guest facilitator,Secretariat,Professional Services,Transfer,2761000,REF-2609-0056,DOC-2609-0056,Approved,Active
+TXN-2609-0057,2026-09-23,Simple lunch for the working group,Finance,Hospitality,Cash,194000,REF-2609-0057,DOC-2609-0057,Approved,Active
+TXN-2609-0058,2026-09-25,Compound lighting charge,Facilities,Utilities,Cash,1945000,REF-2609-0058,DOC-2609-0058,Approved,Active
+TXN-2609-0059,2026-09-27,Honorarium for a guest facilitator,Finance,Professional Services,Debit Card,1739000,REF-2609-0059,DOC-2609-0059,Approved,Active
+TXN-2609-0060,2026-09-14,Repair of classroom chairs,Finance,Maintenance,Cheque,7518000,REF-2609-0060,DOC-2609-0060,Approved,Active
+TXN-2609-0061,2026-09-09,Fuel for the field visit,Finance,Transport,Cash,635000,REF-2609-0061,DOC-2609-0061,Approved,Active
+TXN-2609-0062,2026-09-05,Compound lighting charge,Secretariat,Utilities,Debit Card,2295000,REF-2609-0062,DOC-2609-0062,Approved,Active
+TXN-2609-0063,2026-09-21,Printed handouts for facilitators,Secretariat,Programme Materials,Cheque,2045000,REF-2609-0063,DOC-2609-0063,Approved,Active
+TXN-2609-0064,2026-09-04,Mobile data for field staff,Facilities,Communication,Cheque,602000,REF-2609-0064,DOC-2609-0064,Approved,Active
+TXN-2609-0065,2026-09-16,Drinking water delivery,Secretariat,Utilities,Cheque,5499000,REF-2609-0065,DOC-2609-0065,Approved,Active
+TXN-2609-0066,2026-09-27,Folders and binding covers,Finance,Office Supplies,Transfer,1442000,REF-2609-0066,DOC-2609-0066,Approved,Active
+TXN-2609-0067,2026-09-16,Compound lighting charge,Finance,Utilities,Cash,3999000,REF-2609-0067,DOC-2609-0067,Approved,Active
+TXN-2609-0068,2026-09-19,Courier of signed documents,Secretariat,Transport,Cheque,1161000,REF-2609-0068,DOC-2609-0068,Approved,Active
+TXN-2609-0069,2026-09-14,Water charges for the month,Facilities,Utilities,Debit Card,3606000,REF-2609-0069,DOC-2609-0069,Approved,Active
+TXN-2609-0070,2026-09-11,Folders and binding covers,Community Programme,Office Supplies,Cheque,989000,REF-2609-0070,DOC-2609-0070,Approved,Active
+TXN-2609-0071,2026-09-24,Courier of signed documents,Community Programme,Transport,Transfer,360000,REF-2609-0071,DOC-2609-0071,Approved,Active
+TXN-2609-0072,2026-09-07,Mobile data for field staff,Finance,Communication,Cheque,985000,REF-2609-0072,DOC-2609-0072,Approved,Active
+TXN-2609-0073,2026-09-08,Local transport for facilitators,Finance,Transport,Debit Card,110000,REF-2609-0073,DOC-2609-0073,Approved,Active
+TXN-2609-0074,2026-09-12,External bookkeeping support for the week,Facilities,Professional Services,Transfer,2471000,REF-2609-0074,DOC-2609-0074,Approved,Active
+TXN-2609-0075,2026-09-30,Toner for the office printer,Secretariat,Office Supplies,Cash,1507000,REF-2609-0075,DOC-2609-0075,Approved,Active
+TXN-2609-0076,2026-09-19,Electricity for the main block,Finance,Utilities,Transfer,4378000,REF-2609-0076,DOC-2609-0076,Approved,Active
+TXN-2609-0077,2026-09-15,Art supplies for the Saturday group,Education,Programme Materials,Cash,2705000,REF-2609-0077,DOC-2609-0077,Approved,Active
+TXN-2609-0078,2026-09-19,Folders and binding covers,Secretariat,Office Supplies,Cheque,851000,REF-2609-0078,DOC-2609-0078,Approved,Active
+TXN-2609-0079,2026-09-10,Whiteboard markers for classrooms,Education,Office Supplies,Transfer,923000,REF-2609-0079,DOC-2609-0079,Approved,Active
+TXN-2609-0080,2026-09-14,Motorcycle fuel for outreach,Education,Transport,Debit Card,913000,REF-2609-0080,DOC-2609-0080,Approved,Active

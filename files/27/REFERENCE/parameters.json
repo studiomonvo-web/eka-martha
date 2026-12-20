@@ -1,0 +1,14 @@
+{
+  "as_at": "2026-09-30",
+  "dormant_days": 90,
+  "billing_cycle": [
+    "Monthly",
+    "Quarterly",
+    "Annual"
+  ],
+  "status": [
+    "Active",
+    "Trial",
+    "Cancelled"
+  ]
+}

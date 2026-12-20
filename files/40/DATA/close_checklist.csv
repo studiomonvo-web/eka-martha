@@ -1,0 +1,97 @@
+item_id,area,requirement,owner,status,evidence_ref,note
+CL-100,Reporting,Index documents,Ayu Lestari,Blocked,,supplier document missing
+CL-101,Fixed Assets,Confirm fixed assets,Ayu Lestari,Closed,EV-11593,
+CL-102,Payables,Confirm payroll totals,Budi Santoso,Open,,
+CL-103,Receivables,Age receivables,Kartika Sari,Blocked,,waiting on bank statement
+CL-104,Payables,Age receivables,Sari Melati,Open,,
+CL-105,Fixed Assets,Review accruals,Budi Santoso,Open,,
+CL-106,Fixed Assets,Index documents,Hendra Wijaya,Open,,
+CL-107,Bank,Review accruals,Budi Santoso,Open,,
+CL-108,Reporting,Confirm payroll totals,Hendra Wijaya,Closed,EV-98945,
+CL-109,Bank,Confirm fixed assets,Rangga Saputra,Blocked,,waiting on bank statement
+CL-110,Payroll,Index documents,Budi Santoso,Closed,EV-65432,
+CL-111,Fixed Assets,Confirm fixed assets,Fajar Nugroho,Closed,EV-14550,
+CL-112,Reporting,Review accruals,Rangga Saputra,Closed,EV-35248,
+CL-113,Payroll,Tie withholding recap,Maya Putri,Blocked,,supplier document missing
+CL-114,Payroll,Confirm payroll totals,Eko Prasetyo,Blocked,,awaiting manager approval
+CL-115,Payables,Age receivables,Umar Abdullah,Blocked,,waiting on bank statement
+CL-116,Payroll,Reconcile October,Umar Abdullah,Closed,EV-93257,
+CL-117,Payroll,Confirm payroll totals,Rangga Saputra,Closed,EV-64301,
+CL-118,Reporting,Reconcile October,Kartika Sari,Open,,
+CL-119,Reporting,Prepare summary,Joko Susilo,Open,,
+CL-120,Payroll,Reconcile October,Budi Santoso,Blocked,,supplier document missing
+CL-121,Fixed Assets,Index documents,Oscar Lubis,Blocked,,awaiting manager approval
+CL-122,Bank,Tie withholding recap,Tono Sucipto,Open,,
+CL-123,Reporting,Prepare summary,Fajar Nugroho,Blocked,,supplier document missing
+CL-124,Payables,Prepare summary,Kartika Sari,Closed,EV-25044,
+CL-125,Payroll,Prepare summary,Ayu Lestari,Closed,EV-58485,
+CL-126,Receivables,Index documents,Sari Melati,Closed,EV-42363,
+CL-127,Payables,Confirm payroll totals,Rangga Saputra,Closed,EV-25378,
+CL-128,Payroll,Index documents,Rangga Saputra,Blocked,,waiting on bank statement
+CL-129,Fixed Assets,Reconcile October,Eko Prasetyo,Blocked,,waiting on bank statement
+CL-130,Fixed Assets,Review accruals,Indah Sari,Closed,EV-58743,
+CL-131,Reporting,Tie withholding recap,Lukman Hakim,Closed,,
+CL-132,Payroll,Prepare summary,Indah Sari,Open,,
+CL-133,Payables,Review accruals,Oscar Lubis,Blocked,,waiting on bank statement
+CL-134,Receivables,Prepare summary,Umar Abdullah,Open,,
+CL-135,Reporting,Prepare summary,Tono Sucipto,Blocked,,supplier document missing
+CL-136,Fixed Assets,Tie withholding recap,Lukman Hakim,Open,,
+CL-137,Receivables,Confirm payroll totals,Oscar Lubis,Open,,
+CL-138,Payables,Reconcile October,Kartika Sari,Blocked,,waiting on bank statement
+CL-139,Payroll,Age receivables,Lukman Hakim,Blocked,,awaiting manager approval
+CL-140,Reporting,Tie withholding recap,Tono Sucipto,Open,,
+CL-141,Reporting,Confirm payroll totals,Rangga Saputra,Blocked,,waiting on bank statement
+CL-142,Receivables,Review accruals,Dewi Anggraini,Blocked,,waiting on bank statement
+CL-143,Bank,Reconcile October,Nanda Pratama,Blocked,,supplier document missing
+CL-144,Payroll,Prepare summary,Rangga Saputra,Closed,EV-66010,
+CL-145,Receivables,Confirm payroll totals,Tono Sucipto,Open,,
+CL-146,Reporting,Review accruals,Nanda Pratama,Blocked,,awaiting manager approval
+CL-147,Receivables,Confirm fixed assets,Kartika Sari,Closed,EV-78619,
+CL-148,Payables,Age receivables,Rangga Saputra,Open,,
+CL-149,Reporting,Tie withholding recap,Hendra Wijaya,Blocked,,supplier document missing
+CL-150,Receivables,Prepare summary,Hendra Wijaya,Open,,
+CL-151,Reporting,Age receivables,Citra Dewi,Closed,EV-58976,
+CL-152,Receivables,Tie withholding recap,Tono Sucipto,Open,,
+CL-153,Payroll,Reconcile October,Maya Putri,Closed,EV-51667,
+CL-154,Payables,Review accruals,Maya Putri,Closed,EV-17112,
+CL-155,Fixed Assets,Index documents,Sari Melati,Closed,EV-49224,
+CL-156,Payroll,Prepare summary,Eko Prasetyo,Closed,EV-10588,
+CL-157,Fixed Assets,Confirm payroll totals,Ayu Lestari,Closed,EV-56543,
+CL-158,Receivables,Confirm fixed assets,Hendra Wijaya,Open,,
+CL-159,Bank,Review accruals,Joko Susilo,Open,,
+CL-160,Payroll,Age receivables,Citra Dewi,Closed,EV-41445,
+CL-161,Bank,Confirm payroll totals,Nanda Pratama,Open,,
+CL-162,Bank,Index documents,Lukman Hakim,Blocked,,supplier document missing
+CL-163,Bank,Age receivables,Sari Melati,Open,,
+CL-164,Payables,Prepare summary,Ayu Lestari,Blocked,,waiting on bank statement
+CL-165,Reporting,Reconcile October,Maya Putri,Blocked,,awaiting manager approval
+CL-166,Payables,Prepare summary,Kartika Sari,Open,,
+CL-167,Bank,Confirm payroll totals,Umar Abdullah,Closed,,
+CL-168,Payroll,Prepare summary,Sari Melati,Closed,EV-35197,
+CL-169,Payroll,Confirm payroll totals,Joko Susilo,Blocked,,supplier document missing
+CL-170,Payroll,Confirm fixed assets,Eko Prasetyo,Open,,
+CL-171,Fixed Assets,Confirm payroll totals,Oscar Lubis,Closed,EV-66983,
+CL-172,Payroll,Confirm fixed assets,Lukman Hakim,Open,,
+CL-173,Payables,Tie withholding recap,Oscar Lubis,Open,,
+CL-174,Fixed Assets,Tie withholding recap,Hendra Wijaya,Closed,EV-14720,
+CL-175,Payables,Prepare summary,Lukman Hakim,Closed,EV-28590,
+CL-176,Bank,Prepare summary,Indah Sari,Open,,
+CL-177,Fixed Assets,Prepare summary,Maya Putri,Blocked,,supplier document missing
+CL-178,Payables,Reconcile October,Tono Sucipto,Closed,EV-38058,
+CL-179,Bank,Review accruals,Nanda Pratama,Open,,
+CL-180,Payroll,Confirm fixed assets,Fajar Nugroho,Open,,
+CL-181,Payroll,Review accruals,Putri Handayani,Open,,
+CL-182,Reporting,Review accruals,Lukman Hakim,Blocked,,supplier document missing
+CL-183,Payroll,Index documents,Umar Abdullah,Closed,EV-30982,
+CL-184,Bank,Tie withholding recap,Maya Putri,Closed,EV-79974,
+CL-185,Payroll,Confirm payroll totals,Budi Santoso,Open,,
+CL-186,Reporting,Review accruals,Ayu Lestari,Open,,
+CL-187,Receivables,Tie withholding recap,Ayu Lestari,Closed,EV-77589,
+CL-188,Receivables,Index documents,Dewi Anggraini,Open,,
+CL-189,Payroll,Index documents,Kartika Sari,Blocked,,awaiting manager approval
+CL-190,Reporting,Age receivables,Oscar Lubis,Open,,
+CL-191,Receivables,Tie withholding recap,Gita Purnama,Blocked,,supplier document missing
+CL-192,Payroll,Reconcile October,Fajar Nugroho,Closed,EV-19417,
+CL-193,Reporting,Reconcile October,Putri Handayani,Closed,EV-41367,
+CL-194,Bank,Age receivables,Indah Sari,Closed,,
+CL-195,Receivables,Age receivables,Hendra Wijaya,Closed,EV-36350,

@@ -1,0 +1,9 @@
+{
+  "limits": {
+    "Transport": 500000,
+    "Hospitality": 750000,
+    "Office Supplies": 1000000,
+    "Communication": 400000
+  },
+  "receipt_threshold": 200000
+}

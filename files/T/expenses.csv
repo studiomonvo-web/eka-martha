@@ -1,0 +1,43 @@
+expense_id,transaction_id,employee_id,employee_name,department,expense_date,category,description,amount,receipt_reference,approval_status,payment_status
+EXP-2608-0001,TXN-2608-0001,EMP-002,Budi Hartono,Secretariat,2026-08-11,Maintenance,Toner for the office printer,1430000,,Approved,Paid
+EXP-2608-0002,TXN-2608-0002,EMP-003,Maya Kusuma,Secretariat,2026-08-17,Communication,Mobile data for field staff,252000,,Approved,Paid
+EXP-2608-0003,TXN-2608-0003,EMP-004,Andi Pratama,Facilities,2026-08-02,Office Supplies,Whiteboard markers for classrooms,1674000,,Approved,Paid
+EXP-2608-0004,TXN-2608-0006,EMP-005,Lestari Dewi,Community Programme,2026-08-18,Transport,Art supplies for the Saturday group,4679000,RCT-2608-0004,Pending,Paid
+EXP-2608-0005,TXN-2608-0008,EMP-006,Raka Firmansyah,Education,2026-08-10,Utilities,Folders and binding covers,1163000,RCT-2608-0005,Pending,Paid
+EXP-2608-0006,TXN-2608-0009,EMP-007,Nina Oktavia,Secretariat,2026-08-21,Hospitality,Water charges for the month,2562000,RCT-2608-0006,Approved,Paid
+EXP-2608-0007,TXN-2608-0010,EMP-008,Hendra Saputra,Facilities,2026-08-25,Hospitality,Mobile data for field staff,896000,RCT-2608-0007,Approved,Paid
+EXP-2608-0008,TXN-2608-0012,EMP-009,Putri Anggraini,Education,2026-08-06,Programme Materials,Programme materials purchased,107000,RCT-2608-0008,Approved,Paid
+EXP-2608-0009,TXN-2608-0019,EMP-010,Yoga Mahendra,Community Programme,2026-08-18,Professional Services,Mobile data for field staff,400000,RCT-2608-0009,Approved,Paid
+EXP-2608-0010,TXN-2608-0020,EMP-011,Dian Puspita,Community Programme,2026-08-13,Communication,Motorcycle fuel for outreach,123000,RCT-2608-0010,Approved,Paid
+EXP-2608-0011,TXN-2608-0022,EMP-012,Fajar Nugroho,Community Programme,2026-08-14,Maintenance,Postage for official letters,221000,RCT-2608-0011,Approved,Paid
+EXP-2608-0012,TXN-2608-0023,EMP-013,Intan Permata,Secretariat,2026-08-18,Utilities,Replacement of door locks,5876000,RCT-2608-0012,Approved,Paid
+EXP-2608-0013,TXN-2608-0029,EMP-014,Rizky Ramadhan,Secretariat,2026-08-10,Maintenance,Translation of a short notice,2428000,RCT-2608-0013,Approved,Paid
+EXP-2608-0014,TXN-2608-0030,EMP-015,Wulan Sari,Facilities,2026-08-02,Professional Services,Water charges for the month,5662000,RCT-2608-0014,Approved,Paid
+EXP-2608-0015,TXN-2608-0032,EMP-016,Agus Setiawan,Community Programme,2026-08-18,Programme Materials,Phone credit for programme staff,1008000,RCT-2608-0015,Approved,Paid
+EXP-2608-0016,TXN-2608-0035,EMP-017,Citra Melati,Community Programme,2026-08-05,Utilities,Internet service for the office,301000,RCT-2608-0016,Approved,Paid
+EXP-2608-0017,TXN-2608-0038,EMP-018,Dimas Pratama,Community Programme,2026-08-19,Professional Services,Replacement of door locks,7549000,RCT-2608-0017,Approved,Paid
+EXP-2608-0018,TXN-2608-0039,EMP-019,Eka Susanti,Secretariat,2026-08-18,Communication,Honorarium for a guest facilitator,521000,RCT-2608-0018,Approved,Paid
+EXP-2608-0019,TXN-2608-0040,EMP-020,Farhan Yusuf,Facilities,2026-08-08,Transport,Motorcycle fuel for outreach,586000,RCT-2608-0019,Approved,Paid
+EXP-2608-0020,TXN-2608-0041,EMP-001,Sari Wulandari,Education,2026-08-11,Transport,Printed handouts for facilitators,3877000,RCT-2608-0020,Approved,Paid
+EXP-2608-0021,TXN-2608-0043,EMP-002,Budi Hartono,Finance,2026-08-19,Programme Materials,Internet service for the office,498000,RCT-2608-0021,Approved,Paid
+EXP-2608-0022,TXN-2608-0044,EMP-003,Maya Kusuma,Secretariat,2026-08-01,Professional Services,Whiteboard markers for classrooms,489000,RCT-2608-0022,Approved,Paid
+EXP-2608-0023,TXN-2608-0046,EMP-004,Andi Pratama,Secretariat,2026-08-14,Hospitality,Postage for official letters,569000,RCT-2608-0023,Approved,Paid
+EXP-2608-0024,TXN-2608-0049,EMP-005,Lestari Dewi,Facilities,2026-08-08,Communication,Replacement of door locks,7991000,RCT-2608-0024,Approved,Paid
+EXP-2608-0025,TXN-2608-0050,EMP-006,Raka Firmansyah,Education,2026-08-10,Maintenance,Local transport for facilitators,176000,RCT-2608-0025,Approved,Paid
+EXP-2608-0026,TXN-2608-0051,EMP-007,Nina Oktavia,Facilities,2026-08-19,Transport,Phone credit for programme staff,1124000,RCT-2608-0026,Approved,Paid
+EXP-2608-0027,TXN-2608-0052,EMP-008,Hendra Saputra,Secretariat,2026-08-16,Office Supplies,Service of the water pump,3875000,RCT-2608-0027,Approved,Paid
+EXP-2608-0028,TXN-2608-0053,EMP-009,Putri Anggraini,Secretariat,2026-08-09,Maintenance,Fuel for the field visit,1248000,RCT-2608-0028,Approved,Paid
+EXP-2608-0029,TXN-2608-0054,EMP-010,Yoga Mahendra,Education,2026-08-13,Utilities,Toner for the office printer,937000,RCT-2608-0029,Approved,Paid
+EXP-2608-0030,TXN-2608-0057,EMP-011,Dian Puspita,Education,2026-08-04,Professional Services,Phone credit for programme staff,300000,RCT-2608-0030,Approved,Paid
+EXP-2608-0031,TXN-2608-0059,EMP-012,Fajar Nugroho,Community Programme,2026-08-02,Maintenance,Exercise books for the store,1545000,RCT-2608-0031,Approved,Paid
+EXP-2608-0032,TXN-2608-0061,EMP-013,Intan Permata,Education,2026-08-06,Utilities,Honorarium for a guest facilitator,2957000,RCT-2608-0032,Approved,Paid
+EXP-2608-0033,TXN-2608-0066,EMP-014,Rizky Ramadhan,Facilities,2026-08-08,Utilities,Fuel for the field visit,1296000,RCT-2608-0033,Approved,Paid
+EXP-2608-0034,TXN-2608-0067,EMP-015,Wulan Sari,Education,2026-08-24,Utilities,Honorarium for a guest facilitator,1115000,RCT-2608-0034,Approved,Paid
+EXP-2608-0035,TXN-2608-0068,EMP-016,Agus Setiawan,Finance,2026-08-03,Professional Services,Replacement of door locks,8059000,RCT-2608-0035,Approved,Paid
+EXP-2608-0036,TXN-2608-0070,EMP-017,Citra Melati,Secretariat,2026-08-01,Transport,Honorarium for a guest facilitator,2677000,RCT-2608-0036,Approved,Paid
+EXP-2608-9101,TXN-2608-9101,EMP-002,Budi Hartono,Education,2026-08-18,Programme Materials,Programme materials purchased,2000000,RCT-2608-9101,Approved,Unpaid
+EXP-2608-9102,TXN-2608-9102,EMP-003,Maya Kusuma,Education,2026-08-18,Programme Materials,Programme materials purchased,2000000,RCT-2608-9102,Approved,Unpaid
+EXP-2608-9103,TXN-2608-9103,EMP-004,Andi Pratama,Education,2026-08-18,Programme Materials,Programme materials purchased,2000000,RCT-2608-9103,Approved,Unpaid
+EXP-2608-9104,TXN-2608-9104,EMP-005,Lestari Dewi,Education,2026-08-18,Programme Materials,Programme materials purchased,2000000,RCT-2608-9104,Approved,Unpaid
+EXP-2608-9105,TXN-2608-9105,EMP-006,Raka Firmansyah,Facilities,2026-08-18,Maintenance,Includes the supplier invoice delayed from July,3000000,RCT-2608-9105,Approved,Unpaid
+EXP-2608-9106,TXN-2608-9106,EMP-007,Nina Oktavia,Facilities,2026-08-18,Maintenance,Includes the supplier invoice delayed from July,3000000,RCT-2608-9106,Approved,Unpaid

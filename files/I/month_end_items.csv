@@ -1,0 +1,23 @@
+item_id,activity,period,owner,status,due_date,evidence_reference,follow_up_required,notes
+CLOSE-09-01,Bank reconciliation drafted,2026-09,Maya Kusuma,Completed,2026-10-01,EV-BANK-09,No,Done and filed.
+CLOSE-09-02,Transaction register reviewed,2026-09,Raka Firmansyah,Completed,2026-10-01,EV-TXN-09,No,Done and filed.
+CLOSE-09-03,Document list matched,2026-09,Fajar Nugroho,Completed,2026-10-02,EV-DOC-09,No,Done and filed.
+CLOSE-09-04,Expense claims classified,2026-09,Sinta Dewi,Completed,2026-09-30,EV-EXP-09,No,Done and filed.
+CLOSE-09-05,Payroll register checked,2026-09,Maya Kusuma,Completed,2026-10-01,EV-PAY-09,No,Done and filed.
+CLOSE-09-06,Payment sheet checked,2026-09,Raka Firmansyah,Completed,2026-10-02,EV-PSH-09,No,Done and filed.
+CLOSE-09-07,Budget lines updated,2026-09,Fajar Nugroho,Completed,2026-09-29,EV-BDG-09,No,Done and filed.
+CLOSE-09-08,Department reports logged,2026-09,Sinta Dewi,Completed,2026-10-01,EV-DPT-09,No,Done and filed.
+CLOSE-09-09,Invoice register read,2026-09,Maya Kusuma,Completed,2026-10-02,EV-INV-09,No,Done and filed.
+CLOSE-09-10,Cash movement summary drafted,2026-09,Raka Firmansyah,Completed,2026-10-01,EV-CSH-09,No,Done and filed.
+CLOSE-09-11,Request queue cleared for September,2026-09,Fajar Nugroho,Completed,2026-10-02,EV-REQ-09,No,Done and filed.
+CLOSE-09-12,Supporting file stored,2026-09,Sinta Dewi,Completed,2026-10-02,EV-FIL-09,No,Done and filed.
+CLOSE-09-13,Management note drafted,2026-09,Maya Kusuma,Completed,2026-10-02,EV-NOTE-09,No,Done and filed.
+CLOSE-09-14,Open items listed for October,2026-09,Raka Firmansyah,Completed,2026-10-03,,No,Marked complete. No list attached.
+CLOSE-09-15,Grant receipt posted,2026-09,Fajar Nugroho,Pending,2026-09-28,,Yes,Bank line identified. Not yet in the cash book.
+CLOSE-09-16,Vendor statement compared,2026-09,Sinta Dewi,Pending,2026-09-25,,Yes,Waiting on CV Mitra Cetak.
+CLOSE-09-17,Facilities invoices held,2026-09,Maya Kusuma,Blocked,2026-10-08,,Yes,Two invoices have no approval on the file.
+CLOSE-09-18,Community programme receipts,2026-09,Raka Firmansyah,Blocked,2026-09-27,,Yes,Field folder not yet sent.
+CLOSE-09-19,Cheque register update,2026-09,Fajar Nugroho,Not Started,2026-10-07,,Yes,Not started.
+CLOSE-09-20,Archive of August file,2026-09,Sinta Dewi,Not Started,2026-09-20,,Yes,"Not started. The September close does not need it to finish, but it is on the list."
+CLOSE-09-21,Final read of the close memo,2026-09,Maya Kusuma,Pending,2026-10-06,,No,
+CLOSE-09-22,Backup of the workbook,2026-09,Raka Firmansyah,Completed,2026-10-02,EV-BAK-09,No,Done and filed.

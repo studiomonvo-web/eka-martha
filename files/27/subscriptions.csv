@@ -1,0 +1,75 @@
+subscription_id,service,amount,billing_cycle,next_charge,owner,status,last_used
+SUB-100,Design tool,695000,Monthly,2026-10-15,Putri Handayani,Active,2026-09-17
+SUB-101,Cloud storage,116000,Monthly,2026-12-15,Ayu Lestari,Active,2026-09-13
+SUB-102,Meeting tool,856000,Annual,2026-10-03,Lukman Hakim,Active,2026-06-15
+SUB-103,Meeting tool,1603000,Quarterly,2026-10-03,,Active,2026-09-13
+SUB-104,Email service,1473000,Quarterly,2026-10-25,Ayu Lestari,Trial,2026-09-27
+SUB-105,Cloud storage,668000,Quarterly,2026-10-18,Joko Susilo,Active,2026-09-27
+SUB-106,Social scheduler,538000,Quarterly,2026-12-02,Tono Sucipto,Active,2026-09-12
+SUB-107,Design tool,640000,Quarterly,2026-11-09,Lukman Hakim,Cancelled,2026-09-17
+SUB-108,Backup service,752000,Quarterly,2026-11-07,Kartika Sari,Active,2026-09-13
+SUB-109,Cloud storage,582000,Monthly,2026-12-11,Hendra Wijaya,Active,2026-06-15
+SUB-110,Design tool,823000,Monthly,2026-12-20,Maya Putri,Active,2026-09-08
+SUB-111,Cloud storage,885000,Monthly,2026-11-21,,Active,2026-09-09
+SUB-112,Form builder,1666000,Annual,2026-12-17,Gita Purnama,Active,2026-09-20
+SUB-113,Backup service,1535000,Monthly,2026-12-16,Maya Putri,Trial,2026-09-08
+SUB-114,Form builder,1883000,Quarterly,2026-10-23,Kartika Sari,Active,2026-09-05
+SUB-115,Backup service,401000,Annual,2026-12-18,Kartika Sari,Active,2026-09-14
+SUB-116,Form builder,1942000,Monthly,2026-10-10,Indah Sari,Active,2026-06-15
+SUB-117,Form builder,721000,Quarterly,2026-11-28,Tono Sucipto,Active,2026-09-10
+SUB-118,Social scheduler,101000,Quarterly,2026-10-26,Gita Purnama,Cancelled,2026-09-02
+SUB-119,Accounting app,132000,Annual,2026-10-11,,Active,2026-09-25
+SUB-120,Design tool,932000,Quarterly,2026-12-27,Indah Sari,Active,2026-09-24
+SUB-121,Design tool,254000,Quarterly,2026-11-19,Tono Sucipto,Active,2026-09-04
+SUB-122,Email service,708000,Annual,2026-11-07,Oscar Lubis,Trial,2026-09-15
+SUB-123,Form builder,414000,Monthly,2026-10-13,Ayu Lestari,Active,2026-06-15
+SUB-124,Social scheduler,606000,Quarterly,2026-11-10,Sari Melati,Active,2026-09-26
+SUB-125,Email service,1344000,Annual,2026-12-05,Kartika Sari,Active,2026-09-18
+SUB-126,Social scheduler,734000,Quarterly,2026-12-18,Gita Purnama,Active,2026-09-08
+SUB-127,Design tool,1430000,Monthly,2026-10-06,,Active,2026-09-26
+SUB-128,Meeting tool,263000,Quarterly,2026-12-12,Joko Susilo,Active,2026-09-25
+SUB-129,Social scheduler,1729000,Quarterly,2026-12-01,Putri Handayani,Cancelled,2026-09-05
+SUB-130,Accounting app,174000,Monthly,2026-12-24,Umar Abdullah,Active,2026-06-15
+SUB-131,Cloud storage,896000,Annual,2026-11-17,Maya Putri,Trial,2026-09-06
+SUB-132,Email service,1543000,Annual,2026-12-26,Hendra Wijaya,Active,2026-09-14
+SUB-133,Email service,1372000,Annual,2026-11-05,Gita Purnama,Active,2026-09-12
+SUB-134,Backup service,1024000,Monthly,2026-11-03,Budi Santoso,Active,2026-09-05
+SUB-135,Email service,503000,Quarterly,2026-11-18,,Active,2026-09-27
+SUB-136,Cloud storage,682000,Quarterly,2026-10-12,Lukman Hakim,Active,2026-09-12
+SUB-137,Email service,1795000,Quarterly,2026-11-16,Umar Abdullah,Active,2026-06-15
+SUB-138,Social scheduler,1888000,Annual,2026-12-14,Oscar Lubis,Active,2026-09-08
+SUB-139,Accounting app,569000,Monthly,2026-11-24,Kartika Sari,Active,2026-09-18
+SUB-140,Email service,1893000,Quarterly,2026-12-03,Rangga Saputra,Cancelled,2026-09-07
+SUB-141,Cloud storage,492000,Quarterly,2026-10-06,Eko Prasetyo,Active,2026-09-22
+SUB-142,Form builder,1475000,Annual,2026-11-12,Ayu Lestari,Active,2026-09-28
+SUB-143,Form builder,57000,Monthly,2026-10-19,,Active,2026-09-12
+SUB-144,Form builder,91000,Quarterly,2026-11-16,Ayu Lestari,Active,2026-06-15
+SUB-145,Form builder,1479000,Annual,2026-11-05,Budi Santoso,Active,2026-09-03
+SUB-146,Design tool,1947000,Monthly,2026-12-14,Tono Sucipto,Active,2026-09-01
+SUB-147,Cloud storage,1474000,Monthly,2026-10-24,Lukman Hakim,Active,2026-09-08
+SUB-148,Backup service,394000,Annual,2026-11-14,Tono Sucipto,Active,2026-09-25
+SUB-149,Meeting tool,1261000,Annual,2026-10-02,Hendra Wijaya,Trial,2026-09-20
+SUB-150,Meeting tool,1979000,Monthly,2026-11-04,Dewi Anggraini,Active,2026-09-28
+SUB-151,Design tool,1583000,Monthly,2026-11-04,,Cancelled,2026-06-15
+SUB-152,Accounting app,844000,Quarterly,2026-10-21,Lukman Hakim,Active,2026-09-24
+SUB-153,Meeting tool,1767000,Monthly,2026-10-11,Hendra Wijaya,Active,2026-09-03
+SUB-154,Backup service,407000,Monthly,2026-12-05,Nanda Pratama,Active,2026-09-22
+SUB-155,Email service,970000,Annual,2026-12-06,Eko Prasetyo,Active,2026-09-21
+SUB-156,Email service,523000,Monthly,2026-10-23,Putri Handayani,Active,2026-09-18
+SUB-157,Social scheduler,614000,Monthly,2026-10-19,Dewi Anggraini,Active,2026-09-18
+SUB-158,Meeting tool,1330000,Quarterly,2026-10-21,Kartika Sari,Trial,2026-06-15
+SUB-159,Accounting app,304000,Monthly,2026-10-19,,Active,2026-09-16
+SUB-160,Cloud storage,210000,Annual,2026-10-09,Ayu Lestari,Active,2026-09-07
+SUB-161,Email service,1064000,Monthly,2026-12-06,Citra Dewi,Active,2026-09-14
+SUB-162,Accounting app,1178000,Monthly,2026-11-22,Lukman Hakim,Cancelled,2026-09-22
+SUB-163,Social scheduler,339000,Annual,2026-11-16,Hendra Wijaya,Active,2026-09-17
+SUB-164,Email service,1718000,Monthly,2026-11-26,Fajar Nugroho,Active,2026-09-04
+SUB-165,Cloud storage,919000,Quarterly,2026-11-09,Ayu Lestari,Active,2026-06-15
+SUB-166,Cloud storage,860000,Annual,2026-12-01,Kartika Sari,Active,2026-09-04
+SUB-167,Backup service,815000,Annual,2026-12-21,,Trial,2026-09-20
+SUB-168,Meeting tool,656000,Monthly,2026-10-16,Eko Prasetyo,Active,2026-09-05
+SUB-169,Accounting app,1395000,Annual,2026-10-13,Gita Purnama,Active,2026-09-14
+SUB-170,Email service,1990000,Annual,2026-10-13,Putri Handayani,Active,2026-09-14
+SUB-171,Design tool,1908000,Quarterly,2026-10-28,Hendra Wijaya,Active,2026-09-01
+SUB-172,Design tool,500000,Quarterly,2026-11-19,Umar Abdullah,Active,2026-06-15
+SUB-173,Social scheduler,933000,Annual,2026-11-03,Joko Susilo,Cancelled,2026-09-12

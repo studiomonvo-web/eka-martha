@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>35 — Grant disbursement tracking — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case 35</span></nav>
+<p class="kicker">Case 35 · Later · Careful</p>
+<h1 class="display">Grant disbursement tracking</h1>
+<p class="byline">January to September 2026</p>
+<figure class="case-cover"><img src="assets/cases/c35.jpg" loading="lazy" alt="Case 35 — Grant disbursement tracking"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>A grant pays in tranches against milestones, but the money does not always arrive on the planned date or in the full amount. The manager wants the schedule compared with the receipts.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>Raka wrote: "Compare each tranche with what we actually received. Show me shortfalls, late tranches, and anything still not received. Do not chase until the numbers are clear."</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>disbursements.csv</strong><span class="cols">tranche_id, grant, milestone, due_date, amount, received_date, amount_received, status</span></span><span class="rows">84 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Match each tranche to its receipt.</li>
+<li>Compute shortfalls.</li>
+<li>Compute lateness in days.</li>
+<li>List tranches still not received.</li>
+<li>Put it in disbursement_tracker.xlsx with a short note.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>status may be Expected, Received, or Overdue. Overdue means the due_date has passed and no receipt date is present.</li>
+<li>A shortfall is amount_received less than amount on a Received tranche.</li>
+<li>A late tranche is one received after its due_date.</li>
+<li>Do not post any receipt. Only compare and report.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>tranche table</li>
+<li>shortfall and late list</li>
+<li>disbursement_tracker.xlsx</li>
+<li>a short note</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>Shortfalls are shown with the amount.</li>
+<li>Latness is in whole days.</li>
+<li>Received and expected are not mixed.</li>
+<li>Amounts are copied exactly.</li>
+<li>The note names what to chase first.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Comparing a funding schedule with what actually arrived, and naming the gaps.</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>disbursements.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>tranche_id</th><th>grant</th><th>milestone</th><th>due_date</th><th>amount</th><th>received_date</th><th>amount_received</th><th>status</th></tr></thead>
+    <tbody><tr><td>TR-100</td><td>Grant B</td><td>Milestone 3</td><td>2026-03-24</td><td>180000000</td><td>2026-04-27</td><td>180000000</td><td>Received</td></tr><tr><td>TR-101</td><td>Grant A</td><td>Milestone 4</td><td>2026-06-24</td><td>50000000</td><td>2026-08-12</td><td>50000000</td><td>Received</td></tr><tr><td>TR-102</td><td>Grant C</td><td>Milestone 4</td><td>2026-05-09</td><td>155000000</td><td>2026-07-15</td><td>155000000</td><td>Received</td></tr><tr><td>TR-103</td><td>Grant B</td><td>Milestone 3</td><td>2026-07-15</td><td>115000000</td><td>2026-07-28</td><td>115000000</td><td>Received</td></tr><tr><td>TR-104</td><td>Grant C</td><td>Milestone 2</td><td>2026-08-03</td><td>145000000</td><td>2026-08-12</td><td>136000000</td><td>Received</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/35/35.zip">Download case 35</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+
+<nav class="neighbours">
+  <a class="prev" href="34.html"><span class="kicker">Previous</span><span class="title">34 · Utility meter and billing check</span></a>
+  <a class="next" href="36.html"><span class="kicker">Next</span><span class="title">36 · Expense category mapping cleanup</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready','yes','closed','received','filed','in use'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information','no','open','expected'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

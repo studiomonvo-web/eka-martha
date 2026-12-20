@@ -1,0 +1,111 @@
+txn_id,date,grant,description,category,amount,allowed_category,document_ref
+TX-2609-100,2026-07-10,Grant A,Training materials,Hospitality,11535000,Hospitality,DOC-1928
+TX-2609-101,2026-08-02,Grant B,Meeting costs,Transport,10807000,Transport,DOC-3718
+TX-2609-102,2026-08-12,Grant A,Roof maintenance,Office Supplies,8992000,Office Supplies,DOC-3509
+TX-2608-103,2026-07-21,Grant B,Meeting costs,Transport,3028000,Transport,DOC-2558
+TX-2608-104,2026-07-25,Grant A,Meeting costs,Office Supplies,5638000,Office Supplies,DOC-3820
+TX-2609-105,2026-09-09,Grant B,Roof maintenance,Maintenance,2048000,Maintenance,DOC-8998
+TX-2607-106,2026-09-14,Grant A,Classroom repair,Education,8849000,Education,DOC-3577
+TX-2608-107,2026-08-24,Grant B,Classroom repair,Facilities,3539000,Facilities,DOC-2288
+TX-2607-108,2026-07-11,Grant A,Roof maintenance,Hospitality,368000,Hospitality,DOC-8697
+TX-2607-109,2026-08-06,Grant B,Roof maintenance,Maintenance,369000,Maintenance,DOC-4707
+TX-2607-110,2026-07-01,Grant A,Transport to site,Education,9857000,Education,DOC-3251
+TX-2609-111,2026-07-25,Grant B,Printing,Transport,6206000,Transport,DOC-2716
+TX-2609-112,2026-07-01,Grant A,Roof maintenance,Hospitality,1468000,Hospitality,DOC-7158
+TX-2607-113,2026-07-07,Grant B,Roof maintenance,Transport,5323000,Transport,DOC-4068
+TX-2608-114,2026-09-17,Grant A,Transport to site,Programme Materials,8686000,Programme Materials,DOC-7343
+TX-2607-115,2026-07-15,Grant B,Meeting costs,Facilities,5576000,Facilities,DOC-3808
+TX-2608-116,2026-07-21,Grant A,Printing,Education,672000,Education,DOC-6101
+TX-2608-117,2026-09-12,Grant B,Roof maintenance,Facilities,4659000,Facilities,DOC-4573
+TX-2608-118,2026-09-09,Grant A,Meeting costs,Hospitality,4993000,Hospitality,DOC-1167
+TX-2609-119,2026-08-14,Grant B,Utilities,Maintenance,4710000,Maintenance,DOC-3163
+TX-2607-120,2026-07-08,Grant A,Meeting costs,Education,983000,Education,DOC-8351
+TX-2609-121,2026-07-08,Grant B,Printing,Maintenance,5467000,Maintenance,DOC-6937
+TX-2608-122,2026-09-21,Grant A,Printing,Office Supplies,1174000,Office Supplies,DOC-5803
+TX-2609-123,2026-09-20,Grant B,Transport to site,Transport,4534000,Transport,DOC-6127
+TX-2608-124,2026-09-18,Grant A,Printing,Hospitality,9196000,Hospitality,DOC-3414
+TX-2609-125,2026-09-09,Grant B,Classroom repair,Facilities,10986000,Facilities,DOC-8921
+TX-2609-126,2026-08-16,Grant A,Utilities,Education,11412000,Education,DOC-1261
+TX-2608-127,2026-07-09,Grant B,Classroom repair,Maintenance,8454000,Maintenance,DOC-2715
+TX-2609-128,2026-08-18,Grant A,Training materials,Office Supplies,3859000,Office Supplies,DOC-6814
+TX-2607-129,2026-09-17,Grant B,Transport to site,Communication,11436000,Communication,DOC-9599
+TX-2608-130,2026-07-07,Grant A,Utilities,Office Supplies,731000,Office Supplies,DOC-3109
+TX-2609-131,2026-07-11,Grant B,Training materials,Maintenance,10479000,Maintenance,DOC-9203
+TX-2609-132,2026-07-09,Grant A,Printing,Hospitality,6423000,Hospitality,DOC-7247
+TX-2609-133,2026-07-10,Grant B,Training materials,Transport,8830000,Transport,DOC-4144
+TX-2608-134,2026-07-28,Grant A,Utilities,Office Supplies,2756000,Office Supplies,DOC-4335
+TX-2607-135,2026-09-05,Grant B,Classroom repair,Communication,2117000,Communication,DOC-6411
+TX-2607-136,2026-08-08,Grant A,Training materials,Hospitality,2829000,Hospitality,DOC-8836
+TX-2609-137,2026-07-15,Grant B,Roof maintenance,Facilities,9041000,Facilities,DOC-8258
+TX-2609-138,2026-09-11,Grant A,Transport to site,Education,7076000,Education,DOC-5451
+TX-2609-139,2026-09-11,Grant B,Training materials,Maintenance,8352000,Maintenance,DOC-7737
+TX-2609-140,2026-08-12,Grant A,Transport to site,Office Supplies,7603000,Office Supplies,DOC-4930
+TX-2607-141,2026-08-28,Grant B,Transport to site,Facilities,8139000,Facilities,DOC-4430
+TX-2607-142,2026-09-14,Grant A,Transport to site,Programme Materials,2761000,Programme Materials,DOC-8694
+TX-2609-143,2026-07-21,Grant B,Printing,Communication,6060000,Communication,DOC-5899
+TX-2609-144,2026-08-07,Grant A,Transport to site,Office Supplies,6934000,Office Supplies,DOC-5660
+TX-2607-145,2026-08-13,Grant B,Printing,Communication,3138000,Communication,DOC-8850
+TX-2609-146,2026-09-24,Grant A,Transport to site,Hospitality,9016000,Hospitality,DOC-3777
+TX-2607-147,2026-09-11,Grant B,Transport to site,Communication,266000,Communication,DOC-9289
+TX-2608-148,2026-08-19,Grant A,Training materials,Programme Materials,4225000,Programme Materials,DOC-4193
+TX-2607-149,2026-09-10,Grant B,Classroom repair,Facilities,5179000,Facilities,DOC-5097
+TX-2608-150,2026-08-04,Grant A,Transport to site,Programme Materials,10639000,Programme Materials,DOC-8643
+TX-2607-151,2026-08-17,Grant B,Utilities,Facilities,8850000,Facilities,DOC-4876
+TX-2608-152,2026-08-09,Grant A,Training materials,Office Supplies,11093000,Office Supplies,DOC-6571
+TX-2607-153,2026-08-13,Grant B,Training materials,Maintenance,5736000,Maintenance,DOC-7272
+TX-2609-154,2026-09-02,Grant A,Printing,Hospitality,11009000,Hospitality,DOC-4044
+TX-2609-155,2026-09-09,Grant B,Training materials,Transport,3107000,Transport,DOC-6559
+TX-2609-156,2026-09-08,Grant A,Classroom repair,Programme Materials,8396000,Programme Materials,DOC-7479
+TX-2608-157,2026-07-18,Grant B,Roof maintenance,Maintenance,4625000,Maintenance,DOC-5614
+TX-2609-158,2026-08-23,Grant A,Training materials,Programme Materials,6619000,Programme Materials,DOC-9987
+TX-2607-159,2026-08-25,Grant B,Meeting costs,Transport,1741000,Transport,DOC-9895
+TX-2608-160,2026-07-20,Grant A,Training materials,Office Supplies,8125000,Office Supplies,DOC-9466
+TX-2609-161,2026-07-16,Grant B,Utilities,Transport,11384000,Transport,DOC-9345
+TX-2608-162,2026-07-01,Grant A,Roof maintenance,Hospitality,1922000,Hospitality,DOC-6896
+TX-2609-163,2026-09-16,Grant B,Printing,Transport,2828000,Transport,DOC-8905
+TX-2607-164,2026-08-11,Grant A,Roof maintenance,Hospitality,6892000,Hospitality,DOC-5554
+TX-2609-165,2026-07-11,Grant B,Meeting costs,Communication,11320000,Communication,DOC-6771
+TX-2609-166,2026-09-07,Grant A,Classroom repair,Programme Materials,3141000,Programme Materials,DOC-9111
+TX-2607-167,2026-09-13,Grant B,Training materials,Facilities,1583000,Facilities,DOC-2972
+TX-2607-168,2026-09-03,Grant A,Roof maintenance,Programme Materials,5217000,Programme Materials,DOC-9056
+TX-2607-169,2026-07-13,Grant B,Meeting costs,Communication,1691000,Communication,DOC-9648
+TX-2609-170,2026-07-17,Grant A,Printing,Education,5605000,Education,DOC-6188
+TX-2608-171,2026-09-23,Grant B,Utilities,Transport,6585000,Transport,DOC-9110
+TX-2607-172,2026-08-26,Grant A,Classroom repair,Office Supplies,5239000,Office Supplies,DOC-7836
+TX-2608-173,2026-09-27,Grant B,Training materials,Transport,10888000,Transport,DOC-9423
+TX-2609-174,2026-08-26,Grant A,Roof maintenance,Programme Materials,8395000,Programme Materials,DOC-5985
+TX-2609-175,2026-07-11,Grant B,Training materials,Maintenance,10945000,Maintenance,DOC-8558
+TX-2608-176,2026-09-01,Grant A,Transport to site,Hospitality,9410000,Hospitality,DOC-6946
+TX-2607-177,2026-07-22,Grant B,Roof maintenance,Communication,9269000,Communication,DOC-7389
+TX-2608-178,2026-08-02,Grant A,Roof maintenance,Office Supplies,8929000,Office Supplies,DOC-8902
+TX-2609-179,2026-09-03,Grant B,Transport to site,Maintenance,2321000,Maintenance,DOC-2600
+TX-2608-180,2026-08-11,Grant A,Utilities,Education,749000,Education,DOC-2863
+TX-2608-181,2026-07-12,Grant B,Training materials,Transport,4683000,Transport,DOC-8145
+TX-2608-182,2026-08-24,Grant A,Training materials,Education,469000,Education,DOC-4910
+TX-2607-183,2026-09-14,Grant B,Printing,Transport,11665000,Transport,DOC-1938
+TX-2607-184,2026-07-28,Grant A,Classroom repair,Education,1957000,Education,DOC-3240
+TX-2608-185,2026-09-28,Grant B,Meeting costs,Facilities,11076000,Facilities,DOC-7805
+TX-2607-186,2026-08-26,Grant A,Classroom repair,Office Supplies,9843000,Office Supplies,DOC-8083
+TX-2607-187,2026-07-11,Grant B,Utilities,Facilities,2897000,Facilities,DOC-5338
+TX-2609-188,2026-07-08,Grant A,Printing,Education,856000,Education,DOC-2815
+TX-2607-189,2026-09-06,Grant B,Meeting costs,Communication,3022000,Communication,DOC-2592
+TX-2609-190,2026-08-17,Grant A,Utilities,Education,5682000,Education,DOC-6464
+TX-2609-191,2026-08-13,Grant B,Training materials,Communication,4432000,Communication,DOC-8960
+TX-2607-192,2026-08-10,Grant A,Roof maintenance,Programme Materials,9172000,Programme Materials,DOC-2999
+TX-2607-193,2026-09-03,Grant B,Training materials,Facilities,1014000,Facilities,DOC-9855
+TX-2608-194,2026-07-26,Grant A,Utilities,Hospitality,2220000,Hospitality,DOC-6508
+TX-2608-195,2026-08-25,Grant B,Printing,Maintenance,1395000,Maintenance,DOC-1543
+TX-2608-196,2026-07-26,Grant A,Meeting costs,Hospitality,7926000,Hospitality,DOC-1030
+TX-2608-197,2026-07-08,Grant B,Transport to site,Communication,643000,Communication,DOC-6356
+TX-2608-198,2026-07-13,Grant A,Meeting costs,Programme Materials,9956000,Programme Materials,DOC-3595
+TX-2609-199,2026-09-14,Grant B,Utilities,Maintenance,10086000,Maintenance,DOC-7103
+TX-2607-200,2026-07-17,Grant A,Transport to site,Office Supplies,10146000,Office Supplies,DOC-3080
+TX-2609-201,2026-08-17,Grant B,Roof maintenance,Transport,4071000,Transport,DOC-6601
+TX-2609-202,2026-07-25,Grant A,Classroom repair,Hospitality,2282000,Hospitality,DOC-3903
+TX-2609-203,2026-09-11,Grant B,Transport to site,Transport,6226000,Transport,DOC-4300
+TX-2608-204,2026-07-15,Grant A,Printing,Education,4599000,Education,DOC-8840
+TX-2607-205,2026-09-28,Grant B,Transport to site,Transport,11318000,Transport,DOC-8604
+TX-2609-206,2026-09-07,Grant A,Classroom repair,Programme Materials,2734000,Programme Materials,DOC-5172
+TX-2607-207,2026-09-14,Grant B,Transport to site,Maintenance,4651000,Maintenance,DOC-6391
+TX-2608-208,2026-09-24,Grant A,Roof maintenance,Hospitality,10264000,Hospitality,DOC-9003
+TX-2607-209,2026-09-26,Grant B,Classroom repair,Communication,3952000,Communication,DOC-4166

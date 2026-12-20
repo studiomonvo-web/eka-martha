@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>22 — Petty cash count and top-up — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case 22</span></nav>
+<p class="kicker">Case 22 · Middle · Working</p>
+<h1 class="display">Petty cash count and top-up</h1>
+<p class="byline">September 2026</p>
+<figure class="case-cover"><img src="assets/cases/c22.jpg" loading="lazy" alt="Case 22 — Petty cash count and top-up"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>The office keeps a petty cash box with a fixed float. Every entry changes the float, and the custodian asks for a top-up when the box runs low. The manager only approves a top-up on a book that adds up.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>Raka wrote: "Check the September petty cash book. Show me the float as it should be, find the entries that break the running balance, and tell me the top-up the box needs. Do not change a figure you cannot support."</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>petty_cash_book.csv</strong><span class="cols">entry_id, date, description, direction, amount, float_after, receipt_no, custodian</span></span><span class="rows">88 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Recompute the running float row by row.</li>
+<li>List the rows where the float does not follow.</li>
+<li>List Out rows with a missing receipt.</li>
+<li>State the top-up the box needs.</li>
+<li>Put it into petty_cash_review.xlsx with a short note.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>Period: 1 to 30 September 2026.</li>
+<li>float_after must equal the previous float_after plus an In amount or minus an Out amount. The first row starts from the opening float in the reference.</li>
+<li>direction is In or Out. A payment (Out) needs a receipt_no. Cash returned (In) may leave receipt_no blank.</li>
+<li>float_after must never go below zero.</li>
+<li>The top-up equals the opening float minus the final float_after.</li>
+<li>Do not change an amount. Hold the row and say where it breaks.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>float check sheet</li>
+<li>exception list</li>
+<li>petty_cash_review.xlsx</li>
+<li>a short note with the top-up needed</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>The running float is recomputed, not assumed.</li>
+<li>Every exception points at a row and a column.</li>
+<li>Receipt numbers are copied as written.</li>
+<li>Blank cells stay blank.</li>
+<li>The top-up figure is shown with the working behind it.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Following a petty cash book, proving the float, and asking for a top-up only when the numbers hold.</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>petty_cash_book.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>entry_id</th><th>date</th><th>description</th><th>direction</th><th>amount</th><th>float_after</th><th>receipt_no</th><th>custodian</th></tr></thead>
+    <tbody><tr><td>PC-2609-100</td><td>2026-09-09</td><td>Snacks for meeting</td><td>In</td><td>1000000</td><td>4000000</td><td>RCP-1800</td><td>Nanda Pratama</td></tr><tr><td>PC-2609-101</td><td>2026-09-03</td><td>Taxi to bank</td><td>Out</td><td>150000</td><td>3850000</td><td>RCP-9599</td><td>Gita Purnama</td></tr><tr><td>PC-2609-102</td><td>2026-09-06</td><td>Printing</td><td>Out</td><td>350000</td><td>3500000</td><td>RCP-9567</td><td>Rangga Saputra</td></tr><tr><td>PC-2609-103</td><td>2026-09-12</td><td>Office stamps</td><td>Out</td><td>350000</td><td>3150000</td><td>RCP-9697</td><td>Dewi Anggraini</td></tr><tr><td>PC-2609-104</td><td>2026-09-07</td><td>Water refill</td><td>In</td><td>700000</td><td>3850000</td><td>RCP-7085</td><td>Budi Santoso</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/22/22.zip">Download case 22</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+
+<nav class="neighbours">
+  <a class="prev" href="21.html"><span class="kicker">Previous</span><span class="title">21 · Vendor payment batch check</span></a>
+  <a class="next" href="23.html"><span class="kicker">Next</span><span class="title">23 · Duplicate payment review</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready','yes','closed','received','filed','in use'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information','no','open','expected'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

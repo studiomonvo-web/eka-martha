@@ -1,0 +1,15 @@
+{
+  "areas": [
+    "Bank",
+    "Payables",
+    "Receivables",
+    "Payroll",
+    "Fixed Assets",
+    "Reporting"
+  ],
+  "status": [
+    "Closed",
+    "Open",
+    "Blocked"
+  ]
+}

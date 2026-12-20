@@ -1,0 +1,43 @@
+employee_id,employee_name,department,position,base_salary,allowance,employment_status
+EMP-001,Sari Wulandari,Secretariat,Administration Officer,3400000,0,Active
+EMP-002,Budi Hartono,Education,Programme Staff,3750000,300000,Active
+EMP-003,Maya Kusuma,Finance,Finance Assistant,4100000,300000,Active
+EMP-004,Andi Pratama,Facilities,Facilities Technician,4450000,350000,Active
+EMP-005,Lestari Dewi,Community Programme,Community Facilitator,4800000,300000,Active
+EMP-006,Raka Firmansyah,Finance,Finance Manager,5150000,0,Active
+EMP-007,Nina Oktavia,Education,Programme Staff,5500000,300000,Active
+EMP-008,Hendra Saputra,Facilities,Facilities Technician,5850000,300000,Active
+EMP-009,Putri Anggraini,Secretariat,Administration Officer,3400000,300000,Active
+EMP-010,Yoga Mahendra,Community Programme,Community Facilitator,3750000,300000,Active
+EMP-011,Dian Puspita,Education,Teacher Support,4100000,0,Active
+EMP-012,Fajar Nugroho,Finance,Finance Assistant,4450000,300000,Active
+EMP-013,Intan Permata,Secretariat,Reception,4800000,300000,Active
+EMP-014,Rizky Ramadhan,Community Programme,Community Facilitator,5150000,300000,Active
+EMP-015,Wulan Sari,Education,Teacher Support,5500000,300000,Active
+EMP-016,Agus Setiawan,Facilities,Facilities Technician,5850000,0,Active
+EMP-017,Citra Melati,Secretariat,Administration Officer,3400000,300000,Active
+EMP-018,Dimas Pratama,Education,Programme Staff,3750000,300000,Active
+EMP-019,Eka Susanti,Finance,Finance Assistant,4100000,300000,Active
+EMP-020,Farhan Yusuf,Community Programme,Community Facilitator,4450000,300000,Active
+EMP-021,Gita Maharani,Education,Teacher Support,4800000,0,Active
+EMP-022,Hasan Basri,Facilities,Facilities Technician,5150000,300000,Active
+EMP-023,Indah Lestari,Secretariat,Librarian Support,5500000,300000,Active
+EMP-024,Joko Santoso,Community Programme,Community Facilitator,5850000,300000,Active
+EMP-025,Kartika Ayu,Education,Programme Staff,3400000,300000,Active
+EMP-026,Luki Hermawan,Finance,Finance Assistant,3750000,0,Active
+EMP-027,Mira Handayani,Secretariat,Administration Officer,4100000,300000,Active
+EMP-028,Nanda Wijaya,Education,Teacher Support,4450000,300000,Active
+EMP-029,Oki Prasetyo,Facilities,Facilities Technician,4800000,300000,Active
+EMP-030,Putu Artha,Community Programme,Community Facilitator,5150000,300000,Active
+EMP-031,Qonita Zahra,Education,Programme Staff,5500000,0,Active
+EMP-032,Rian Saputra,Secretariat,Administration Officer,5850000,300000,Active
+EMP-033,Sinta Dewi,Finance,Finance Assistant,3400000,300000,Active
+EMP-034,Taufik Hidayat,Facilities,Facilities Technician,3750000,300000,Active
+EMP-035,Umi Kalsum,Education,Teacher Support,4100000,300000,Active
+EMP-036,Vina Amelia,Community Programme,Community Facilitator,4450000,0,Active
+EMP-037,Wahyu Prabowo,Secretariat,Administration Officer,4800000,300000,Active
+EMP-038,Yuni Astuti,Education,Programme Staff,5150000,300000,Active
+EMP-039,Zaki Maulana,Facilities,Facilities Technician,5500000,300000,Active
+EMP-040,Bella Safitri,Finance,Finance Assistant,5850000,300000,Active
+EMP-041,Cahyo Nugroho,Community Programme,Community Facilitator,3400000,0,Inactive
+EMP-042,Dinda Rahma,Education,Teacher Support,3750000,300000,Inactive

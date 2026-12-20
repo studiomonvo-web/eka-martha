@@ -1,0 +1,21 @@
+{
+  "categories": [
+    "Furniture",
+    "IT Equipment",
+    "Vehicle",
+    "Building",
+    "Small Tools"
+  ],
+  "conditions": [
+    "New",
+    "Good",
+    "Fair",
+    "Poor",
+    "Disposed"
+  ],
+  "status": [
+    "In use",
+    "Stored",
+    "Disposed"
+  ]
+}

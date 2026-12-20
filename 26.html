@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>26 — Restricted fund tracking — Eka Martha Ayu Vitalocha</title>
+  <meta name="description" content="Work sample — transaction & reconciliation work by Eka Martha Ayu Vitalocha, Banking Operations & Admin Support — transaction processing, reconciliation, data verification. 10+ years at PT Bank Mandiri (Persero) Tbk.">
+  <meta name="theme-color" content="#0c0e10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="index.html">EM · Eka Martha Ayu Vitalocha</a>
+      <nav>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#history">History</a>
+        <a href="index.html#projects">Selected Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav><div class="head-right"><a class="head-cta" href="index.html#contact">Hire Eka</a></div></div>
+  </header>
+  <main>
+    <div class="wrap">
+      
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">← Back</a><span class="sep">/</span><a href="cases.html">Selected Work</a><span class="sep">/</span><span class="here">Case 26</span></nav>
+<p class="kicker">Case 26 · Later · Careful</p>
+<h1 class="display">Restricted fund tracking</h1>
+<p class="byline">July to September 2026</p>
+<figure class="case-cover"><img src="assets/cases/c26.jpg" loading="lazy" alt="Case 26 — Restricted fund tracking"></figure>
+<nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
+<h2 class="kicker" id="context">Project context</h2>
+<div class="copy"><p>Two grants came with spending rules. Grant A may only cover education items; Grant B may only cover facilities. The funder expects a clean report of what each grant paid for.</p></div>
+<h2 class="kicker" id="request">Client request</h2>
+<blockquote>Raka wrote: "Check the quarter’s spending against each grant’s allowed categories and budget. Flag anything outside the rules. Do not move a cost to make it fit."</blockquote>
+<h2 class="kicker" id="files">Files provided</h2>
+<ul class="files">
+<li><span><strong>grant_spend.csv</strong><span class="cols">txn_id, date, grant, description, category, amount, allowed_category, document_ref</span></span><span class="rows">110 rows</span></li>
+</ul>
+<h2 class="kicker" id="work">What you need to do</h2>
+<ol class="work">
+<li>Group the spend by grant.</li>
+<li>Test each row against the grant’s allowed categories.</li>
+<li>Total each grant and test against its cap.</li>
+<li>List breaches by grant.</li>
+<li>Put it in grant_check.xlsx with a short note.</li>
+</ol>
+<h2 class="kicker" id="rules">Review rules</h2>
+<ul class="work">
+<li>Grant A allows Programme Materials and Education only. Grant B allows Facilities and Maintenance only.</li>
+<li>A charge whose category is not allowed for its grant is a breach.</li>
+<li>Each grant has a budget cap in the reference. Total spend over the cap is a breach.</li>
+<li>Every row needs a document_ref.</li>
+<li>Do not re-categorise a cost to fit a grant. Report it as it stands.</li>
+</ul>
+<h2 class="kicker" id="deliverable">Deliverable</h2>
+<ul class="work">
+<li>spend by grant</li>
+<li>breach list</li>
+<li>grant_check.xlsx</li>
+<li>a short note with the cap position</li>
+</ul>
+<h2 class="kicker" id="quality">Quality check before delivery</h2>
+<ul class="work">
+<li>Allowed categories are applied from the reference, not guessed.</li>
+<li>Breaches name the grant and the row.</li>
+<li>Each grant total is compared with its cap.</li>
+<li>No cost is re-categorised.</li>
+<li>The note states what the funder needs to see.</li>
+</ul>
+<h2 class="kicker" id="skill">Remote work skill being practiced</h2>
+<div class="copy"><p>Keeping grant money inside its own rules and proving every charge belongs to it.</p></div>
+<h2 class="kicker" id="preview">Opening rows</h2>
+<p class="note">Five rows, so the columns are visible before you download. The packet has the full file. Do not treat this sample as the review.</p>
+<figure>
+  <figcaption>grant_spend.csv</figcaption>
+  <div class="scroll"><table>
+    <thead><tr><th>txn_id</th><th>date</th><th>grant</th><th>description</th><th>category</th><th>amount</th><th>allowed_category</th><th>document_ref</th></tr></thead>
+    <tbody><tr><td>TX-2609-100</td><td>2026-07-10</td><td>Grant A</td><td>Training materials</td><td>Hospitality</td><td>11535000</td><td>Hospitality</td><td>DOC-1928</td></tr><tr><td>TX-2609-101</td><td>2026-08-02</td><td>Grant B</td><td>Meeting costs</td><td>Transport</td><td>10807000</td><td>Transport</td><td>DOC-3718</td></tr><tr><td>TX-2609-102</td><td>2026-08-12</td><td>Grant A</td><td>Roof maintenance</td><td>Office Supplies</td><td>8992000</td><td>Office Supplies</td><td>DOC-3509</td></tr><tr><td>TX-2608-103</td><td>2026-07-21</td><td>Grant B</td><td>Meeting costs</td><td>Transport</td><td>3028000</td><td>Transport</td><td>DOC-2558</td></tr><tr><td>TX-2608-104</td><td>2026-07-25</td><td>Grant A</td><td>Meeting costs</td><td>Office Supplies</td><td>5638000</td><td>Office Supplies</td><td>DOC-3820</td></tr></tbody>
+  </table></div>
+</figure>
+<h2 class="kicker" id="packet">The packet</h2>
+<div class="copy"><p>The download is what the client sent: the files, the request, and the rules. The answer key is not in it. Do the work, then check.</p></div>
+<a class="sheet" href="files/26/26.zip">Download case 26</a>
+<aside class="shoutout">
+  <p class="kicker">Worked by</p>
+  <p><strong>Eka Martha Ayu Vitalocha</strong> — Banking Operations — 10+ years at PT Bank Mandiri. Review, reconciliation, and document verification done accurately per SOP, delivered in Excel/CSV.</p>
+  <p class="links"><a class="inline" href="index.html">About Eka</a><a class="inline" href="cases.html">See all 40 completed cases</a><a class="inline" href="method.html">How I work</a></p>
+</aside>
+<aside class="hire" id="contact">
+  <h2>Need this done on your books?</h2>
+  <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+</aside>
+
+<nav class="neighbours">
+  <a class="prev" href="25.html"><span class="kicker">Previous</span><span class="title">25 · Aged receivables follow-up</span></a>
+  <a class="next" href="27.html"><span class="kicker">Next</span><span class="title">27 · Recurring subscription audit</span></a>
+</nav>
+
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="fg-col">
+          <h3>Eka Martha Ayu Vitalocha</h3>
+          <p>Banking Operations & Admin Support · Sidoarjo, Indonesia · open to remote opportunities</p>
+        </div>
+        <div class="fg-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html#expertise">Expertise</a></li>
+            <li><a href="index.html#history">History</a></li>
+            <li><a href="index.html#projects">Selected Work</a></li>
+            <li><a href="cases.html">All cases</a></li>
+          </ul>
+        </div>
+        <div class="fg-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:ekamartha.ayu@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="index.html#contact">Hire Eka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span><strong>© 2026 Eka Martha Ayu Vitalocha</strong> · </span>
+        <span class="foot-nav"><a href="index.html#expertise">Expertise</a><span>/</span><a href="index.html#history">History</a><span>/</span><a href="index.html#projects">Selected Work</a><span>/</span><a href="index.html#contact">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+<script>
+(function(){
+  var ok = ['paid','active','approved','verified','completed','ready','yes','closed','received','filed','in use'];
+  var warn = ['pending','review','missing','blocked','overdue','exception','hold','not started','draft','void','unfiled','unverified','missing information','no','open','expected'];
+  document.querySelectorAll('.scroll table td').forEach(function(td){
+    var t = td.textContent.trim();
+    if(!t || td.querySelector('.tag')) return;
+    var low = t.toLowerCase();
+    var digits = t.replace(/[^0-9]/g,'');
+    var money = /[0-9]/.test(t) && digits.length >= 5 && /^[\d.,\s]+$/.test(t);
+    if(ok.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-ok">'+t+'</span>'; }
+    else if(warn.indexOf(low) >= 0){ td.innerHTML = '<span class="tag tag-warn">'+t+'</span>'; }
+    else if(money){ td.innerHTML = '<span class="tag tag-num">'+t+'</span>'; }
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  if(!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.remove('on'); });
+        var a = map[e.target.id];
+        if(a) a.classList.add('on');
+      }
+    });
+  }, {rootMargin: '-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if(s) obs.observe(s);
+  });
+})();
+</script>
+
+</body>
+</html>

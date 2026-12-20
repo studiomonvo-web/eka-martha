@@ -1,0 +1,10 @@
+{
+  "doc_types": [
+    "Invoice",
+    "Receipt",
+    "Bank Statement",
+    "Approval",
+    "Tax Document",
+    "Contract"
+  ]
+}

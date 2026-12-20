@@ -1,0 +1,242 @@
+actual_id,department,category,month,amount,description,document_reference
+ACT-0001,Secretariat,Programme Staff Support,2025-10,17820000,Monthly charge,DOC-BDG-0001
+ACT-0002,Secretariat,Programme Materials,2025-10,12019000,Staff transport for the month,DOC-BDG-0002
+ACT-0003,Secretariat,Utilities,2025-10,4998000,Programme materials purchased,DOC-BDG-0003
+ACT-0004,Secretariat,Transport,2025-10,3800000,Programme materials purchased,DOC-BDG-0004
+ACT-0005,Secretariat,Maintenance,2025-10,6500000,Regular purchase,DOC-BDG-0005
+ACT-0006,Education,Programme Staff Support,2025-10,18360000,Regular purchase,DOC-BDG-0006
+ACT-0007,Education,Programme Materials,2025-10,12200000,Utilities for the month,DOC-BDG-0007
+ACT-0008,Education,Utilities,2025-10,4848000,Utilities for the month,DOC-BDG-0008
+ACT-0009,Education,Transport,2025-10,3822000,Programme materials purchased,DOC-BDG-0009
+ACT-0010,Education,Maintenance,2025-10,6630000,Utilities for the month,DOC-BDG-0010
+ACT-0011,Facilities,Programme Staff Support,2025-10,18564000,Utilities for the month,DOC-BDG-0011
+ACT-0012,Facilities,Programme Materials,2025-10,12138000,Regular purchase,DOC-BDG-0012
+ACT-0013,Facilities,Utilities,2025-10,4800000,Utilities for the month,DOC-BDG-0013
+ACT-0014,Facilities,Transport,2025-10,3724000,Utilities for the month,DOC-BDG-0014
+ACT-0015,Facilities,Maintenance,2025-10,6566000,Staff transport for the month,DOC-BDG-0015
+ACT-0016,Community Programme,Programme Staff Support,2025-10,17800000,Programme materials purchased,DOC-BDG-0016
+ACT-0017,Community Programme,Programme Materials,2025-10,12100000,Regular purchase,DOC-BDG-0017
+ACT-0018,Community Programme,Utilities,2025-10,4998000,Regular purchase,DOC-BDG-0018
+ACT-0019,Community Programme,Transport,2025-10,3960000,Monthly charge,DOC-BDG-0019
+ACT-0020,Community Programme,Maintenance,2025-10,6363000,Programme materials purchased,DOC-BDG-0020
+ACT-0021,Secretariat,Programme Staff Support,2025-11,17800000,Utilities for the month,DOC-BDG-0021
+ACT-0022,Secretariat,Programme Materials,2025-11,12100000,Programme materials purchased,DOC-BDG-0022
+ACT-0023,Secretariat,Utilities,2025-11,5049000,Utilities for the month,DOC-BDG-0023
+ACT-0024,Secretariat,Transport,2025-11,3920000,Programme materials purchased,DOC-BDG-0024
+ACT-0025,Secretariat,Maintenance,2025-11,6666000,Regular purchase,DOC-BDG-0025
+ACT-0026,Education,Programme Staff Support,2025-11,18564000,Programme materials purchased,DOC-BDG-0026
+ACT-0027,Education,Programme Materials,2025-11,12000000,Utilities for the month,DOC-BDG-0027
+ACT-0028,Education,Utilities,2025-11,5304000,Utilities for the month,DOC-BDG-0028
+ACT-0029,Education,Transport,2025-11,3762000,Utilities for the month,DOC-BDG-0029
+ACT-0030,Education,Maintenance,2025-11,6464000,Monthly charge,DOC-BDG-0030
+ACT-0031,Facilities,Programme Staff Support,2025-11,17444000,Programme materials purchased,DOC-BDG-0031
+ACT-0032,Facilities,Programme Materials,2025-11,12138000,Monthly charge,DOC-BDG-0032
+ACT-0033,Facilities,Utilities,2025-11,4802000,Regular purchase,DOC-BDG-0033
+ACT-0034,Facilities,Transport,2025-11,3960000,Staff transport for the month,DOC-BDG-0034
+ACT-0035,Facilities,Maintenance,2025-11,6700000,Utilities for the month,DOC-BDG-0035
+ACT-0036,Community Programme,Programme Staff Support,2025-11,18100000,Utilities for the month,DOC-BDG-0036
+ACT-0037,Community Programme,Programme Materials,2025-11,11880000,Staff transport for the month,DOC-BDG-0037
+ACT-0038,Community Programme,Utilities,2025-11,4949000,Utilities for the month,DOC-BDG-0038
+ACT-0039,Community Programme,Transport,2025-11,4080000,Utilities for the month,DOC-BDG-0039
+ACT-0040,Community Programme,Maintenance,2025-11,6633000,Utilities for the month,DOC-BDG-0040
+ACT-0041,Secretariat,Programme Staff Support,2025-12,17640000,Utilities for the month,DOC-BDG-0041
+ACT-0042,Secretariat,Programme Materials,2025-12,12100000,Utilities for the month,DOC-BDG-0042
+ACT-0043,Secretariat,Utilities,2025-12,4800000,Utilities for the month,DOC-BDG-0043
+ACT-0044,Secretariat,Transport,2025-12,3960000,Utilities for the month,DOC-BDG-0044
+ACT-0045,Secretariat,Maintenance,2025-12,6272000,Regular purchase,DOC-BDG-0045
+ACT-0046,Education,Programme Staff Support,2025-12,17721000,Regular purchase,DOC-BDG-0046
+ACT-0047,Education,Programme Materials,2025-12,12342000,Regular purchase,DOC-BDG-0047
+ACT-0048,Education,Utilities,2025-12,4800000,Staff transport for the month,DOC-BDG-0048
+ACT-0049,Education,Transport,2025-12,4080000,Regular purchase,DOC-BDG-0049
+ACT-0050,Education,Maintenance,2025-12,6600000,Utilities for the month,DOC-BDG-0050
+ACT-0051,Facilities,Programme Staff Support,2025-12,17900000,Utilities for the month,DOC-BDG-0051
+ACT-0052,Facilities,Programme Materials,2025-12,12120000,Programme materials purchased,DOC-BDG-0052
+ACT-0053,Facilities,Utilities,2025-12,5050000,Monthly charge,DOC-BDG-0053
+ACT-0054,Facilities,Transport,2025-12,4059000,Utilities for the month,DOC-BDG-0054
+ACT-0055,Facilities,Maintenance,2025-12,6528000,Programme materials purchased,DOC-BDG-0055
+ACT-0056,Community Programme,Programme Staff Support,2025-12,18000000,Regular purchase,DOC-BDG-0056
+ACT-0057,Community Programme,Programme Materials,2025-12,12138000,Staff transport for the month,DOC-BDG-0057
+ACT-0058,Community Programme,Utilities,2025-12,5200000,Monthly charge,DOC-BDG-0058
+ACT-0059,Community Programme,Transport,2025-12,3900000,Monthly charge,DOC-BDG-0059
+ACT-0060,Community Programme,Maintenance,2025-12,6732000,Programme materials purchased,DOC-BDG-0060
+ACT-0061,Secretariat,Programme Staff Support,2026-01,18462000,Monthly charge,DOC-BDG-0061
+ACT-0062,Secretariat,Programme Materials,2026-01,12000000,Programme materials purchased,DOC-BDG-0062
+ACT-0063,Secretariat,Utilities,2026-01,5000000,Utilities for the month,DOC-BDG-0063
+ACT-0064,Secretariat,Transport,2026-01,1500000,Prepaid in the prior month,DOC-BDG-0064
+ACT-0065,Secretariat,Maintenance,2026-01,6500000,Programme materials purchased,DOC-BDG-0065
+ACT-0066,Education,Programme Staff Support,2026-01,17900000,Programme materials purchased,DOC-BDG-0066
+ACT-0067,Education,Programme Materials,2026-01,12444000,Utilities for the month,DOC-BDG-0067
+ACT-0068,Education,Utilities,2026-01,4900000,Regular purchase,DOC-BDG-0068
+ACT-0069,Education,Transport,2026-01,3876000,Programme materials purchased,DOC-BDG-0069
+ACT-0070,Education,Maintenance,2026-01,6528000,Staff transport for the month,DOC-BDG-0070
+ACT-0071,Facilities,Programme Staff Support,2026-01,18000000,Utilities for the month,DOC-BDG-0071
+ACT-0072,Facilities,Programme Materials,2026-01,11760000,Programme materials purchased,DOC-BDG-0072
+ACT-0073,Facilities,Utilities,2026-01,5148000,Programme materials purchased,DOC-BDG-0073
+ACT-0074,Facilities,Transport,2026-01,4182000,Utilities for the month,DOC-BDG-0074
+ACT-0075,Facilities,Maintenance,2026-01,6528000,Utilities for the month,DOC-BDG-0075
+ACT-0076,Community Programme,Programme Staff Support,2026-01,17542000,Regular purchase,DOC-BDG-0076
+ACT-0077,Community Programme,Programme Materials,2026-01,12444000,Utilities for the month,DOC-BDG-0077
+ACT-0078,Community Programme,Utilities,2026-01,4896000,Staff transport for the month,DOC-BDG-0078
+ACT-0079,Community Programme,Transport,2026-01,3838000,Monthly charge,DOC-BDG-0079
+ACT-0080,Community Programme,Maintenance,2026-01,6272000,Regular purchase,DOC-BDG-0080
+ACT-0081,Secretariat,Programme Staff Support,2026-02,18180000,Regular purchase,DOC-BDG-0081
+ACT-0082,Secretariat,Programme Materials,2026-02,12200000,Monthly charge,DOC-BDG-0082
+ACT-0083,Secretariat,Utilities,2026-02,4752000,Regular purchase,DOC-BDG-0083
+ACT-0084,Secretariat,Transport,2026-02,3960000,Programme materials purchased,DOC-BDG-0084
+ACT-0085,Secretariat,Maintenance,2026-02,6300000,Regular purchase,DOC-BDG-0085
+ACT-0086,Education,Programme Staff Support,2026-02,18281000,Programme materials purchased,DOC-BDG-0086
+ACT-0087,Education,Programme Materials,2026-02,11760000,Utilities for the month,DOC-BDG-0087
+ACT-0088,Education,Utilities,2026-02,4950000,Regular purchase,DOC-BDG-0088
+ACT-0089,Education,Transport,2026-02,3876000,Utilities for the month,DOC-BDG-0089
+ACT-0090,Education,Maintenance,2026-02,6834000,Staff transport for the month,DOC-BDG-0090
+ACT-0091,Facilities,Programme Staff Support,2026-02,17800000,Programme materials purchased,DOC-BDG-0091
+ACT-0092,Facilities,Programme Materials,2026-02,11760000,Programme materials purchased,DOC-BDG-0092
+ACT-0093,Facilities,Utilities,2026-02,5000000,Staff transport for the month,DOC-BDG-0093
+ACT-0094,Facilities,Transport,2026-02,4200000,Regular purchase,DOC-BDG-0094
+ACT-0095,Facilities,Maintenance,2026-02,6528000,Staff transport for the month,DOC-BDG-0095
+ACT-0096,Community Programme,Programme Staff Support,2026-02,18100000,Regular purchase,DOC-BDG-0096
+ACT-0097,Community Programme,Programme Materials,2026-02,11800000,Monthly charge,DOC-BDG-0097
+ACT-0098,Community Programme,Utilities,2026-02,5050000,Staff transport for the month,DOC-BDG-0098
+ACT-0099,Community Programme,Transport,2026-02,4040000,Regular purchase,DOC-BDG-0099
+ACT-0100,Community Programme,Maintenance,2026-02,6500000,Regular purchase,DOC-BDG-0100
+ACT-0101,Secretariat,Programme Staff Support,2026-03,18258000,Utilities for the month,DOC-BDG-0101
+ACT-0102,Secretariat,Programme Materials,2026-03,12342000,Utilities for the month,DOC-BDG-0102
+ACT-0103,Secretariat,Utilities,2026-03,5000000,Utilities for the month,DOC-BDG-0103
+ACT-0104,Secretariat,Transport,2026-03,3800000,Regular purchase,DOC-BDG-0104
+ACT-0105,Secretariat,Maintenance,2026-03,6174000,Staff transport for the month,DOC-BDG-0105
+ACT-0106,Education,Programme Staff Support,2026-03,17900000,Programme materials purchased,DOC-BDG-0106
+ACT-0107,Education,Programme Materials,2026-03,12000000,Staff transport for the month,DOC-BDG-0107
+ACT-0108,Education,Utilities,2026-03,4900000,Staff transport for the month,DOC-BDG-0108
+ACT-0109,Education,Transport,2026-03,3900000,Staff transport for the month,DOC-BDG-0109
+ACT-0110,Education,Maintenance,2026-03,6464000,Programme materials purchased,DOC-BDG-0110
+ACT-0111,Facilities,Programme Staff Support,2026-03,18564000,Regular purchase,DOC-BDG-0111
+ACT-0112,Facilities,Programme Materials,2026-03,12078000,Regular purchase,DOC-BDG-0112
+ACT-0113,Facilities,Utilities,2026-03,4800000,Monthly charge,DOC-BDG-0113
+ACT-0114,Facilities,Transport,2026-03,3838000,Utilities for the month,DOC-BDG-0114
+ACT-0115,Facilities,Maintenance,2026-03,6272000,Programme materials purchased,DOC-BDG-0115
+ACT-0116,Community Programme,Programme Staff Support,2026-03,17721000,Regular purchase,DOC-BDG-0116
+ACT-0117,Community Programme,Programme Materials,2026-03,12138000,Regular purchase,DOC-BDG-0117
+ACT-0118,Community Programme,Utilities,2026-03,4851000,Staff transport for the month,DOC-BDG-0118
+ACT-0119,Community Programme,Transport,2026-03,3861000,Staff transport for the month,DOC-BDG-0119
+ACT-0120,Community Programme,Maintenance,2026-03,6400000,Regular purchase,DOC-BDG-0120
+ACT-0121,Secretariat,Programme Staff Support,2026-04,17836000,Programme materials purchased,DOC-BDG-0121
+ACT-0122,Secretariat,Programme Materials,2026-04,11900000,Monthly charge,DOC-BDG-0122
+ACT-0123,Secretariat,Utilities,2026-04,5151000,Programme materials purchased,DOC-BDG-0123
+ACT-0124,Secretariat,Transport,2026-04,3920000,Programme materials purchased,DOC-BDG-0124
+ACT-0125,Secretariat,Maintenance,2026-04,6174000,Utilities for the month,DOC-BDG-0125
+ACT-0126,Education,Programme Staff Support,2026-04,17738000,Regular purchase,DOC-BDG-0126
+ACT-0127,Education,Programme Materials,2026-04,11662000,Monthly charge,DOC-BDG-0127
+ACT-0128,Education,Utilities,2026-04,5151000,Staff transport for the month,DOC-BDG-0128
+ACT-0129,Education,Transport,2026-04,3920000,Monthly charge,DOC-BDG-0129
+ACT-0130,Education,Maintenance,2026-04,6426000,Programme materials purchased,DOC-BDG-0130
+ACT-0131,Facilities,Programme Staff Support,2026-04,18382000,Staff transport for the month,DOC-BDG-0131
+ACT-0132,Facilities,Programme Materials,2026-04,12078000,Monthly charge,DOC-BDG-0132
+ACT-0133,Facilities,Utilities,2026-04,4950000,Programme materials purchased,DOC-BDG-0133
+ACT-0134,Facilities,Transport,2026-04,3838000,Regular purchase,DOC-BDG-0134
+ACT-0135,Facilities,Maintenance,2026-04,6464000,Utilities for the month,DOC-BDG-0135
+ACT-0136,Community Programme,Programme Staff Support,2026-04,18462000,Utilities for the month,DOC-BDG-0136
+ACT-0137,Community Programme,Programme Materials,2026-04,11662000,Programme materials purchased,DOC-BDG-0137
+ACT-0138,Community Programme,Utilities,2026-04,5100000,Monthly charge,DOC-BDG-0138
+ACT-0139,Community Programme,Transport,2026-04,4116000,Utilities for the month,DOC-BDG-0139
+ACT-0140,Community Programme,Maintenance,2026-04,6666000,Staff transport for the month,DOC-BDG-0140
+ACT-0141,Secretariat,Programme Staff Support,2026-05,18258000,Regular purchase,DOC-BDG-0141
+ACT-0142,Secretariat,Programme Materials,2026-05,11956000,Monthly charge,DOC-BDG-0142
+ACT-0143,Secretariat,Utilities,2026-05,5304000,Monthly charge,DOC-BDG-0143
+ACT-0144,Secretariat,Transport,2026-05,4080000,Staff transport for the month,DOC-BDG-0144
+ACT-0145,Secretariat,Maintenance,2026-05,6174000,Programme materials purchased,DOC-BDG-0145
+ACT-0146,Education,Programme Staff Support,2026-05,18360000,Staff transport for the month,DOC-BDG-0146
+ACT-0147,Education,Programme Materials,2026-05,11682000,Staff transport for the month,DOC-BDG-0147
+ACT-0148,Education,Utilities,2026-05,4950000,Utilities for the month,DOC-BDG-0148
+ACT-0149,Education,Transport,2026-05,3876000,Monthly charge,DOC-BDG-0149
+ACT-0150,Education,Maintenance,2026-05,6534000,Utilities for the month,DOC-BDG-0150
+ACT-0151,Facilities,Programme Staff Support,2026-05,17721000,Utilities for the month,DOC-BDG-0151
+ACT-0152,Facilities,Programme Materials,2026-05,11918000,Regular purchase,DOC-BDG-0152
+ACT-0153,Facilities,Utilities,2026-05,4752000,Programme materials purchased,DOC-BDG-0153
+ACT-0154,Facilities,Transport,2026-05,4040000,Programme materials purchased,DOC-BDG-0154
+ACT-0155,Facilities,Maintenance,2026-05,6633000,Utilities for the month,DOC-BDG-0155
+ACT-0156,Community Programme,Programme Staff Support,2026-05,17800000,Utilities for the month,DOC-BDG-0156
+ACT-0157,Community Programme,Programme Materials,2026-05,12444000,Monthly charge,DOC-BDG-0157
+ACT-0158,Community Programme,Utilities,2026-05,5000000,Staff transport for the month,DOC-BDG-0158
+ACT-0159,Community Programme,Transport,2026-05,3822000,Staff transport for the month,DOC-BDG-0159
+ACT-0160,Community Programme,Maintenance,2026-05,7000000,Regular maintenance visit,DOC-BDG-0160
+ACT-0161,Secretariat,Programme Staff Support,2026-06,18360000,Utilities for the month,DOC-BDG-0161
+ACT-0162,Secretariat,Programme Materials,2026-06,12200000,Staff transport for the month,DOC-BDG-0162
+ACT-0163,Secretariat,Utilities,2026-06,5151000,Staff transport for the month,DOC-BDG-0163
+ACT-0164,Secretariat,Transport,2026-06,3800000,Regular purchase,DOC-BDG-0164
+ACT-0165,Secretariat,Maintenance,2026-06,6468000,Monthly charge,DOC-BDG-0165
+ACT-0166,Education,Programme Staff Support,2026-06,17919000,Staff transport for the month,DOC-BDG-0166
+ACT-0167,Education,Programme Materials,2026-06,11956000,Regular purchase,DOC-BDG-0167
+ACT-0168,Education,Utilities,2026-06,5202000,Monthly charge,DOC-BDG-0168
+ACT-0169,Education,Transport,2026-06,3724000,Utilities for the month,DOC-BDG-0169
+ACT-0170,Education,Maintenance,2026-06,6565000,Utilities for the month,DOC-BDG-0170
+ACT-0171,Facilities,Programme Staff Support,2026-06,18462000,Regular purchase,DOC-BDG-0171
+ACT-0172,Facilities,Programme Materials,2026-06,12342000,Utilities for the month,DOC-BDG-0172
+ACT-0173,Facilities,Utilities,2026-06,4998000,Staff transport for the month,DOC-BDG-0173
+ACT-0174,Facilities,Transport,2026-06,4018000,Regular purchase,DOC-BDG-0174
+ACT-0175,Facilities,Maintenance,2026-06,6834000,Utilities for the month,DOC-BDG-0175
+ACT-0176,Community Programme,Programme Staff Support,2026-06,18000000,Staff transport for the month,DOC-BDG-0176
+ACT-0177,Community Programme,Programme Materials,2026-06,12000000,Programme materials purchased,DOC-BDG-0177
+ACT-0178,Community Programme,Utilities,2026-06,5050000,Utilities for the month,DOC-BDG-0178
+ACT-0179,Community Programme,Transport,2026-06,3920000,Programme materials purchased,DOC-BDG-0179
+ACT-0180,Community Programme,Maintenance,2026-06,6300000,Staff transport for the month,DOC-BDG-0180
+ACT-0181,Secretariat,Programme Staff Support,2026-07,18180000,Staff transport for the month,DOC-BDG-0181
+ACT-0182,Secretariat,Programme Materials,2026-07,11800000,Staff transport for the month,DOC-BDG-0182
+ACT-0183,Secretariat,Utilities,2026-07,5096000,Utilities for the month,DOC-BDG-0183
+ACT-0184,Secretariat,Transport,2026-07,4242000,Monthly charge,DOC-BDG-0184
+ACT-0185,Secretariat,Maintenance,2026-07,6300000,Programme materials purchased,DOC-BDG-0185
+ACT-0186,Education,Programme Staff Support,2026-07,17444000,Regular purchase,DOC-BDG-0186
+ACT-0187,Education,Programme Materials,2026-07,8000000,Invoice slipped to August,DOC-BDG-0187
+ACT-0188,Education,Utilities,2026-07,4900000,Regular purchase,DOC-BDG-0188
+ACT-0189,Education,Transport,2026-07,3861000,Regular purchase,DOC-BDG-0189
+ACT-0190,Education,Maintenance,2026-07,6272000,Staff transport for the month,DOC-BDG-0190
+ACT-0191,Facilities,Programme Staff Support,2026-07,18018000,Regular purchase,DOC-BDG-0191
+ACT-0192,Facilities,Programme Materials,2026-07,12078000,Monthly charge,DOC-BDG-0192
+ACT-0193,Facilities,Utilities,2026-07,4949000,Staff transport for the month,DOC-BDG-0193
+ACT-0194,Facilities,Transport,2026-07,3762000,Utilities for the month,DOC-BDG-0194
+ACT-0195,Facilities,Maintenance,2026-07,6464000,Programme materials purchased,DOC-BDG-0195
+ACT-0196,Community Programme,Programme Staff Support,2026-07,17919000,Utilities for the month,DOC-BDG-0196
+ACT-0197,Community Programme,Programme Materials,2026-07,12444000,Programme materials purchased,DOC-BDG-0197
+ACT-0198,Community Programme,Utilities,2026-07,4900000,Regular purchase,DOC-BDG-0198
+ACT-0199,Community Programme,Transport,2026-07,3939000,Monthly charge,DOC-BDG-0199
+ACT-0200,Community Programme,Maintenance,2026-07,6767000,Programme materials purchased,DOC-BDG-0200
+ACT-0201,Secretariat,Programme Staff Support,2026-08,18258000,Staff transport for the month,DOC-BDG-0201
+ACT-0202,Secretariat,Programme Materials,2026-08,11956000,Utilities for the month,DOC-BDG-0202
+ACT-0203,Secretariat,Utilities,2026-08,5202000,Programme materials purchased,DOC-BDG-0203
+ACT-0204,Secretariat,Transport,2026-08,3900000,Regular purchase,DOC-BDG-0204
+ACT-0205,Secretariat,Maintenance,2026-08,6566000,Programme materials purchased,DOC-BDG-0205
+ACT-0206,Education,Programme Staff Support,2026-08,18281000,Regular purchase,DOC-BDG-0206
+ACT-0207,Education,Programme Materials,2026-08,16000000,Includes the supplier invoice delayed from July,DOC-BDG-0207
+ACT-0208,Education,Utilities,2026-08,4900000,Staff transport for the month,DOC-BDG-0208
+ACT-0209,Education,Transport,2026-08,4080000,Monthly charge,DOC-BDG-0209
+ACT-0210,Education,Maintenance,2026-08,6468000,Staff transport for the month,DOC-BDG-0210
+ACT-0211,Facilities,Programme Staff Support,2026-08,17542000,Utilities for the month,DOC-BDG-0211
+ACT-0212,Facilities,Programme Materials,2026-08,11979000,Utilities for the month,DOC-BDG-0212
+ACT-0213,Facilities,Utilities,2026-08,5100000,Monthly charge,DOC-BDG-0213
+ACT-0214,Facilities,Transport,2026-08,4242000,Programme materials purchased,DOC-BDG-0214
+ACT-0215,Facilities,Maintenance,2026-08,6174000,Utilities for the month,DOC-BDG-0215
+ACT-0216,Community Programme,Programme Staff Support,2026-08,17978000,Regular purchase,DOC-BDG-0216
+ACT-0217,Community Programme,Programme Materials,2026-08,11781000,Programme materials purchased,DOC-BDG-0217
+ACT-0218,Community Programme,Utilities,2026-08,4704000,Regular purchase,DOC-BDG-0218
+ACT-0219,Community Programme,Transport,2026-08,3900000,Monthly charge,DOC-BDG-0219
+ACT-0220,Community Programme,Maintenance,2026-08,6767000,Staff transport for the month,DOC-BDG-0220
+ACT-0221,Secretariat,Programme Staff Support,2026-09,18564000,Regular purchase,DOC-BDG-0221
+ACT-0222,Secretariat,Programme Materials,2026-09,11800000,Staff transport for the month,DOC-BDG-0222
+ACT-0223,Secretariat,Utilities,2026-09,5049000,Staff transport for the month,DOC-BDG-0223
+ACT-0224,Secretariat,Transport,2026-09,4182000,Monthly charge,DOC-BDG-0224
+ACT-0225,Secretariat,Maintenance,2026-09,6630000,Staff transport for the month,DOC-BDG-0225
+ACT-0226,Education,Programme Staff Support,2026-09,18180000,Utilities for the month,DOC-BDG-0226
+ACT-0227,Education,Programme Materials,2026-09,11900000,Monthly charge,DOC-BDG-0227
+ACT-0228,Education,Utilities,2026-09,4949000,Monthly charge,DOC-BDG-0228
+ACT-0229,Education,Transport,2026-09,3800000,Monthly charge,DOC-BDG-0229
+ACT-0230,Education,Maintenance,2026-09,6336000,Utilities for the month,DOC-BDG-0230
+ACT-0231,Facilities,Programme Staff Support,2026-09,18180000,Programme materials purchased,DOC-BDG-0231
+ACT-0232,Facilities,Programme Materials,2026-09,11900000,Staff transport for the month,DOC-BDG-0232
+ACT-0233,Facilities,Utilities,2026-09,4950000,Monthly charge,DOC-BDG-0233
+ACT-0234,Facilities,Transport,2026-09,4116000,Utilities for the month,DOC-BDG-0234
+ACT-0235A,Facilities,Maintenance,2026-09,6000000,Regular maintenance visit,DOC-BDG-0235A
+ACT-0235B,Facilities,Maintenance,2026-09,6000000,Monthly charge,DOC-BDG-0235B
+ACT-0236,Community Programme,Programme Staff Support,2026-09,17444000,Monthly charge,DOC-BDG-0236
+ACT-0237,Community Programme,Programme Materials,2026-09,11918000,Staff transport for the month,DOC-BDG-0237
+ACT-0238,Community Programme,Utilities,2026-09,5049000,Utilities for the month,DOC-BDG-0238
+ACT-0239,Community Programme,Transport,2026-09,3861000,Monthly charge,DOC-BDG-0239
+ACT-0240,Community Programme,Maintenance,2026-09,6700000,Programme materials purchased,DOC-BDG-0240

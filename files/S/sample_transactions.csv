@@ -1,0 +1,61 @@
+transaction_id,transaction_date,description,department,category,amount,reference,payment_reference,payment_status
+TXN-S-0001,2026-09-25,Whiteboard markers for classrooms,Secretariat,Office Supplies,536000,REF-S-0001,PAY-S-0001,Paid
+TXN-S-0002,2026-09-24,Toner for the office printer,Education,Office Supplies,1398000,REF-S-0002,PAY-S-0002,Paid
+TXN-S-0003,2026-09-14,Exercise books for the store,Community Programme,Office Supplies,754000,REF-S-0003,PAY-S-0003,Paid
+TXN-S-0004,2026-09-23,Printed handouts for facilitators,Finance,Programme Materials,4116000,REF-S-0004,PAY-S-0004,Paid
+TXN-S-0005,2026-09-08,Replacement of door locks,Finance,Maintenance,2911000,REF-S-0005,PAY-S-0005,Paid
+TXN-S-0006,2026-09-03,Honorarium for a guest facilitator,Finance,Professional Services,1306000,REF-S-0006,PAY-S-0006,Paid
+TXN-S-0007,2026-09-17,Service of the water pump,Facilities,Maintenance,7327000,REF-S-0007,PAY-S-0007,Paid
+TXN-S-0008,2026-09-03,Workbooks for the afternoon programme,Finance,Programme Materials,252000,REF-S-0008,PAY-S-0008,Paid
+TXN-S-0009,2026-09-04,Honorarium for a guest facilitator,Secretariat,Professional Services,2716000,REF-S-0009,PAY-S-0009,Paid
+TXN-S-0010,2026-09-13,Translation of a short notice,Finance,Professional Services,2625000,REF-S-0010,PAY-S-0010,Paid
+TXN-S-0011,2026-09-17,Fuel for the field visit,Facilities,Transport,1308000,REF-S-0011,PAY-S-0011,Paid
+TXN-S-0012,2026-09-27,Electricity for the main block,Community Programme,Utilities,2084000,REF-S-0012,PAY-S-0012,Paid
+TXN-S-0013,2026-09-18,Water charges for the month,Education,Utilities,3861000,REF-S-0013,PAY-S-0013,Paid
+TXN-S-0014,2026-09-18,Compound lighting charge,Education,Utilities,3406000,REF-S-0014,PAY-S-0014,Paid
+TXN-S-0015,2026-09-11,Simple lunch for the working group,Education,Hospitality,322000,REF-S-0015,PAY-S-0015,Paid
+TXN-S-0016,2026-09-22,Motorcycle fuel for outreach,Community Programme,Transport,1086000,REF-S-0016,PAY-S-0016,Paid
+TXN-S-0017,2026-09-09,Compound lighting charge,Secretariat,Utilities,5732000,REF-S-0017,PAY-S-0017,Paid
+TXN-S-0018,2026-09-22,Honorarium for a guest facilitator,Secretariat,Professional Services,1150000,REF-S-0018,PAY-S-0018,Paid
+TXN-S-0019,2026-09-01,Simple lunch for the working group,Community Programme,Hospitality,401000,REF-S-0019,PAY-S-0019,Paid
+TXN-S-0020,2026-09-18,Simple lunch for the working group,Education,Hospitality,260000,REF-S-0020,PAY-S-0020,Paid
+TXN-S-0021,2026-09-24,External bookkeeping support for the week,Secretariat,Professional Services,1264000,REF-S-0021,PAY-S-0021,Paid
+TXN-S-0022,2026-09-22,Water charges for the month,Facilities,Utilities,2819000,REF-S-0022,PAY-S-0022,Paid
+TXN-S-0023,2026-09-06,Compound lighting charge,Secretariat,Utilities,5045000,REF-S-0023,PAY-S-0023,Paid
+TXN-S-0024,2026-09-26,Workbooks for the afternoon programme,Community Programme,Programme Materials,5157000,REF-S-0024,PAY-S-0024,Paid
+TXN-S-0025,2026-09-10,Compound lighting charge,Education,Sundry,4147000,REF-S-0025,PAY-S-0025,Paid
+TXN-S-0026,2026-09-22,Replacement of door locks,Secretariat,Sundry,2038000,REF-S-0026,PAY-S-0026,Paid
+TXN-S-0027,2026-09-24,Local transport for facilitators,Finance,Transport,931000,REF-S-0027,PAY-S-0027,Paid
+TXN-S-0028,2026-09-04,Exercise books for the store,Finance,Office Supplies,122000,REF-S-0028,PAY-S-0028,Paid
+TXN-S-0029,2026-09-16,Replacement of door locks,Facilities,Maintenance,6672000,REF-S-0029,PAY-S-0029,Paid
+TXN-S-0030,2026-09-13,Electricity for the main block,Community Programme,Utilities,4969000,REF-S-0030,,Paid
+TXN-S-0031,2026-09-11,Mobile data for field staff,Finance,Communication,1271000,REF-S-0031,,Paid
+TXN-S-0032,2026-09-11,Refreshments for the monthly briefing,Education,Hospitality,584000,REF-S-0032,,Paid
+TXN-S-0033,2026-09-28,Compound lighting charge,Secretariat,Utilities,5366000,REF-S-0033,PAY-S-0033,Paid
+TXN-S-0034,2026-09-18,Folders and binding covers,Finance,Office Supplies,1569000,REF-S-0034,PAY-S-0034,Paid
+TXN-S-0035,2026-09-11,Refreshments for the monthly briefing,Finance,Hospitality,603000,REF-S-0035,PAY-S-0035,Paid
+TXN-S-0036,2026-09-21,Repair of classroom chairs,Community Programme,Maintenance,1783000,REF-S-0036,PAY-S-0036,Paid
+TXN-S-0037,2026-09-07,External bookkeeping support for the week,Education,Professional Services,1270000,REF-S-0037,PAY-S-0037,Paid
+TXN-S-0038,2026-09-11,Tea and water for the parents' meeting,Finance,Hospitality,213000,REF-S-0038,PAY-S-0038,Paid
+TXN-S-0039,2026-09-02,Workbooks for the afternoon programme,Education,Programme Materials,2318000,REF-S-0039,PAY-S-0039,Paid
+TXN-S-0040,2026-09-01,Workbooks for the afternoon programme,Secretariat,Programme Materials,5134000,REF-S-0040,PAY-S-0040,Paid
+TXN-S-0041,2026-09-15,Motorcycle fuel for outreach,Finance,Transport,1386000,REF-S-0041,PAY-S-0041,Paid
+TXN-S-0042,2026-09-09,Tea and water for the parents' meeting,Community Programme,Hospitality,361000,REF-S-0042,PAY-S-0042,Paid
+TXN-S-0043,2026-09-24,Folders and binding covers,Secretariat,Office Supplies,1541000,REF-S-0043,PAY-S-0043,Paid
+TXN-S-0044,2026-09-06,Internet service for the office,Secretariat,Communication,311000,REF-S-0044,PAY-S-0044,Paid
+TXN-S-0045,2026-09-09,Internet service for the office,Community Programme,Communication,1367000,REF-S-0045,PAY-S-0045,Paid
+TXN-S-0046,2026-09-13,Mobile data for field staff,Secretariat,Communication,1263000,REF-S-0046,PAY-S-0046,Paid
+TXN-S-0047,2026-09-12,Compound lighting charge,Education,Utilities,4964000,REF-S-0047,PAY-S-0047,Paid
+TXN-S-0048,2026-09-03,Tea and water for the parents' meeting,Facilities,Hospitality,315000,REF-S-0048,PAY-S-0048,Paid
+TXN-S-0049,2026-09-11,Motorcycle fuel for outreach,Facilities,Transport,1100000,REF-S-0049,PAY-S-0049,Paid
+TXN-S-0050,2026-09-06,Honorarium for a guest facilitator,Education,Professional Services,2284000,REF-S-0050,PAY-S-0050,Paid
+TXN-S-0051,2026-09-08,Electricity for the main block,Secretariat,Utilities,5225000,REF-S-0051,PAY-S-0051,Paid
+TXN-S-0052,2026-09-03,Replacement of door locks,Finance,Maintenance,3150000,REF-S-0052,PAY-S-0052,Paid
+TXN-S-0053,2026-09-27,Fuel for the field visit,Education,Transport,673000,REF-S-0053,PAY-S-0053,Paid
+TXN-S-0054,2026-09-28,Simple lunch for the working group,Finance,Hospitality,114000,REF-S-0054,PAY-S-0054,Paid
+TXN-S-0055,2026-09-22,Postage for official letters,Education,Communication,656000,REF-S-0055,PAY-S-0055,Paid
+TXN-S-0056,2026-09-06,Electricity for the main block,Facilities,Utilities,5803000,REF-S-0056,PAY-S-0056,Paid
+TXN-S-0057,2026-09-23,Local transport for facilitators,Community Programme,Transport,160000,REF-S-0057,PAY-S-0057,Paid
+TXN-S-0058,2026-09-27,Folders and binding covers,Secretariat,Office Supplies,789000,REF-S-0058,PAY-S-0058,Paid
+TXN-S-0059,2026-09-17,Electricity for the main block,Community Programme,Utilities,6109000,REF-S-0059,PAY-S-0059,Paid
+TXN-S-0060,2026-09-28,Printed handouts for facilitators,Facilities,Programme Materials,6444000,REF-S-0060,PAY-S-0060,Paid

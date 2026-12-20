@@ -1,0 +1,13 @@
+item_id,activity,period,owner,status,due_date,evidence_reference,follow_up_required,notes
+T-CLOSE-01,Bank reconciliation,2026-08,Finance administrator,Pending,2026-09-02,,Yes,Draft not finished
+T-CLOSE-02,Transaction exceptions cleared,2026-08,Finance administrator,Pending,2026-09-03,,Yes,Register questions still open
+T-CLOSE-03,Documents filed,2026-08,Finance administrator,Completed,2026-09-02,EV-T-DOC,No,Filed
+T-CLOSE-04,Expense check,2026-08,Finance administrator,Completed,2026-09-01,EV-T-EXP,No,Checked
+T-CLOSE-05,Payroll match,2026-08,Finance administrator,Pending,2026-09-03,,Yes,One status blank and one net to recompute
+T-CLOSE-06,Budget note,2026-08,Finance administrator,Not Started,2026-09-06,,Yes,Not started
+T-CLOSE-07,Grant credit,2026-08,Finance administrator,Blocked,2026-09-05,,Yes,Waiting for confirmation before posting
+T-CLOSE-08,Close memo,2026-08,Finance administrator,Completed,2026-09-04,,No,Marked complete with no memo attached
+T-CLOSE-09,Invoice file,2026-08,Finance administrator,Completed,2026-09-02,EV-T-INV,No,Filed
+T-CLOSE-10,Request note,2026-08,Finance administrator,Completed,2026-09-02,EV-T-REQ,No,Sent
+T-CLOSE-11,Cash book printed,2026-08,Finance administrator,Completed,2026-09-01,EV-T-CSH,No,Printed
+T-CLOSE-12,Backup,2026-08,Finance administrator,Completed,2026-09-02,EV-T-BAK,No,Saved
