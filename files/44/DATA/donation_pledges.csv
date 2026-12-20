@@ -1,0 +1,89 @@
+pledge_id,donor_name,pledge_date,pledged_amount,received_amount,last_receipt_date,installments_paid,installments_promised,fund,pledge_status
+PLG-2026-4000,PT Peduli Nusantara,2026-03-13,15000000,15000000,2026-04-10,4,4,Education Fund,Fulfilled
+PLG-2026-4001,PT Peduli Nusantara,2026-03-25,5000000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4002,PT Tirta Bahari,2026-06-03,15000000,11250000,2026-06-27,3,4,Facilities Fund,In Progress
+PLG-2026-4003,PT Peduli Nusantara,2026-10-04,25000000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4004,Yayasan Harapan Bangsa,2026-06-13,10000000,10000000,2026-02-16,1,1,General Fund,Fulfilled
+PLG-2026-4005,Yayasan Cerdik,2026-04-25,5000000,0,,0,1,Education Fund,Not Started
+PLG-2026-4006,Yayasan Harapan Bangsa,2026-06-12,2500000,2375000,2026-08-21,3,4,General Fund,In Progress
+PLG-2026-4007,Alumni Perbanas,2026-08-15,25000000,6250000,2026-06-20,1,4,Education Fund,In Progress
+PLG-2026-4008,Alumni Perbanas,2026-01-19,10000000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4009,Komunitas Sukarela,2026-02-12,10000000,2500000,2026-06-04,1,4,Community Fund,In Progress
+PLG-2026-4010,Komunitas Sukarela,2026-01-22,25000000,0,,0,4,General Fund,Not Started
+PLG-2026-4011,Yayasan Harapan Bangsa,2026-10-21,2500000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4012,Yayasan Harapan Bangsa,2026-07-09,2500000,0,,0,2,Community Fund,Not Started
+PLG-2026-4013,Yayasan Harapan Bangsa,2026-05-16,25000000,6250000,2026-05-03,1,4,Facilities Fund,In Progress
+PLG-2026-4014,Yayasan Cerdik,2026-08-10,25000000,0,,0,2,General Fund,Not Started
+PLG-2026-4015,Yayasan Amanah Sejahtera,2026-02-11,15000000,15000000,2026-05-05,2,2,Community Fund,Fulfilled
+PLG-2026-4016,Komunitas Sukarela,2026-06-15,5000000,5000000,2026-02-09,1,1,Community Fund,Fulfilled
+PLG-2026-4017,PT Tirta Bahari,2026-04-02,10000000,10000000,2026-04-18,4,4,General Fund,Fulfilled
+PLG-2026-4018,Komunitas Sukarela,2026-03-15,2500000,1250000,2026-05-05,2,4,Community Fund,In Progress
+PLG-2026-4019,PT Peduli Nusantara,2026-06-11,25000000,25000000,2026-08-05,2,2,Education Fund,Complete
+PLG-2026-4020,Komunitas Sukarela,2026-07-19,2500000,2500000,2026-09-15,2,2,Community Fund,Fulfilled
+PLG-2026-4021,Yayasan Harapan Bangsa,2026-06-10,5000000,0,,0,1,Education Fund,Not Started
+PLG-2026-4022,Keluarga Wijaya,2026-03-07,25000000,6250000,2026-09-01,1,4,Education Fund,In Progress
+PLG-2026-4023,Yayasan Harapan Bangsa,2026-05-13,2500000,2500000,2026-03-09,1,1,Community Fund,Fulfilled
+PLG-2026-4024,PT Tirta Bahari,2026-09-19,25000000,0,,0,4,Facilities Fund,Not Started
+PLG-2026-4025,Yayasan Harapan Bangsa,2026-04-04,25000000,0,,0,2,Community Fund,Not Started
+PLG-2026-4026,Keluarga Wijaya,2026-09-04,2500000,0,,0,1,Community Fund,Not Started
+PLG-2026-4027,Komunitas Sukarela,2026-06-08,15000000,7500000,2026-10-09,2,4,Community Fund,In Progress
+PLG-2026-4028,Keluarga Wijaya,2026-03-16,10000000,5000000,2026-03-10,1,2,General Fund,In Progress
+PLG-2026-4029,Yayasan Cerdik,2026-10-15,15000000,7500000,2026-08-13,1,2,General Fund,In Progress
+PLG-2026-4030,Alumni Perbanas,2026-05-27,15000000,15000000,2026-04-16,1,1,Community Fund,Fulfilled
+PLG-2026-4031,Alumni Perbanas,2026-07-14,10000000,10000000,2026-05-02,1,1,Facilities Fund,Fulfilled
+PLG-2026-4032,PT Peduli Nusantara,2026-01-08,25000000,18750000,2026-09-10,3,4,Education Fund,In Progress
+PLG-2026-4033,PT Tirta Bahari,2026-06-15,5000000,1250000,2026-08-01,1,4,Education Fund,In Progress
+PLG-2026-4034,PT Tirta Bahari,2026-01-12,10000000,0,,0,1,Community Fund,Not Started
+PLG-2026-4035,Yayasan Harapan Bangsa,2026-02-10,2500000,1875000,2026-07-04,3,4,Community Fund,In Progress
+PLG-2026-4036,Alumni Perbanas,2026-09-01,15000000,0,,0,2,Facilities Fund,Not Started
+PLG-2026-4037,Yayasan Harapan Bangsa,2026-09-25,2500000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4038,Yayasan Amanah Sejahtera,2026-04-28,15000000,15000000,2026-09-16,1,1,Education Fund,Fulfilled
+PLG-2026-4039,Yayasan Harapan Bangsa,2026-09-21,2500000,2500000,2026-02-04,1,1,Community Fund,Fulfilled
+PLG-2026-4040,Komunitas Sukarela,2026-13-05,25000000,25000000,2026-01-13,4,4,General Fund,Fulfilled
+PLG-2026-4041,PT Peduli Nusantara,2026-09-13,25000000,6250000,2026-02-21,1,4,Community Fund,In Progress
+PLG-2026-4042,Yayasan Cerdik,2026-05-08,5000000,5000000,2026-09-11,1,1,Education Fund,Fulfilled
+PLG-2026-4043,Yayasan Harapan Bangsa,2026-06-07,25000000,18750000,2026-07-01,3,4,General Fund,In Progress
+PLG-2026-4044,Komunitas Sukarela,2026-04-07,15000000,0,,0,1,Community Fund,Not Started
+PLG-2026-4045,PT Tirta Bahari,2026-07-28,25000000,12500000,2026-06-02,1,2,General Fund,In Progress
+PLG-2026-4046,Yayasan Cerdik,2026-10-12,10000000,10000000,2026-03-27,2,2,Education Fund,Fulfilled
+PLG-2026-4047,PT Peduli Nusantara,2026-05-10,15000000,15000000,2026-04-24,2,2,Facilities Fund,Fulfilled
+PLG-2026-4048,Alumni Perbanas,2026-08-01,25000000,25000000,2026-10-03,4,4,Community Fund,Fulfilled
+PLG-2026-4049,Alumni Perbanas,2026-06-06,15000000,0,,0,2,Facilities Fund,Not Started
+PLG-2026-4050,Komunitas Sukarela,2026-08-18,2500000,0,,0,1,Community Fund,Not Started
+PLG-2026-4051,Yayasan Amanah Sejahtera,2026-05-19,25000000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4052,Komunitas Sukarela,2026-06-17,5000000,2500000,2026-01-12,1,2,Facilities Fund,In Progress
+PLG-2026-4053,PT Tirta Bahari,2026-09-01,2500000,0,,0,1,General Fund,Not Started
+PLG-2026-4054,PT Tirta Bahari,2026-03-01,25000000,18750000,2026-03-09,3,4,General Fund,In Progress
+PLG-2026-4055,PT Peduli Nusantara,2026-01-11,15000000,15000000,2026-07-21,1,1,Facilities Fund,Fulfilled
+PLG-2026-4056,Yayasan Amanah Sejahtera,2026-05-07,2500000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4057,PT Tirta Bahari,2026-07-28,2500000,0,,0,1,General Fund,Not Started
+PLG-2026-4058,PT Peduli Nusantara,2026-05-01,10000000,10000000,2026-07-25,2,2,Community Fund,Fulfilled
+PLG-2026-4059,Komunitas Sukarela,2026-08-25,2500000,1875000,2026-09-22,3,4,Community Fund,In Progress
+PLG-2026-4060,PT Tirta Bahari,2026-07-27,5000000,5000000,2026-01-05,2,2,Facilities Fund,Fulfilled
+PLG-2026-4061,Komunitas Sukarela,2026-01-19,25000000,12500000,2026-04-20,3,2,General Fund,In Progress
+PLG-2026-4062,PT Peduli Nusantara,2026-06-27,10000000,10000000,2026-03-20,1,1,General Fund,Fulfilled
+PLG-2026-4063,PT Peduli Nusantara,2026-09-02,2500000,1250000,2026-03-20,2,4,Education Fund,In Progress
+PLG-2026-4064,Yayasan Harapan Bangsa,2026-03-05,2500000,0,,0,4,Community Fund,Not Started
+PLG-2026-4065,Komunitas Sukarela,2026-06-02,10000000,0,,0,4,Community Fund,Not Started
+PLG-2026-4066,Alumni Perbanas,2026-07-01,25000000,0,,0,4,Education Fund,Not Started
+PLG-2026-4067,PT Tirta Bahari,2026-08-27,5000000,5000000,2026-09-24,1,1,Community Fund,Fulfilled
+PLG-2026-4068,PT Peduli Nusantara,2026-08-02,10000000,0,,0,2,Education Fund,Not Started
+PLG-2026-4069,PT Tirta Bahari,2026-07-12,15000000,15000000,2026-08-24,1,1,Facilities Fund,Fulfilled
+PLG-2026-4070,PT Tirta Bahari,2026-10-06,2500000,0,,0,2,Facilities Fund,Not Started
+PLG-2026-4071,Yayasan Harapan Bangsa,2026-04-04,5000000,2500000,2026-09-22,1,2,Education Fund,In Progress
+PLG-2026-4072,Komunitas Sukarela,2026-07-02,15000000,15000000,2026-07-05,2,2,Education Fund,Fulfilled
+PLG-2026-4073,Yayasan Harapan Bangsa,2026-09-24,15000000,3750000,2026-02-24,1,4,Community Fund,In Progress
+PLG-2026-4074,Yayasan Harapan Bangsa,2026-05-02,5000000,0,,0,2,General Fund,Not Started
+PLG-2026-4075,Yayasan Cerdik,2026-04-05,2500000,1250000,2026-03-10,2,4,General Fund,In Progress
+PLG-2026-4076,PT Peduli Nusantara,2026-05-10,25000000,0,,0,1,Education Fund,Not Started
+PLG-2026-4077,Komunitas Sukarela,2026-01-13,5000000,0,,0,1,Education Fund,Not Started
+PLG-2026-4078,Alumni Perbanas,2026-01-10,10000000,0,,0,1,General Fund,Not Started
+PLG-2026-4079,Alumni Perbanas,2026-04-25,25000000,12500000,2026-03-11,2,4,Education Fund,In Progress
+PLG-2026-4080,Komunitas Sukarela,2026-04-23,10000000,2500000,2026-08-02,1,4,Facilities Fund,In Progress
+PLG-2026-4081,Yayasan Harapan Bangsa,2026-09-01,5000000,0,,0,1,Facilities Fund,Not Started
+PLG-2026-4082,Komunitas Sukarela,2026-07-14,25000000,0,,0,2,General Fund,Not Started
+PLG-2026-4083,Komunitas Sukarela,2026-06-21,15000000,15000000,2026-10-27,4,4,General Fund,Fulfilled
+PLG-2026-4084,Komunitas Sukarela,2026-08-21,2500000,0,,0,2,General Fund,Not Started
+PLG-2026-4085,Komunitas Sukarela,2026-04-24,15000000,7500000,2026-07-23,1,2,Community Fund,In Progress
+PLG-2026-4086,Keluarga Wijaya,2026-03-05,15000000,0,,0,1,General Fund,Not Started
+PLG-2026-4087,Yayasan Cerdik,2026-10-16,2500000,0,,0,2,General Fund,Not Started

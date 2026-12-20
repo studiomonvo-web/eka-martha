@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<defs>
+<linearGradient id="bg27" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="hsla(207,30%,10%,1.0)"/><stop offset="1" stop-color="hsla(247,28%,6%,1.0)"/>
+</linearGradient>
+<radialGradient id="glow27" cx="0.78" cy="0.25" r="0.65">
+  <stop offset="0" stop-color="hsla(207,70%,50%,0.28)"/><stop offset="1" stop-color="hsla(207,70%,50%,0)"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg27)"/>
+<rect width="1200" height="630" fill="url(#glow27)"/>
+<circle cx="80" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<path d="M694.7087604042101 228.74180504948612 A190 190 0 0 1 789.761085587038 140.10407784403634" fill="none" stroke="hsla(207,72%,58%,1.0)" stroke-width="64"/>
+<path d="M789.761085587038 140.10407784403634 A190 190 0 0 1 1038.8959221559637 240.76108558703797" fill="none" stroke="hsla(345,65%,52%,1.0)" stroke-width="64"/>
+<path d="M1038.8959221559637 240.76108558703797 A190 190 0 0 1 808.4493761026802 496.6979036329768" fill="none" stroke="hsla(207,40%,30%,0.55)" stroke-width="64"/>
+<path d="M808.4493761026802 496.6979036329768 A190 190 0 0 1 694.7087604042101 228.741805049486" fill="none" stroke="hsla(207,50%,62%,0.16)" stroke-width="64"/>
+<circle cx="864.0" cy="315.0" r="118" fill="hsla(207,30%,10%,1.0)"/>
+<text x="864.0" y="329.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="hsla(207,72%,58%,1.0)">27</text>
+<text x="64" y="560" font-family="Arial, sans-serif" font-size="150" font-weight="800" fill="rgba(255,255,255,0.07)">27</text>
+<text x="66" y="480" font-family="Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="hsla(207,60%,62%,0.85)">CASE 27</text>
+</svg>

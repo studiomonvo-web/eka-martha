@@ -132,6 +132,16 @@
     return '<ul>' + list.map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ul>';
   }
 
+  var RESUME_TXT = 'assets/Eka%20Martha%20Ayu%20Vitalocha%20Resume.txt';
+
+  function loadScript(src, onload) {
+    var s = document.createElement('script');
+    s.src = src;
+    s.defer = true;
+    if (onload) s.addEventListener('load', onload);
+    document.head.appendChild(s);
+  }
+
   function sectionHtml() {
     return '' +
       '<div class="em-wrap">' +
@@ -154,19 +164,28 @@
               '<p class="em-headline">Banking Operations · Data &amp; Administrative Support · Open to remote work</p>' +
               '<p class="em-stat">PT Bank Mandiri (Persero) Tbk · Sidoarjo, Indonesia</p>' +
             '</div>' +
-            '<a class="em-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View LinkedIn profile →</a>' +
+            '<span class="em-card-actions">' +
+              '<a class="em-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View LinkedIn profile →</a>' +
+              '<a class="em-btn em-btn-ghost" href="' + RESUME_TXT + '" download>Download Resume ⤓</a>' +
+            '</span>' +
           '</div>' +
         '</div>' +
 
         '<div class="em-block">' +
+          '<div class="lottie-strip" aria-hidden="true">' +
+            '<div class="lottie-box" id="em-lottie" data-lottie="assets/lottie/ledger.json"></div>' +
+            '<div><p class="em-kicker">Available now</p>' +
+            '<p class="lottie-note">10+ years of banking operations · remote-ready · responds async.</p></div>' +
+          '</div>' +
           '<p class="em-kicker">Resume</p>' +
           '<h2 class="em-title">Two versions, same experience</h2>' +
-          '<p class="em-lede">Full-Time for permanent remote roles, Freelance for contract work. Read it below or download the PDF.</p>' +
+          '<p class="em-lede">Full-Time for permanent remote roles, Freelance for contract work. Read it below or download the PDF, or grab the plain-text Resume.</p>' +
           '<div class="em-tabs" id="em-tabs"></div>' +
           '<div class="em-cv" id="em-cv"></div>' +
           '<div class="em-downloads">' +
             '<a class="em-btn" href="' + CV.full.pdf + '" download>Download Full-Time CV (PDF)</a>' +
             '<a class="em-btn em-btn-ghost" href="' + CV.freelance.pdf + '" download>Download Freelance CV (PDF)</a>' +
+            '<a class="em-btn em-btn-ghost" href="' + RESUME_TXT + '" download>Download Resume (TXT)</a>' +
           '</div>' +
         '</div>' +
 
@@ -246,6 +265,16 @@
     var footer = ROOT.querySelector('footer');
     if (!footer || !footer.parentNode) return false;
     footer.parentNode.insertBefore(build(), footer);
+    var box = document.getElementById('em-lottie');
+    if (box && !document.querySelector('script[src*="lottie.min.js"]')) {
+      var started = false;
+      var start = function () {
+        if (started) return;
+        started = true;
+        loadScript('assets/lottie-init.js');
+      };
+      loadScript('assets/vendor/lottie.min.js', start);
+    }
     return true;
   }
 

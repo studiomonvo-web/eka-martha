@@ -23,11 +23,12 @@
   <main>
     <div class="wrap">
       
-<p class="kicker">Selected work · 40 cases completed</p>
+<p class="kicker">Selected work · 45 cases completed</p>
 <h1 class="display">Cases I have completed</h1>
 <div class="copy">
-  <p>Each case below is completed work — what the client asked, what I checked, and what I delivered. Start at A for single-register review, jump to T for a full-month close, or continue to 21 for the advanced payment, reconciliation, and control cases. Sample data is fictionalized and modeled on real finance-admin tasks.</p>
+  <p>Each case below is completed work — what the client asked, what I checked, and what I delivered. Start at A for single-register review, jump to 21 for the advanced payment, reconciliation, and control cases, and continue to 41 for the newest statement, receipt, and quarter-end cases. Sample data is fictionalized and modeled on real finance-admin tasks.</p>
 </div>
+<div class="lottie-strip" aria-hidden="true"><div class="lottie-box" data-lottie="assets/lottie/ledger.json"></div><div><p class="kicker">Portfolio status</p><p class="lottie-note">45 cases delivered · packet, rules, and preview for every one.</p></div></div>
 <div class="preview-shell">
   <div class="preview-top">
     <span class="kicker">Preview <span id="pv-count">A / T</span></span>
@@ -46,7 +47,7 @@
       <span class="pv-go">Open case →</span>
     </span>
   </a>
-  <div class="pv-menu" id="pv-menu" aria-label="Cases A to T and 21 to 40"></div>
+  <div class="pv-menu" id="pv-menu" aria-label="Cases A to T and 21 to 45"></div>
 </div>
 <div class="cases">
 <a class="case-row" href="a.html">
@@ -369,12 +370,52 @@
     <span class="purpose">Run the year-end close checklist and report what is ready.</span>
   </span>
 </a>
+<a class="case-row" href="41.html">
+  <span class="letter">41</span>
+  <span>
+    <h3>Supplier statement reconciliation</h3>
+    <span class="meta">Careful · Later · October 2026</span>
+    <span class="purpose">Reconcile October supplier statements to the payable ledger and list every mismatch.</span>
+  </span>
+</a>
+<a class="case-row" href="42.html">
+  <span class="letter">42</span>
+  <span>
+    <h3>Tuition receipts ledger check</h3>
+    <span class="meta">Working · Middle · October 2026 tuition</span>
+    <span class="purpose">Check October tuition receipts against the fee list and the deposit records before the education report is drafted.</span>
+  </span>
+</a>
+<a class="case-row" href="43.html">
+  <span class="letter">43</span>
+  <span>
+    <h3>Cash advance settlement review</h3>
+    <span class="meta">Careful · Later · October 2026 advances</span>
+    <span class="purpose">Track October staff cash advances and list the ones still open or settled short.</span>
+  </span>
+</a>
+<a class="case-row" href="44.html">
+  <span class="letter">44</span>
+  <span>
+    <h3>Donation pledge and receipt tracking</h3>
+    <span class="meta">Careful · Later · January to October 2026</span>
+    <span class="purpose">Match donation pledges to the money actually received and list the pledges that need a follow-up.</span>
+  </span>
+</a>
+<a class="case-row" href="45.html">
+  <span class="letter">45</span>
+  <span>
+    <h3>Quarter-end documentation bundle</h3>
+    <span class="meta">Heavier · Later · July to September 2026</span>
+    <span class="purpose">Assemble the quarter-three documentation bundle, index it, and report what is missing or unfiled.</span>
+  </span>
+</a>
 </div>
 
     <aside class="hire" id="contact">
   <h2>Need this done on your books?</h2>
   <p>I apply 10+ years of banking operations experience to remote data entry, transaction processing, reconciliation, document verification, administrative support, and quality control. SOP-compliant, detail-oriented, accurate. Delivered in Excel/CSV with a clear note your team can act on.</p>
-  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 40 completed cases</a></p>
+  <p class="cta-row"><a class="cta-primary" href="method.html">How I work →</a><a class="cta-ghost" href="cases.html">See 45 completed cases</a></p>
   <p class="note">Open to remote work worldwide — reach me by email or connect on <a class="inline" href="https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
 </aside>
     </div>
@@ -439,7 +480,7 @@
     document.getElementById('pv-card').href = data[n].href;
     L.textContent = data[n].letter; K.textContent = 'Case ' + data[n].letter;
     T.textContent = data[n].title; M.textContent = data[n].meta; P.textContent = data[n].purpose;
-    C.textContent = data[n].letter + ' / 40';
+    C.textContent = data[n].letter + ' / ' + data.length;
     btns.forEach(function(b, k){ b.classList.toggle('on', k===n); });
   }
   function show(n){
@@ -498,5 +539,7 @@
 })();
 </script>
 
+<script src="assets/vendor/lottie.min.js"></script>
+<script src="assets/lottie-init.js"></script>
 </body>
 </html>

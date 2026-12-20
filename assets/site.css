@@ -319,3 +319,12 @@ footer.site a:hover { color: var(--accent); }
 
 .case-cover { margin: 1.4rem 0 0; }
 .case-cover img { width: 100%; max-height: 420px; object-fit: cover; border: 1px solid var(--line); border-radius: 6px; display: block; box-shadow: var(--shadow); }
+
+/* Lottie strip */
+.lottie-strip { display: flex; align-items: center; gap: 1rem; margin: 1.4rem 0; }
+.lottie-box { width: 68px; height: 68px; flex: 0 0 68px; border: 1px solid var(--line); border-radius: 50%; background: rgba(255,255,255,.02); overflow: hidden; }
+.lottie-box svg { display: block; }
+.lottie-note { margin: 0; font-size: .85rem; color: var(--muted, #9aa3ad); }
+@media (prefers-reduced-motion: reduce) {
+  .lottie-box { display: none; }
+}

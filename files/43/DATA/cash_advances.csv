@@ -1,0 +1,73 @@
+advance_id,staff_name,department,advance_date,advance_amount,settled_amount,settlement_date,receipt_count,settlement_status
+ADV-2610-3000,Candra Wibowo,Community Programme,2026-10-12,700000,700000,2026-10-31,3,Settled
+ADV-2610-3001,Andi Pratama,Community Programme,2026-10-19,3400000,3400000,2026-10-26,8,Settled
+ADV-2610-3002,Bella Safira,Education,2026-10-13,3000000,3000000,2026-10-23,3,Settled
+ADV-2610-3003,Hana Zahira,Secretariat,2026-10-13,1500000,1500000,2026-10-30,6,Settled
+ADV-2610-3004,Bella Safira,Education,2026-10-19,4150000,4150000,2026-10-21,4,Settled
+ADV-2610-3005,Eko Nugroho,Education,2026-10-17,850000,450000,2026-10-30,3,Partly Settled
+ADV-2610-3006,Andi Pratama,Education,2026-10-20,4200000,4200000,2026-10-28,7,Settled
+ADV-2610-3007,Hana Zahira,Secretariat,2026-10-05,2600000,2600000,2026-10-22,7,Settled
+ADV-2610-3008,Farida Aini,Secretariat,2026-10-20,800000,400000,2026-10-22,3,Partly Settled
+ADV-2610-3009,Farida Aini,Community Programme,2026-10-02,2400000,2400000,2026-10-28,8,Settled
+ADV-2610-3010,Candra Wibowo,Education,2026-10-05,4350000,2250000,2026-10-30,6,Partly Settled
+ADV-2610-3011,Gilang Ramadhan,Community Programme,2026-10-19,1150000,1150000,2026-09-28,4,Settled
+ADV-2610-3012,Bella Safira,Secretariat,2026-10-01,500000,500000,2026-10-26,3,Settled
+ADV-2610-3013,Hana Zahira,Facilities,2026-10-13,3900000,3900000,2026-10-22,2,Settled
+ADV-2610-3014,Gilang Ramadhan,Secretariat,2026-10-19,1050000,1050000,2026-10-27,6,Settled
+ADV-2610-3015,Farida Aini,Community Programme,2026-10-12,4300000,4300000,2026-10-21,4,Settled
+ADV-2610-3016,Dian Puspita,Education,2026-10-08,3900000,3900000,2026-10-25,5,Settled
+ADV-2610-3017,Dian Puspita,Community Programme,2026-10-13,2700000,2700000,2026-10-24,2,Settled
+ADV-2610-3018,Bella Safira,Education,2026-10-01,3400000,3400000,2026-10-29,3,Settled
+ADV-2610-3019,Dian Puspita,Secretariat,2026-10-15,4200000,4200000,2026-10-27,4,Settled
+ADV-2610-3020,Dian Puspita,Education,2026-10-19,2050000,2050000,2026-10-30,8,Settled
+ADV-2610-3021,Bella Safira,Education,2026-10-06,1750000,1750000,2026-10-27,3,Settled
+ADV-2610-3022,Candra Wibowo,Secretariat,2026-10-08,2600000,2600000,2026-10-24,5,Settled
+ADV-2610-3023,Hana Zahira,Facilities,2026-10-03,750000,750000,2026-10-28,7,Settled
+ADV-2610-3024,Andi Pratama,Secretariat,2026-10-16,1400000,1400000,2026-10-31,4,Settled
+ADV-2610-3025,Hana Zahira,Facilities,2026-10-16,2300000,2300000,2026-10-28,6,Settled
+ADV-2610-3026,Gilang Ramadhan,Community Programme,2026-10-17,4000000,4000000,2026-10-30,3,Settled
+ADV-2610-3027,Candra Wibowo,Education,2026-10-04,1850000,1850000,2026-10-31,3,Settled
+ADV-2610-3028,Dian Puspita,Education,2026-10-09,4650000,4650000,2026-10-23,9,Settled
+ADV-2610-3029,Bella Safira,Facilities,2026-10-15,3450000,3450000,2026-10-28,6,Settled
+ADV-2610-3030,Farida Aini,Facilities,2026-10-11,3650000,3400000,2026-10-26,3,Settled
+ADV-2610-3031,Hana Zahira,Facilities,2026-10-10,2950000,2950000,2026-10-24,5,Settled
+ADV-2610-3032,Eko Nugroho,Community Programme,2026-10-08,3450000,3450000,2026-10-30,6,Settled
+ADV-2610-3033,Candra Wibowo,Facilities,2026-10-05,3850000,3850000,2026-10-23,5,Settled
+ADV-2610-3034,Dian Puspita,Facilities,2026-10-16,1350000,1350000,2026-10-27,4,Settled
+ADV-2610-3035,Farida Aini,Secretariat,2026-10-04,2100000,300000,2026-10-27,6,Partly Settled
+ADV-2610-3036,Bella Safira,Secretariat,2026-10-19,3700000,1600000,2026-10-29,8,Partly Settled
+ADV-2610-3037,Hana Zahira,Community Programme,2026-10-18,800000,800000,2026-10-28,3,Settled
+ADV-2610-3038,Hana Zahira,Community Programme,2026-10-03,550000,550000,2026-10-25,3,Settled
+ADV-2610-3039,Bella Safira,Community Programme,2026-10-16,4750000,2850000,2026-10-23,4,Partly Settled
+ADV-2610-3040,Eko Nugroho,Facilities,2026-10-02,2750000,2750000,2026-10-22,7,Settled
+ADV-2610-3041,Farida Aini,Secretariat,2026-10-11,1650000,1650000,2026-10-22,8,Settled
+ADV-2610-3042,Bella Safira,Secretariat,2026-10-04,3450000,3450000,2026-10-24,5,Settled
+ADV-2610-3043,Gilang Ramadhan,Education,2026-10-04,2050000,2050000,2026-10-22,6,Settled
+ADV-2610-3044,Dian Puspita,Facilities,2026-10-09,650000,650000,2026-10-27,4,Settled
+ADV-2610-3045,Farida Aini,Community Programme,2026-10-19,1550000,1550000,2026-10-27,8,Settled
+ADV-2610-3046,Farida Aini,Secretariat,2026-10-15,4700000,4700000,2026-10-27,9,Settled
+ADV-2610-3047,Candra Wibowo,Community Programme,2026-10-02,600000,600000,2026-10-30,4,Settled
+ADV-2610-3048,Bella Safira,Community Programme,2026-10-04,1200000,1200000,2026-10-22,2,Settled
+ADV-2610-3049,Gilang Ramadhan,Secretariat,2026-10-16,4500000,4400000,2026-10-21,5,Partly Settled
+ADV-2610-3050,Gilang Ramadhan,Education,2026-10-05,2500000,2500000,2026-10-21,3,Settled
+ADV-2610-3051,Gilang Ramadhan,Education,2026-10-03,4650000,4650000,2026-10-24,3,Settled
+ADV-2610-3052,Gilang Ramadhan,Education,2026-10-12,4050000,4050000,2026-10-30,7,Settled
+ADV-2610-3053,Gilang Ramadhan,Education,2026-10-15,2850000,2850000,2026-10-22,2,Settled
+ADV-2610-3054,Andi Pratama,Community Programme,2026-10-09,4400000,4400000,2026-10-25,6,Settled
+ADV-2610-3055,Eko Nugroho,Education,2026-10-04,650000,650000,2026-10-31,8,Closed
+ADV-2610-3056,Bella Safira,Facilities,2026-10-02,2400000,1000000,2026-10-24,3,Partly Settled
+ADV-2610-3057,Hana Zahira,Facilities,2026-10-04,3150000,3150000,2026-10-28,7,Settled
+ADV-2610-3058,Hana Zahira,Community Programme,2026-10-14,3700000,650000,2026-10-28,4,Partly Settled
+ADV-2610-3059,Eko Nugroho,Facilities,2026-10-16,1900000,1900000,2026-10-31,8,Settled
+ADV-2610-3060,Eko Nugroho,Education,2026-10-20,1150000,500000,2026-10-29,9,Partly Settled
+ADV-2610-3061,Gilang Ramadhan,Community Programme,2026-10-02,4000000,1600000,2026-10-21,2,Partly Settled
+ADV-2610-3062,Farida Aini,Facilities,2026-10-05,1550000,1550000,2026-10-29,9,Settled
+ADV-2610-3063,Eko Nugroho,Secretariat,2026-10-18,3100000,3100000,2026-10-26,6,Settled
+ADV-2610-3064,Candra Wibowo,Education,2026-10-10,4400000,50000,2026-10-23,3,Partly Settled
+ADV-2610-3065,Eko Nugroho,Secretariat,2026-10-08,3350000,2150000,2026-10-21,3,Partly Settled
+ADV-2610-3066,Hana Zahira,Education,2026-10-06,2200000,2200000,2026-10-22,8,Settled
+ADV-2610-3067,Candra Wibowo,Facilities,2026-10-03,2400000,2400000,2026-10-26,9,Settled
+ADV-2610-3068,Bella Safira,Community Programme,2026-10-19,4800000,4800000,2026-10-22,3,Settled
+ADV-2610-3069,Gilang Ramadhan,Facilities,2026-10-12,1450000,1450000,2026-10-25,2,Settled
+ADV-2610-3070,Hana Zahira,Facilities,2026-10-11,3000000,3000000,2026-10-30,2,Settled
+ADV-2610-3071,Candra Wibowo,Facilities,2026-10-03,1450000,1400000,2026-10-29,9,Partly Settled

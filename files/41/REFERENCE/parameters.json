@@ -1,0 +1,14 @@
+{
+  "period_start": "2026-10-01",
+  "period_end": "2026-10-31",
+  "ledger_status": [
+    "Posted",
+    "Cleared"
+  ],
+  "supplier_accounts": [
+    203300070,
+    773300061,
+    100000199,
+    203300080
+  ]
+}

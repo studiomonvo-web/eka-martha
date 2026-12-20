@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<defs>
+<linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="hsla(206,30%,10%,1.0)"/><stop offset="1" stop-color="hsla(246,28%,6%,1.0)"/>
+</linearGradient>
+<radialGradient id="glow4" cx="0.78" cy="0.25" r="0.65">
+  <stop offset="0" stop-color="hsla(206,70%,50%,0.28)"/><stop offset="1" stop-color="hsla(206,70%,50%,0)"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg4)"/>
+<rect width="1200" height="630" fill="url(#glow4)"/>
+<circle cx="80" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<path d="M734.0 115.0 L994.0 115.0 L994.0 465.0 L972.3333333333333 495.0 L950.6666666666666 465.0 L929.0 495.0 L907.3333333333334 465.0 L885.6666666666666 495.0 L864.0 465.0 L842.3333333333333 495.0 L820.6666666666666 465.0 L798.9999999999999 495.0 L777.3333333333333 465.0 L755.6666666666666 495.0 L734.0 465.0 L734.0 465.0 Z" fill="hsla(206,35%,14%,1.0)" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+<line x1="764.0" y1="161.0" x2="894.9" y2="161.0" stroke="hsla(206,40%,30%,0.55)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="159.0" x2="954.0" y2="171.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="171.0" x2="972.0" y2="147.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="764.0" y1="205.0" x2="825.2" y2="205.0" stroke="hsla(206,72%,58%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="203.0" x2="954.0" y2="215.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="215.0" x2="972.0" y2="191.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="764.0" y1="249.0" x2="874.5" y2="249.0" stroke="hsla(206,40%,30%,0.55)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="247.0" x2="954.0" y2="259.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="259.0" x2="972.0" y2="235.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="764.0" y1="293.0" x2="923.8" y2="293.0" stroke="hsla(206,72%,58%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="291.0" x2="954.0" y2="303.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="303.0" x2="972.0" y2="279.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="764.0" y1="337.0" x2="854.1" y2="337.0" stroke="hsla(206,40%,30%,0.55)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="335.0" x2="954.0" y2="347.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="347.0" x2="972.0" y2="323.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="764.0" y1="381.0" x2="903.4" y2="381.0" stroke="hsla(206,72%,58%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="942.0" y1="379.0" x2="954.0" y2="391.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<line x1="954.0" y1="391.0" x2="972.0" y2="367.0" stroke="hsla(344,65%,52%,1.0)" stroke-width="6" stroke-linecap="round"/>
+<text x="64" y="560" font-family="Arial, sans-serif" font-size="150" font-weight="800" fill="rgba(255,255,255,0.07)">04</text>
+<text x="66" y="480" font-family="Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="hsla(206,60%,62%,0.85)">CASE 04</text>
+</svg>

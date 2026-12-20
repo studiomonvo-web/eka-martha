@@ -1,0 +1,21 @@
+{
+  "period_start": "2026-10-01",
+  "period_end": "2026-10-31",
+  "fee_list": [
+    450000,
+    675000,
+    850000,
+    1250000,
+    1600000
+  ],
+  "payment_methods": [
+    "Cash",
+    "Transfer",
+    "Debit Card",
+    "Virtual Account"
+  ],
+  "ledger_status": [
+    "Recorded",
+    "Held"
+  ]
+}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<defs>
+<linearGradient id="bg31" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="hsla(35,30%,10%,1.0)"/><stop offset="1" stop-color="hsla(75,28%,6%,1.0)"/>
+</linearGradient>
+<radialGradient id="glow31" cx="0.78" cy="0.25" r="0.65">
+  <stop offset="0" stop-color="hsla(35,70%,50%,0.28)"/><stop offset="1" stop-color="hsla(35,70%,50%,0)"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg31)"/>
+<rect width="1200" height="630" fill="url(#glow31)"/>
+<circle cx="80" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="90" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="180" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="270" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="360" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="450" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="80" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="170" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="260" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="350" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="440" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="530" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="620" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="710" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="800" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="890" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="980" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1070" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<circle cx="1160" cy="540" r="1.6" fill="rgba(255,255,255,0.05)"/>
+<ellipse cx="804.0" cy="465.0" rx="110" ry="35.2" fill="hsla(173,65%,52%,1.0)" opacity="0.9"/>
+<ellipse cx="804.0" cy="453.0" rx="110" ry="35.2" fill="hsla(35,60%,22%,1.0)"/>
+<ellipse cx="830.0" cy="431.0" rx="104" ry="33.28" fill="hsla(35,72%,58%,1.0)" opacity="0.81"/>
+<ellipse cx="830.0" cy="419.0" rx="104" ry="33.28" fill="hsla(35,60%,22%,1.0)"/>
+<ellipse cx="856.0" cy="397.0" rx="98" ry="31.36" fill="hsla(173,65%,52%,1.0)" opacity="0.72"/>
+<ellipse cx="856.0" cy="385.0" rx="98" ry="31.36" fill="hsla(35,60%,22%,1.0)"/>
+<ellipse cx="804.0" cy="363.0" rx="92" ry="29.44" fill="hsla(35,72%,58%,1.0)" opacity="0.63"/>
+<ellipse cx="804.0" cy="351.0" rx="92" ry="29.44" fill="hsla(35,60%,22%,1.0)"/>
+<ellipse cx="830.0" cy="329.0" rx="86" ry="27.52" fill="hsla(173,65%,52%,1.0)" opacity="0.54"/>
+<ellipse cx="830.0" cy="317.0" rx="86" ry="27.52" fill="hsla(35,60%,22%,1.0)"/>
+<ellipse cx="856.0" cy="295.0" rx="80" ry="25.6" fill="hsla(35,72%,58%,1.0)" opacity="0.45000000000000007"/>
+<ellipse cx="856.0" cy="283.0" rx="80" ry="25.6" fill="hsla(35,60%,22%,1.0)"/>
+<circle cx="994.0" cy="145.0" r="46" fill="none" stroke="hsla(35,72%,58%,1.0)" stroke-width="6"/>
+<path d="M976.0 145.0 l14 16 26 -34" fill="none" stroke="hsla(35,72%,58%,1.0)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="560" font-family="Arial, sans-serif" font-size="150" font-weight="800" fill="rgba(255,255,255,0.07)">31</text>
+<text x="66" y="480" font-family="Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="hsla(35,60%,62%,0.85)">CASE 31</text>
+</svg>
