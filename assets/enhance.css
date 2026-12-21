@@ -106,6 +106,42 @@ img.monogram.profile-photo { object-fit: cover; object-position: 50% 22%; width:
   .em-btn { margin-left: 0; }
 }
 
+/* ---- smooth, lightweight motion (opacity/transform only, GPU-friendly) ---- */
+html { scroll-behavior: smooth; }
+
+/* scroll reveal: elements start hidden only when JS arms it (html.em-rv) */
+@media (prefers-reduced-motion: no-preference) {
+  html.em-rv .em-reveal {
+    opacity: 0; transform: translateY(20px);
+    transition: opacity .6s cubic-bezier(.16, 1, .3, 1), transform .6s cubic-bezier(.16, 1, .3, 1);
+    will-change: opacity, transform;
+  }
+}
+html.em-rv .em-reveal.in { opacity: 1; transform: none; will-change: auto; }
+
+/* fade when switching CV tab / region */
+@keyframes emFadeIn { from { opacity: .35; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.em-fade { animation: emFadeIn .35s ease both; }
+
+/* career timeline: smooth slide instead of the library bounce */
+@keyframes emTimelineIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.vertical-timeline--animate .vertical-timeline-element-content.bounce-in,
+.vertical-timeline--animate .vertical-timeline-element-icon.bounce-in {
+  animation: emTimelineIn .65s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+/* card hover lift (Expertise + Selected Work) */
+.skills-grid .skill, .projects-grid .project {
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1), box-shadow .35s ease, opacity .6s ease;
+}
+html.em-rv .em-reveal.in:hover, .skills-grid .skill:hover, .projects-grid .project:hover { transform: translateY(-4px); }
+.main-container.light-mode .projects-grid .project:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
+
 @media (prefers-reduced-motion: reduce) {
-  .em-region, .em-tab, .em-btn { transition: none; }
+  html { scroll-behavior: auto; }
+  .em-region, .em-tab, .em-btn, .em-reveal { transition: none; }
+  .em-fade, .em-reveal { animation: none; }
+  html.em-rv .em-reveal { opacity: 1; transform: none; }
+  .vertical-timeline--animate .vertical-timeline-element-content.bounce-in,
+  .vertical-timeline--animate .vertical-timeline-element-icon.bounce-in { animation: none; }
 }

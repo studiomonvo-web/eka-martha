@@ -498,5 +498,28 @@
 })();
 </script>
 
+<script>
+/* em-rv: lightweight scroll reveal (one IntersectionObserver, opacity/transform only) */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  document.body.classList.add('js-rv');
+  var els = Array.prototype.slice.call(document.querySelectorAll('.case-cover, .copy, blockquote, ul.work, ol.work, ul.files, .scroll, .pv-card, .case-row, aside.hire'));
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      el.classList.add('rv', 'in');
+      io.unobserve(el);
+      setTimeout(function () { el.style.transitionDelay = ''; }, 750);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el, i) {
+    el.classList.add('rv');
+    el.style.transitionDelay = ((i % 3) * 70) + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>

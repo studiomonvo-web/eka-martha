@@ -27,7 +27,7 @@
 <p class="kicker">Case H · Middle · Working</p>
 <h1 class="display">Financial document register</h1>
 <p class="byline">2026 document register</p>
-<figure class="case-cover"><img src="assets/cases/c08.jpg" loading="lazy" alt="Case H — Financial document register"></figure>
+<figure class="case-cover"><img src="assets/cases/c08.jpg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/cases/c01.jpg'" alt="Case H — Financial document register"></figure>
 <nav class="toc"><a href="#context">Context</a><a href="#files">Files</a><a href="#work">Tasks</a><a href="#rules">Rules</a><a href="#deliverable">Deliverable</a><a href="#preview">Preview</a><a href="#packet">Download</a></nav>
 <h2 class="kicker" id="context">Project context</h2>
 <div class="copy"><p>The shared drive has a register of financial documents. Names, links, and verification were entered by several people.</p></div>
@@ -163,5 +163,28 @@
 })();
 </script>
 
+<script>
+/* em-rv: lightweight scroll reveal (one IntersectionObserver, opacity/transform only) */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  document.body.classList.add('js-rv');
+  var els = Array.prototype.slice.call(document.querySelectorAll('.case-cover, .copy, blockquote, ul.work, ol.work, ul.files, .scroll, .pv-card, .case-row, aside.hire'));
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target;
+      el.classList.add('rv', 'in');
+      io.unobserve(el);
+      setTimeout(function () { el.style.transitionDelay = ''; }, 750);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el, i) {
+    el.classList.add('rv');
+    el.style.transitionDelay = ((i % 3) * 70) + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>

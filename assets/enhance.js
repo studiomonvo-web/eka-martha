@@ -72,12 +72,12 @@
     full: {
       tab: 'Full-Time',
       pdf: 'assets/Eka%20Martha%20Ayu%20Vitalocha%20Full%20Time%20CV.pdf',
-      headline: 'Banking Operations Specialist · Remote-Ready (UK · US · EU · Worldwide)',
-      summary: 'Banking operations professional with 10+ years at PT Bank Mandiri (Persero) Tbk — branch operations, transaction processing, international transfers (TT), foreign exchange, reconciliation, and quality control. Proven with high-volume priority-customer transactions, verifying international transfer documents, and matching cross-currency results against Treasury calculations. Former Teller Coordinator with operational control and junior-staff guidance. Works remote-first and async: SOP-driven and accurate under volume.',
+      headline: 'Banking Operations Specialist',
+      summary: 'Banking operations professional with 10+ years of experience at PT Bank Mandiri (Persero) Tbk, covering branch operations, transaction processing, international transfers, foreign exchange, reconciliation, and quality control. Experienced in handling high-volume priority-customer transactions, verifying international transfer documents, and matching cross-currency transaction results against Treasury calculations. Former Teller Coordinator with experience in operational control and junior staff guidance.',
       groups: [
-        { title: 'Core Competencies', chips: ['Banking & Branch Operations', 'International Telegraphic Transfer (TT)', 'Foreign Exchange (FX)', 'Cross-Currency Processing', 'Treasury Calculation Verification', 'Transaction Posting & Processing', 'Cash Handling & Balancing', 'Transaction Reconciliation', 'Document Verification', 'Discrepancy Investigation', 'Daily Transaction Quality Control', 'Operational Risk & Procedure Compliance', 'Priority Customer Handling', 'Customer Acquisition', 'Teller Operations & Staff Guidance', 'Remote Collaboration & Async Reporting', 'Microsoft Excel (IF, COUNTIF, VLOOKUP, IFERROR, Pivot Tables)', 'Google Sheets', 'Microsoft Word & Outlook'] },
+        { title: 'Core Competencies', chips: ['Banking and Branch Operations', 'International Telegraphic Transfer (TT) Processing', 'Foreign Exchange (FX) Transactions', 'Cross-Currency Transaction Processing', 'Treasury Calculation Verification', 'Transaction Posting and Processing', 'Cash Handling and Cash Balancing', 'Transaction Reconciliation', 'Document Verification', 'Discrepancy Investigation', 'Daily Transaction Quality Control', 'Operational Risk and Procedure Compliance', 'Priority Customer Transaction Handling', 'Customer Acquisition and Direct Marketing', 'Teller Operations and Staff Guidance', 'Microsoft Excel: IF, COUNTIF, VLOOKUP, IFERROR, Pivot Tables, Conditional Formatting, Sorting and Filtering', 'Google Sheets', 'Microsoft Word and Outlook'] },
         { title: 'Professional Experience', items: [
-          '<strong>Teller</strong> — PT Bank Mandiri (Persero) Tbk · Surabaya, Indonesia · June 2026 – Present: high-volume transactions for individual, business, key & priority customers in a Class 1 branch; independently process international Telegraphic Transfer (TT) transactions, reviewing supporting documents and posting per SOP; cross-currency transactions (incl. USD-to-JPY) using middle exchange rates, verified against Treasury calculations; 100+ transactions/day for key & priority customers on busy days; backup for the FX dealing workflow when the Branch Operations Manager is unavailable; customer acquisition through direct outreach and weekend promotional booths.',
+          '<strong>Teller</strong> — PT Bank Mandiri (Persero) Tbk · Surabaya, Indonesia · June 2026 – Present: high-volume transactions for individual, business, key & priority customers in a Class 1 branch; independently process international Telegraphic Transfer (TT) transactions, reviewing supporting documents and posting per SOP; cross-currency transactions (incl. USD-to-JPY) using middle exchange rates, verified against Treasury calculations; 100+ transactions/day for key & priority customers on busy days; backup for the FX dealing workflow when the Branch Operations Manager is unavailable or occupied (the manager normally conducts the rate deal); customer acquisition through direct outreach and face-to-face promotion of Bank Mandiri products, with a daily target of one new customer when transaction workload permits; weekend promotional booths.',
           '<strong>Teller Coordinator</strong> · June 2022 – May 2026: coordinated daily teller operations; twice-daily quality-control reviews checking transaction records, supporting documents and cash positions; reviewed reconciliation results, identified discrepancies and coordinated follow-up; guided six junior tellers plus 5+ short-term OJT trainees; supported transaction monitoring and operational discipline.',
           '<strong>Permanent Teller</strong> · January 2020 – May 2022: daily cash and non-cash transactions, cash balancing and reconciliation of personal transactions; foreign-currency and transfer-related services; acting Teller Coordinator when absent; assisted junior tellers with Bank Mandiri SOPs.',
           '<strong>Contract Teller</strong> · December 2016 – December 2019: daily teller transactions (cash deposits, withdrawals, other customer banking services), cash balancing and reconciliation; basic Telegraphic Transfer (TT) and foreign-currency buy/sell; high-value customer transactions under operational procedures.',
@@ -86,25 +86,26 @@
         { title: 'Education', items: ['Bachelor of Management (S1 Management) — Universitas Hayam Wuruk Perbanas, Surabaya, Indonesia. Graduated 2015 · GPA 3.70/4.00 (Cum Laude).'] },
         { title: 'Achievement', items: ['1st Place — National Frontliner Championship (NFC) 2021, PT Bank Mandiri (Persero) Tbk.'] },
         { title: 'Additional Information', items: [
-          '10+ years of banking operations experience.',
-          'Available for remote roles across the UK, EU, US and worldwide — comfortable across time zones.',
-          'Async-first communicator: clear written updates your team can forward.',
-          'Experienced handling confidential financial and customer data under SOP and controls.'
+          'More than 10 years of experience in banking operations.',
+          'Experienced in transaction quality control, reconciliation, and operational procedure compliance.',
+          'Experienced in supporting and guiding junior teller staff.',
+          'Familiar with international banking transactions and foreign-currency processing.'
         ] }
       ]
     },
     freelance: {
       tab: 'Freelance',
       pdf: 'assets/Eka%20Martha%20Ayu%20Vitalocha%20Freelance%20CV.pdf',
-      headline: 'Data Entry & Reconciliation Specialist · Freelance / Remote (Worldwide)',
-      summary: 'Banking operations professional with 10+ years at PT Bank Mandiri (Persero) Tbk. Experienced in transaction processing, data and document verification, reconciliation, cash balancing, and discrepancy investigation. Skilled in reviewing financial records, spotting inconsistencies, and keeping transaction documentation accurate. Familiar with Microsoft Excel formulas, data organization, and operational reporting. Available for freelance and contract work — one-off tasks or ongoing support — across the UK, EU, US and worldwide.',
+      headline: 'Data Entry & Reconciliation Specialist',
+      summary: 'Banking operations professional with 10+ years of experience at PT Bank Mandiri (Persero) Tbk. Experienced in transaction processing, data and document verification, reconciliation, cash balancing, and discrepancy investigation. Skilled in reviewing financial records, identifying inconsistencies, and maintaining accurate transaction documentation. Familiar with Microsoft Excel formulas, data organization, and operational reporting.',
       groups: [
-        { title: 'Core Skills', chips: ['Data Entry & Transaction Processing', 'Data Verification & Validation', 'Financial Record Reconciliation', 'Document Review & Verification', 'Discrepancy Identification & Investigation', 'Cash Balancing', 'Transaction Monitoring', 'Data Cleaning & Organization', 'Administrative Support', 'Operational Reporting', 'Remote & Async Collaboration', 'Freelance / Contract Delivery', 'Microsoft Excel (IF, COUNTIF, VLOOKUP, IFERROR, Pivot Tables)', 'Google Sheets', 'Microsoft Word', 'Microsoft Outlook'] },
+        { title: 'Core Skills', chips: ['Data Entry and Transaction Processing', 'Data Verification and Validation', 'Financial Record Reconciliation', 'Document Review and Verification', 'Discrepancy Identification and Investigation', 'Cash Balancing', 'Transaction Monitoring', 'Data Cleaning and Data Organization', 'Administrative Support', 'Operational Reporting', 'Microsoft Excel: IF, COUNTIF, VLOOKUP, IFERROR, Pivot Tables, Conditional Formatting, Sorting and Filtering', 'Google Sheets', 'Microsoft Word', 'Microsoft Outlook'] },
         { title: 'Professional Experience', items: [
-          '<strong>PT Bank Mandiri (Persero) Tbk — Teller, Surabaya</strong> (June 2026 – Present): high-volume transactions; international TT processing with supporting-document verification; cross-currency transactions verified against Treasury calculations; 100+ transactions/day.',
-          '<strong>Teller Coordinator</strong> (June 2022 – May 2026): twice-daily transaction QC; reviewed records, documents & reconciliation results; discrepancy investigation and corrective follow-up; guided 6 junior tellers plus 5+ OJT trainees.',
-          '<strong>Permanent Teller</strong> (January 2020 – May 2022): daily transactions, cash balancing and reconciliation; foreign-currency and transfer-related services.',
-          '<strong>Contract Teller</strong> (December 2016 – December 2019): daily teller transactions; cash balancing and reconciliation; basic TT and foreign-currency transactions.'
+          '<strong>PT Bank Mandiri (Persero) Tbk — Teller, Surabaya</strong> (June 2026 – Present): high-volume transactions for individual, business, key & priority customers while following operational procedures; international Telegraphic Transfer (TT) with supporting-document verification before posting; cross-currency transactions incl. conversions, posting and verification against Treasury calculations; 100+ transactions/day for key & priority customers while maintaining accuracy; support FX dealing workflow when the Branch Operations Manager is unavailable or occupied; customer acquisition through direct outreach and face-to-face promotion, daily target of one new customer when workload permits; weekend promotional events and acquisition booths when assigned.',
+          '<strong>Teller Coordinator</strong> (June 2022 – May 2026): twice-daily quality-control reviews to identify errors and ensure compliance; reviewed transaction records, supporting documents, cash positions and reconciliation results; identified discrepancies, investigated causes and coordinated corrective follow-up; guided six junior tellers plus more than five short-term OJT trainees in daily operations, transaction procedures and service standards.',
+          '<strong>Permanent Teller</strong> (January 2020 – May 2022): daily teller transactions incl. cash handling, cash balancing and transaction reconciliation; foreign-currency and transfer-related services per banking procedures; acting Teller Coordinator when absent; assisted junior tellers in understanding and following Bank Mandiri SOPs.',
+          '<strong>Contract Teller</strong> (December 2016 – December 2019): daily teller transactions and customer cash/non-cash services; daily cash balancing and reconciliation of personal transactions; basic Telegraphic Transfer (TT) and foreign-currency buy/sell; high-value customer transactions following banking procedures.',
+          '<strong>Kriya Mandiri</strong> (June 2015 – November 2016): supported cash preparation for handover to Bank Mandiri Cash-in-Transit (CIT); accompanied cash deliveries with police escort; applied SOPs and began posting customer transactions.'
         ] },
         { title: 'Selected Portfolio Projects', items: [
           'Transaction Register Review — reviewed sample transaction records, separated matched records from items needing investigation, and documented findings.',
@@ -114,10 +115,10 @@
         { title: 'Education', items: ['Bachelor of Management (S1 Management) — Universitas Hayam Wuruk Perbanas, Surabaya, Indonesia. Graduated 2015 · GPA 3.70/4.00 (Cum Laude).'] },
         { title: 'Achievement', items: ['1st Place — National Frontliner Championship (NFC) 2021, PT Bank Mandiri (Persero) Tbk.'] },
         { title: 'Additional Information', items: [
-          '10+ years of banking operations experience.',
-          'Available for freelance and contract work worldwide — hourly, milestone, or retainer.',
-          'Flexible scheduling across UK, EU and US time zones.',
-          'NDA-friendly; experienced with confidential financial documents.'
+          'More than 10 years of banking operations experience.',
+          'Experienced in handling confidential financial and customer information.',
+          'Familiar with structured operational procedures, transaction documentation, and accuracy checks.',
+          'Open to remote and freelance opportunities.'
         ] }
       ]
     }
@@ -176,6 +177,14 @@
   var region = 'worldwide';
   var cvKey = 'full';
 
+  /* retrigger the CSS fade on tab/region switch (cheap, no library) */
+  function fade(el) {
+    if (!el) return;
+    el.classList.remove('em-fade');
+    void el.offsetWidth; // restart animation
+    el.classList.add('em-fade');
+  }
+
   function renderRegion() {
     var r = REGIONS[region];
     var line = document.getElementById('em-region-line');
@@ -186,6 +195,7 @@
     if (box) Array.prototype.forEach.call(box.children, function (b) {
       b.classList.toggle('on', b.getAttribute('data-region') === region);
     });
+    fade(line); fade(pts);
   }
 
   function renderCV() {
@@ -200,6 +210,7 @@
       html += '</div>';
     });
     el.innerHTML = html;
+    fade(el);
     var tabs = document.getElementById('em-tabs');
     if (tabs) Array.prototype.forEach.call(tabs.children, function (b) {
       b.classList.toggle('on', b.getAttribute('data-cv') === cvKey);
@@ -239,13 +250,48 @@
     return sec;
   }
 
+  /* lightweight scroll reveal: one IntersectionObserver, opacity/transform only */
+  var rvObserver = null;
+  function initReveal() {
+    var els = Array.prototype.slice.call(document.querySelectorAll(
+      '.about-section, .skills-grid .skill, #history .items-container > h1, .projects-grid .project, .contact_wrapper, .em-block'
+    ));
+    var fresh = els.filter(function (el) { return !el.hasAttribute('data-em-rv'); });
+    if (!fresh.length) return;
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || !('IntersectionObserver' in window)) {
+      fresh.forEach(function (el) { el.setAttribute('data-em-rv', '1'); el.classList.add('in'); });
+      return;
+    }
+    document.documentElement.classList.add('em-rv');
+    if (!rvObserver) {
+      rvObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var el = e.target;
+          el.classList.add('in');
+          rvObserver.unobserve(el);
+          setTimeout(function () { el.style.transitionDelay = ''; }, 800);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -48px 0px' });
+    }
+    fresh.forEach(function (el, i) {
+      el.setAttribute('data-em-rv', '1');
+      el.classList.add('em-reveal');
+      el.style.transitionDelay = ((i % 4) * 70) + 'ms';
+      rvObserver.observe(el);
+    });
+  }
+
   function mount() {
     fixLinkedIn();
     fixNavbar();
+    initReveal();
     if (document.getElementById('em-extra')) return true;
     var footer = ROOT.querySelector('footer');
     if (!footer || !footer.parentNode) return false;
     footer.parentNode.insertBefore(build(), footer);
+    initReveal();
     return true;
   }
 
