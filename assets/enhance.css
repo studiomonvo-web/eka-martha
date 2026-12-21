@@ -151,6 +151,16 @@ html.em-rv .em-reveal.in { opacity: 1; transform: none; will-change: auto; }
 html.em-rv .em-reveal.in:hover, .skills-grid .skill:hover, .projects-grid .project:hover { transform: translateY(-4px); }
 .main-container.light-mode .projects-grid .project:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
 
+/* Expertise tool chips -> icon only (name kept as tooltip / aria-label) */
+.em-tool-chip { background: transparent !important; box-shadow: none !important; padding: 0 !important; height: auto !important; border: 0 !important; }
+.em-tool-icon { display: inline-flex; line-height: 0; }
+.em-tool-icon svg {
+  width: 42px; height: 42px; display: block;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .18));
+  transition: transform .25s cubic-bezier(.16, 1, .3, 1);
+}
+.em-tool-chip:hover .em-tool-icon svg { transform: translateY(-2px) scale(1.07); }
+
 /* study-case carousel: one focused card at a time, swipe left/right */
 .em-case-hidden { display: none !important; }
 .em-cases-lede { margin: .6rem 0 0; opacity: .82; max-width: 72ch; }

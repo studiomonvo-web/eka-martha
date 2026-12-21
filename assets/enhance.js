@@ -290,6 +290,29 @@
     return sec;
   }
 
+  /* Expertise tools (Excel / Word / Outlook / Sheets): icon-only instead of text chips.
+     Original names stay available as tooltip + aria-label. */
+  var TOOL_ICONS = {
+    'Microsoft Excel': '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="9" fill="#217346"/><rect x="27" y="10" width="12" height="12" rx="2" fill="#fff"/><path d="M27 16h12M33 10v12" stroke="#217346" stroke-width="1.6"/><text x="17" y="35" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#fff">X</text></svg>',
+    'Microsoft Word': '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="9" fill="#2b579a"/><path d="M10 15l5 18 6-13 6 13 5-18" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 36h6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".75"/></svg>',
+    'Microsoft Outlook': '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="9" fill="#0f6cbd"/><text x="24" y="34" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#fff">O</text><path d="M15 37l9-6 9 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/></svg>',
+    'Google Sheets': '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 4h15l9 9v31H13z" fill="#188038"/><path d="M28 4l9 9h-9z" fill="#34a853"/><path d="M18 23h14M18 30h14M18 37h14M25 23v14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>'
+  };
+
+  function initToolIcons() {
+    Array.prototype.forEach.call(document.querySelectorAll('#expertise .chip'), function (chip) {
+      if (chip.getAttribute('data-em-tool')) return;
+      var name = chip.textContent.trim();
+      var icon = TOOL_ICONS[name];
+      if (!icon) return;
+      chip.setAttribute('data-em-tool', '1');
+      chip.setAttribute('aria-label', name);
+      chip.title = name;
+      chip.classList.add('em-tool-chip');
+      chip.innerHTML = '<span class="em-tool-icon">' + icon + '</span>';
+    });
+  }
+
   /* Study cases: swipeable card-by-card carousel.
      Shows only the cases documented in the CV ("Selected Portfolio Projects":
      A Transaction Register Review, B Transaction Document Check/Verification,
@@ -425,6 +448,7 @@
   function mount() {
     fixLinkedIn();
     fixNavbar();
+    initToolIcons();
     initCaseCarousel();
     initReveal();
     if (document.getElementById('em-extra')) return true;
@@ -432,6 +456,7 @@
     if (!footer || !footer.parentNode) return false;
     footer.parentNode.insertBefore(build(), footer);
     loadLinkedInBadge(); /* badge box is in the document now: arm the swap watcher */
+    initToolIcons();
     initCaseCarousel();
     initReveal();
     return true;
