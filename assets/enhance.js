@@ -157,7 +157,7 @@
             '<a class="em-avatar-link" href="' + LINKEDIN + '" target="_blank" rel="noreferrer" aria-label="Eka Martha Ayu Vitalocha on LinkedIn"><img class="em-avatar" src="assets/profile.jpg" alt="Eka Martha Ayu Vitalocha"></a>' +
             '<div class="em-li-body">' +
               '<a class="em-name" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">Eka Martha Ayu Vitalocha</a>' +
-              '<p class="em-headline">Banking Operations · Data &amp; Administrative Support · Open to remote work</p>' +
+              '<p class="em-headline">Banking Operations Specialist · Transaction Processing &amp; Reconciliation · Remote (UK · US · Worldwide)</p>' +
               '<p class="em-stat">PT Bank Mandiri (Persero) Tbk · Surabaya, Indonesia</p>' +
             '</div>' +
             '<a class="em-btn em-li-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View profile</a>' +
