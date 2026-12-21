@@ -5,3 +5,4 @@
   from = "/*"
   to = "/index.html"
   status = 200
+# redeploy trigger 2026-12-21: previous production deploys skipped in queue
