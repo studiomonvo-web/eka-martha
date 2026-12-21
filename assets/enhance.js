@@ -290,6 +290,105 @@
     return sec;
   }
 
+  /* Study cases: swipeable card-by-card carousel.
+     Shows only the cases documented in the CV ("Selected Portfolio Projects":
+     A Transaction Register Review, B Transaction Document Check/Verification,
+     C Expense Claim Verification) instead of the full grid filling the page.
+     The other case documents stay reachable via cases.html. */
+  function initCaseCarousel() {
+    var grid = document.querySelector('.projects-grid');
+    if (!grid || grid.getAttribute('data-em-carousel')) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.project'));
+    var featured = cards.filter(function (card) {
+      var h = card.querySelector('h2');
+      var t = h ? h.textContent.trim() : '';
+      return 'ABC'.indexOf(t.charAt(0)) !== -1 && t.charAt(1) === ' ';
+    });
+    if (!featured.length) return;
+    grid.setAttribute('data-em-carousel', '1');
+    cards.forEach(function (card) {
+      if (featured.indexOf(card) === -1) card.classList.add('em-case-hidden');
+      else card.classList.add('em-case-featured');
+    });
+
+    var wrap = document.createElement('div');
+    wrap.className = 'em-carousel';
+    var viewport = document.createElement('div');
+    viewport.className = 'em-carousel-viewport';
+    var controls = document.createElement('div');
+    controls.className = 'em-carousel-controls';
+    controls.innerHTML =
+      '<button type="button" class="em-carousel-btn" data-dir="-1" aria-label="Previous case">&larr;</button>' +
+      '<div class="em-carousel-dots"></div>' +
+      '<span class="em-carousel-count" aria-live="polite"></span>' +
+      '<button type="button" class="em-carousel-btn" data-dir="1" aria-label="Next case">&rarr;</button>';
+    var all = document.createElement('div');
+    all.className = 'em-carousel-all';
+    all.innerHTML = '<a class="em-btn em-btn-ghost" href="cases.html">View all 40 cases &rarr;</a>';
+
+    var parent = grid.parentNode;
+    parent.insertBefore(wrap, grid);
+    wrap.appendChild(viewport);
+    viewport.appendChild(grid);
+    wrap.appendChild(controls);
+    wrap.appendChild(all);
+
+    var head = document.querySelector('.projects-container h1');
+    if (head && !document.querySelector('.em-cases-lede')) {
+      var lede = document.createElement('p');
+      lede.className = 'em-cases-lede';
+      lede.textContent = 'Featured study cases from the CV portfolio projects and their case documents — swipe through them, or open all 40 cases.';
+      head.insertAdjacentElement('afterend', lede);
+    }
+
+    var dotsBox = controls.querySelector('.em-carousel-dots');
+    var count = controls.querySelector('.em-carousel-count');
+    var idx = 0;
+    featured.forEach(function (_, i) {
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'em-carousel-dot';
+      d.setAttribute('aria-label', 'Show case ' + (i + 1) + ' of ' + featured.length);
+      d.addEventListener('click', function () { go(i); });
+      dotsBox.appendChild(d);
+    });
+
+    function go(n) {
+      idx = ((n % featured.length) + featured.length) % featured.length;
+      grid.style.transform = 'translateX(-' + (idx * 100) + '%)';
+      count.textContent = (idx + 1) + ' / ' + featured.length;
+      Array.prototype.forEach.call(dotsBox.children, function (d, i) {
+        d.classList.toggle('on', i === idx);
+      });
+      featured.forEach(function (card, i) {
+        card.classList.toggle('em-active', i === idx);
+        card.setAttribute('aria-hidden', i === idx ? 'false' : 'true');
+        Array.prototype.forEach.call(card.querySelectorAll('a'), function (a) { a.tabIndex = i === idx ? 0 : -1; });
+      });
+    }
+
+    controls.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button[data-dir]') : null;
+      if (b) go(idx + parseInt(b.getAttribute('data-dir'), 10));
+    });
+
+    /* swipe / drag left-right (vertical page scroll stays native via touch-action: pan-y) */
+    var startX = null, dragged = false;
+    viewport.addEventListener('pointerdown', function (e) { startX = e.clientX; dragged = false; });
+    viewport.addEventListener('pointerup', function (e) {
+      if (startX === null) return;
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 40) { dragged = true; go(idx + (dx < 0 ? 1 : -1)); }
+      startX = null;
+      setTimeout(function () { dragged = false; }, 50);
+    });
+    viewport.addEventListener('click', function (e) {
+      if (dragged) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+
+    go(0);
+  }
+
   /* lightweight scroll reveal: one IntersectionObserver, opacity/transform only */
   var rvObserver = null;
   function initReveal() {
@@ -326,12 +425,14 @@
   function mount() {
     fixLinkedIn();
     fixNavbar();
+    initCaseCarousel();
     initReveal();
     if (document.getElementById('em-extra')) return true;
     var footer = ROOT.querySelector('footer');
     if (!footer || !footer.parentNode) return false;
     footer.parentNode.insertBefore(build(), footer);
     loadLinkedInBadge(); /* badge box is in the document now: arm the swap watcher */
+    initCaseCarousel();
     initReveal();
     return true;
   }

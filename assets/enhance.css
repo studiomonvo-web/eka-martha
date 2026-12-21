@@ -151,9 +151,41 @@ html.em-rv .em-reveal.in { opacity: 1; transform: none; will-change: auto; }
 html.em-rv .em-reveal.in:hover, .skills-grid .skill:hover, .projects-grid .project:hover { transform: translateY(-4px); }
 .main-container.light-mode .projects-grid .project:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
 
+/* study-case carousel: one focused card at a time, swipe left/right */
+.em-case-hidden { display: none !important; }
+.em-cases-lede { margin: .6rem 0 0; opacity: .82; max-width: 72ch; }
+.em-carousel { margin-top: 1.4rem; }
+.em-carousel-viewport { overflow: hidden; border-radius: 10px; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.em-carousel-viewport:active { cursor: grabbing; }
+.em-carousel-viewport img { -webkit-user-drag: none; }
+.em-carousel .projects-grid {
+  display: flex !important; gap: 0 !important; margin: 0 !important;
+  transition: transform .55s cubic-bezier(.16, 1, .3, 1);
+  will-change: transform;
+}
+.em-carousel .project { flex: 0 0 100%; margin: 0 !important; }
+.em-carousel .project img { width: 100%; height: 280px; object-fit: cover; display: block; }
+@media (min-width: 768px) { .em-carousel .project img { height: 360px; } }
+.em-carousel-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 14px; }
+.em-carousel-btn {
+  width: 44px; height: 44px; border-radius: 50%; font: inherit; font-size: 1.1rem; line-height: 1;
+  cursor: pointer; color: inherit; background: transparent; border: 1px solid rgba(128, 128, 128, .45);
+  transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.em-carousel-btn:hover { background: #5000ca; border-color: #5000ca; color: #fff; transform: translateY(-1px); }
+.em-carousel-dots { display: flex; gap: 8px; align-items: center; }
+.em-carousel-dot {
+  width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(128, 128, 128, .4); transition: background .25s ease, transform .25s ease;
+}
+.em-carousel-dot.on { background: #5000ca; transform: scale(1.3); }
+.em-carousel-count { font-size: .9rem; opacity: .75; min-width: 40px; text-align: center; }
+.em-carousel-all { display: flex; justify-content: center; margin-top: 16px; }
+.em-carousel-all .em-btn { margin-left: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .em-region, .em-tab, .em-btn, .em-reveal { transition: none; }
+  .em-region, .em-tab, .em-btn, .em-reveal, .em-carousel .projects-grid { transition: none; }
   .em-fade, .em-reveal { animation: none; }
   html.em-rv .em-reveal { opacity: 1; transform: none; }
   .vertical-timeline--animate .vertical-timeline-element-content.bounce-in,
