@@ -7,6 +7,7 @@
   'use strict';
 
   var LINKEDIN = 'https://www.linkedin.com/in/eka-martha-ayu-vitalocha-33b369279/';
+  var LINKEDIN_VANITY = 'eka-martha-ayu-vitalocha-33b369279';
   var ROOT = document.getElementById('root');
   if (!ROOT) return; // only runs on the SPA landing page
 
@@ -147,15 +148,19 @@
         '</div>' +
 
         '<div class="em-block">' +
-          '<div class="em-linkedin-card">' +
-            '<img class="em-avatar" src="assets/profile.jpg" alt="Eka Martha Ayu Vitalocha">' +
-            '<div>' +
-              '<p class="em-kicker">LinkedIn</p>' +
-              '<h2 class="em-name">Eka Martha Ayu Vitalocha</h2>' +
+          '<div class="em-linkedin-embed" id="em-linkedin-embed">' +
+            /* Official LinkedIn profile badge embed: when platform.linkedin.com is live,
+               it renders the real LinkedIn preview card here and hides the fallback below. */
+            '<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="light" data-type="HORIZONTAL" data-vanity="' + LINKEDIN_VANITY + '" data-version="v1"><a class="badge-base__link LI-simple-link" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">Eka Martha Ayu Vitalocha</a></div>' +
+          '</div>' +
+          '<div class="em-linkedin-card" id="em-linkedin-fallback">' +
+            '<a class="em-avatar-link" href="' + LINKEDIN + '" target="_blank" rel="noreferrer" aria-label="Eka Martha Ayu Vitalocha on LinkedIn"><img class="em-avatar" src="assets/profile.jpg" alt="Eka Martha Ayu Vitalocha"></a>' +
+            '<div class="em-li-body">' +
+              '<a class="em-name" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">Eka Martha Ayu Vitalocha</a>' +
               '<p class="em-headline">Banking Operations · Data &amp; Administrative Support · Open to remote work</p>' +
               '<p class="em-stat">PT Bank Mandiri (Persero) Tbk · Surabaya, Indonesia</p>' +
             '</div>' +
-            '<a class="em-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View LinkedIn profile →</a>' +
+            '<a class="em-btn em-li-btn" href="' + LINKEDIN + '" target="_blank" rel="noreferrer">View profile</a>' +
           '</div>' +
         '</div>' +
 
@@ -183,6 +188,40 @@
     el.classList.remove('em-fade');
     void el.offsetWidth; // restart animation
     el.classList.add('em-fade');
+  }
+
+  /* LinkedIn official profile-badge embed.
+     LinkedIn blocks direct <iframe> embedding of profile pages (X-Frame-Options: sameorigin)
+     and retired the badge script (profile.js -> 404), so: load the official script once,
+     and if/when it renders a real badge iframe, swap it in for the preview-style fallback card. */
+  function watchLinkedInBadge() {
+    var box = document.getElementById('em-linkedin-embed');
+    if (!box || box.getAttribute('data-em-li-watch')) return;
+    box.setAttribute('data-em-li-watch', '1');
+    var check = function () {
+      if (box.querySelector('iframe')) {
+        var sec = document.getElementById('em-extra');
+        if (sec) sec.classList.add('em-li-embed-on');
+        obs.disconnect();
+      }
+    };
+    var obs = new MutationObserver(check);
+    obs.observe(box, { childList: true, subtree: true });
+    check();
+  }
+
+  function loadLinkedInBadge() {
+    watchLinkedInBadge();
+    if (document.getElementById('li-badge-script')) return;
+    var s = document.createElement('script');
+    s.id = 'li-badge-script';
+    s.src = 'https://platform.linkedin.com/badges/js/profile.js';
+    s.async = true;
+    s.defer = true;
+    s.type = 'text/javascript';
+    s.onload = function () { if (window.LIRenderAll) window.LIRenderAll(); watchLinkedInBadge(); };
+    s.onerror = function () { /* badge unavailable: preview-style fallback card stays */ };
+    document.head.appendChild(s);
   }
 
   function renderRegion() {
@@ -247,6 +286,7 @@
 
     renderRegion();
     renderCV();
+    loadLinkedInBadge();
     return sec;
   }
 
@@ -291,6 +331,7 @@
     var footer = ROOT.querySelector('footer');
     if (!footer || !footer.parentNode) return false;
     footer.parentNode.insertBefore(build(), footer);
+    loadLinkedInBadge(); /* badge box is in the document now: arm the swap watcher */
     initReveal();
     return true;
   }

@@ -43,13 +43,27 @@
 .em-region-list { margin: .6rem 0 0; padding-left: 1.2rem; }
 .em-region-list li { margin: .25rem 0; opacity: .85; }
 
-/* LinkedIn card */
-.em-linkedin-card { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-.em-avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; border: 3px solid rgba(255, 255, 255, .5); }
-.main-container.light-mode .em-avatar { border-color: rgba(80, 0, 202, .25); }
-.em-name { margin: .1rem 0 0; font-size: 1.5rem; font-weight: 700; }
-.em-headline { margin: .25rem 0 0; opacity: .85; }
-.em-stat { margin: .3rem 0 0; font-size: .9rem; opacity: .7; }
+/* LinkedIn card — styled like the official LinkedIn profile-badge preview.
+   The real embed (iframe from platform.linkedin.com) replaces this fallback when it renders. */
+.em-linkedin-embed { display: none; justify-content: center; }
+.em-linkedin-embed iframe { border: 0; max-width: 100%; }
+.em-extra.em-li-embed-on .em-linkedin-embed { display: flex; }
+.em-extra.em-li-embed-on #em-linkedin-fallback { display: none; }
+.em-linkedin-card {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  background: #fff; color: #000; border: 1px solid #e0e0e0; border-radius: 8px;
+  padding: 16px 20px; box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+}
+.em-avatar-link { flex-shrink: 0; line-height: 0; }
+.em-avatar { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; border: 1px solid #e0e0e0; }
+.em-li-body { flex: 1; min-width: 220px; }
+.em-name { margin: 0; font-size: 1.25rem; font-weight: 600; color: rgba(0, 0, 0, .9) !important; }
+.main-container.light-mode .em-name, .em-name:hover { color: #0a66c2 !important; text-decoration: underline; }
+.em-name { text-decoration: none; }
+.em-headline { margin: .15rem 0 0; font-size: .9rem; color: rgba(0, 0, 0, .6); }
+.em-stat { margin: .15rem 0 0; font-size: .9rem; color: rgba(0, 0, 0, .6); }
+.em-li-btn { background: #0a66c2; border-radius: 999px; font-weight: 600; margin-left: 0; }
+.em-li-btn:hover { background: #004182; }
 
 /* buttons */
 .em-btn {
